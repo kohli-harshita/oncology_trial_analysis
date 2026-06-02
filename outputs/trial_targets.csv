@@ -1,0 +1,2141 @@
+nct_id,target_name,target_abbreviation
+NCT06669572,['Programmed cell death protein 1'],['PD-1']
+NCT06669572,"['Fibroblast growth factor receptor 1', 'Fibroblast growth factor receptor 2', 'Fibroblast growth factor receptor 3', 'Fibroblast growth factor receptor 4', 'Platelet-derived growth factor receptor alpha', 'Stem cell growth factor receptor', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['FGFR1', 'FGFR2', 'FGFR3', 'FGFR4', 'PDGFRÎ±', 'c-Kit', 'RET', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT06883552,['Programmed cell death protein 1'],['PD-1']
+NCT06366490,[],[]
+NCT06835387,['Glucocorticoid receptor'],['GR']
+NCT06835387,['DNA'],['DNA']
+NCT06835387,['Thymidylate synthase'],['TYMS']
+NCT06835387,[],[]
+NCT06896188,['Programmed cell death protein 1'],['PD-1']
+NCT06896188,['DNA'],['DNA']
+NCT06896188,[],[]
+NCT06896188,['DNA topoisomerase I'],['TOP1']
+NCT06896188,['Thymidylate synthase'],['TYMS']
+NCT06896188,['Glycogen synthase kinase-3 beta'],['GSK-3Î²']
+NCT06822972,['Exportin-1 protein'],['XPO1']
+NCT06906562,"['Fibroblast growth factor receptor 1', 'Fibroblast growth factor receptor 2', 'Fibroblast growth factor receptor 3']","['FGFR1', 'FGFR2', 'FGFR3']"
+NCT06328036,['Programmed death-ligand 1'],['PDL1']
+NCT06328036,['T cell immunoglobulin and ITIM domains'],['TIGIT']
+NCT06066138,['Programmed death-ligand 1'],['PDL1']
+NCT06908031,['Programmed cell death protein 1'],['PD-1']
+NCT06908031,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT06908031,['Vascular endothelial growth factor A'],['VEGF-A']
+NCT06912152,"['Ribonucleotide reductase', 'RNA polymerase II']","['DNA polymerase III', 'RNR', 'RNA polymerase II']"
+NCT06912152,['DNA'],['DNA']
+NCT06912152,['CD276 antigen'],['B7H3']
+NCT05903833,['Programmed cell death protein 1'],['PD-1']
+NCT05903833,"['Fibroblast growth factor receptor 1', 'Fibroblast growth factor receptor 2', 'Fibroblast growth factor receptor 3', 'Fibroblast growth factor receptor 4', 'Platelet-derived growth factor receptor alpha', 'Stem cell growth factor receptor', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['FGFR1', 'FGFR2', 'FGFR3', 'FGFR4', 'PDGFRÎ±', 'c-Kit', 'RET', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT06364267,['Estrogen receptors'],['ER']
+NCT06364267,['Aromatase'],['aromatase']
+NCT06508931,"['B-lymphocyte antigen CD19', 'B-lymphocyte antigen CD20']","['CD19', 'CD20']"
+NCT06517017,['Lymphocyte differentiation antigen CD38'],['CD38']
+NCT06517017,['Glucocorticoid receptor'],['GR']
+NCT06517017,"['casein kinase 1 alpha 1', 'Cereblon', 'DNA-binding protein Ikaros', 'Interleukin-2', 'Interleukin-6', 'Tumor necrosis factor Î±', 'Zinc finger protein Aiolos']","['IFNÎ³', 'CK1Î±', 'CRBN', 'IKZF1', 'IL-2', 'IL-6', 'TNF-Î±', 'IKZF3']"
+NCT06887803,['Phosphatidylinositol 3 kinase delta'],['PI3KÎ´']
+NCT06887803,"['Tyrosine-protein kinase JAK1', 'Tyrosine-protein kinase JAK2']","['JAK1', 'JAK2']"
+NCT06882746,"['natural killer cell cytotoxicity receptor 3 ligand 1', 'T cell surface glycoprotein CD3']","['NCR3LG1', 'CD3']"
+NCT06682637,['DNA'],['DNA']
+NCT06682637,['Glucocorticoid receptor'],['GR']
+NCT06914128,['Protein arginine methyltransferase 5'],['PRMT5']
+NCT06728072,[],[]
+NCT06728072,[],['Bacterial DNA gyrase']
+NCT06728072,['Cyclooxygenases'],['COX']
+NCT06834672,"['DNA topoisomerase I', 'Receptor protein-tyrosine kinase erbB-2']","['TOP1', 'HER2']"
+NCT06834672,['Tubulin beta-1 chain'],['TUBB1']
+NCT06834672,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT06834672,"['DNA', 'Top II inhibitors (Topoisomerase II inhibitors)']","['DNA', 'TOP2']"
+NCT06856200,['Serine/threonine-protein kinase mTOR'],['mTOR']
+NCT06856200,"['Cyclin-dependent kinase 4', 'Cyclin-dependent kinase 6']","['CDK4', 'CDK6']"
+NCT06856200,['Estrogen receptors'],['ER']
+NCT06801730,[],[]
+NCT06801730,['Vascular endothelial growth factor A'],['VEGF-A']
+NCT06851247,['Programmed cell death protein 1'],['PD-1']
+NCT06851247,"['Stem cell growth factor receptor', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['c-Kit', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT06851247,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT06851247,['DNA'],['DNA']
+NCT06352866,['Interleukin-6'],['IL-6']
+NCT06352866,"['B-cell maturation protein', 'T cell surface glycoprotein CD3']","['BCMA', 'CD3']"
+NCT06744894,['Exportin-1 protein'],['XPO1']
+NCT06744894,['Proteasome'],['Proteasome']
+NCT06744894,"['casein kinase 1 alpha 1', 'Cereblon', 'DNA-binding protein Ikaros', 'Interleukin-2', 'Interleukin-6', 'Tumor necrosis factor Î±', 'Zinc finger protein Aiolos']","['IFNÎ³', 'CK1Î±', 'CRBN', 'IKZF1', 'IL-2', 'IL-6', 'TNF-Î±', 'IKZF3']"
+NCT06772428,[],[]
+NCT06720324,"['Ribonucleotide reductase', 'RNA polymerase II']","['DNA polymerase III', 'RNR', 'RNA polymerase II']"
+NCT06720324,['DNA'],['DNA']
+NCT06735131,['Programmed cell death protein 1'],['PD-1']
+NCT06735131,['Tubulin beta-1 chain'],['TUBB1']
+NCT06735131,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT06735131,['DNA'],['DNA']
+NCT06730932,['B- and T-lymphocyte attenuator'],['BTLA']
+NCT06730932,['Programmed cell death protein 1'],['PD-1']
+NCT06667908,[],[]
+NCT06667908,['Programmed death-ligand 1'],['PDL1']
+NCT06667908,['DNA'],['DNA']
+NCT06667908,['Tubulin beta-1 chain'],['TUBB1']
+NCT06700395,"['G-protein coupled receptor family C group 5member D', 'T cell surface glycoprotein CD3']","['GPRC5D', 'CD3']"
+NCT06749886,['Tumor necrosis factor ligand superfamily member 11'],['RANKL']
+NCT06749886,['Programmed cell death protein 1'],['PD-1']
+NCT06749886,['Tubulin beta-1 chain'],['TUBB1']
+NCT06171685,"['B-cell maturation protein', 'T cell surface glycoprotein CD3']","['BCMA', 'CD3']"
+NCT06682611,"['Colony stimulating factor 1 receptor', 'Vascular endothelial growth factor receptor']","['CSF-1R', 'VEGFR']"
+NCT06682611,['Programmed cell death protein 1'],['PD-1']
+NCT06682611,['Tubulin'],['Tubulin']
+NCT06682611,['DNA'],['DNA']
+NCT06682611,['DNA'],['DNA']
+NCT06682611,['Tubulin beta-1 chain'],['TUBB1']
+NCT06682611,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT06682611,"['Mammalian target of Rapamycin', 'mTOR Complex 2']","['mTORC1', 'mTORC2']"
+NCT06682611,"['Colony stimulating factor 1 receptor', 'Ephrin type-A receptor 2', 'Fibroblast growth factor receptor 1', 'Fibroblast growth factor receptor 2', 'Nerve growth factor receptor Trk-A', 'Platelet-derived growth factor receptor alpha', 'Platelet-derived growth factor receptor beta', 'RAF serine/threonine protein kinase', 'Serine/threonine-protein kinase B-raf', 'Stem cell growth factor receptor', 'TEK receptor tyrosine kinase', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['Abl', 'BRAF V600E', 'CSF-1R', 'EphA2', 'FGFR1', 'FGFR2', 'TRKA', 'PDGFRÎ±', 'PDGFRÎ²', 'Raf kinase', 'BRAF', 'c-Kit', 'Tie-2', 'RET', 'VEGFR1', 'VEGFR2', 'VEGFR3', 'DDR2', 'FRK', 'MAPK11']"
+NCT06647563,['Programmed cell death protein 1'],['PD-1']
+NCT06647563,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT06647563,['Tubulin beta-1 chain'],['TUBB1']
+NCT06647563,['DNA'],['DNA']
+NCT06647563,['DNA'],['DNA']
+NCT06673693,['Programmed cell death protein 1'],['PD-1']
+NCT06217536,['DNA'],['DNA']
+NCT06613152,[],[]
+NCT06490536,['DNA'],['DNA']
+NCT06490536,['Thymidylate synthase'],['TYMS']
+NCT06490536,[],[]
+NCT06490536,['Thymidylate synthase'],['TYMS']
+NCT06490536,['DNA'],['DNA']
+NCT06490536,['DNA topoisomerase I'],['TOP1']
+NCT06490536,['Programmed cell death protein 1'],['PD-1']
+NCT06490536,['Cytotoxic T-Lymphocyte-Associated Antigen 4'],['CTLA4']
+NCT06490536,['Receptor protein-tyrosine kinase erbB-2'],['HER2']
+NCT06490536,['Receptor protein-tyrosine kinase erbB-2'],['HER2']
+NCT06490536,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT06253637,['Lymphocyte differentiation antigen CD38'],['CD38']
+NCT06578286,['Receptor protein-tyrosine kinase erbB-2'],"['Beta-tubulin ', 'HER2']"
+NCT06519370,"['DNA topoisomerase I', 'Tumor-associated calcium signal transducer 2']","['TOP1', 'TROP2']"
+NCT06519370,['Tubulin beta-1 chain'],['TUBB1']
+NCT06519370,['Thymidylate synthase'],['TYMS']
+NCT06519370,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT06519370,['Tubulin beta-1 chain'],['TUBB1']
+NCT06416410,['GTPase KRas G12C'],['KRAS G12C']
+NCT06416410,['Programmed cell death protein 1'],['PD-1']
+NCT06416410,['Src homology phosphotyrosyl phosphatase 2'],['SHP2']
+NCT06416410,"['Dihydrofolate reductase', 'GAR transformylase', 'Thymidylate synthase']","['DHFR', 'GART', 'TYMS']"
+NCT06416410,['DNA'],['DNA']
+NCT06549595,"['B-lymphocyte antigen CD19', 'T cell surface glycoprotein CD3']","['CD19', 'CD3']"
+NCT06549595,['B-lymphocyte antigen CD20'],['CD20']
+NCT06549595,['DNA'],['DNA']
+NCT06549595,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT06549595,['Tubulin beta-1 chain'],['TUBB1']
+NCT06549595,['Glucocorticoid receptor'],['GR']
+NCT06549595,['DNA'],['DNA']
+NCT06509568,['DNA'],['DNA']
+NCT06509568,['Programmed cell death protein 1'],['PD-1']
+NCT06080165,['Serine/threonine-protein kinase mTOR'],['mTOR']
+NCT06525948,[],['CaN']
+NCT06444412,['Prostate-specific membrane antigen'],['PSMA']
+NCT06562920,['Programmed death-ligand 1'],['PDL1']
+NCT06260033,[],[]
+NCT05901194,"['Fibroblast growth factor receptor 1', 'Fibroblast growth factor receptor 2', 'Fibroblast growth factor receptor 3', 'Fibroblast growth factor receptor 4', 'Platelet-derived growth factor receptor alpha', 'Stem cell growth factor receptor', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['FGFR1', 'FGFR2', 'FGFR3', 'FGFR4', 'PDGFRÎ±', 'c-Kit', 'RET', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT06734182,['Programmed death-ligand 1'],['PDL1']
+NCT06734182,['Receptor protein-tyrosine kinase erbB-2'],"['Beta-tubulin ', 'HER2']"
+NCT06734182,['DNA'],['DNA']
+NCT06422156,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT06422156,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT06422156,['Thymidylate synthase'],['TYMS']
+NCT06422156,['Thymidylate synthase'],['TYMS']
+NCT06881537,['Thymidylate synthase'],['TYMS']
+NCT06881537,['DNA'],['DNA']
+NCT06881537,['Vascular endothelial growth factor A'],['VEGF-A']
+NCT06881537,['Programmed cell death protein 1'],['PD-1']
+NCT06402383,[],[]
+NCT06408194,['B-lymphocyte antigen CD19'],['CD19']
+NCT06300320,"['Rho-associated protein kinase 1', 'Rho-associated protein kinase 2', 'Tyrosine-protein kinase JAK1', 'Tyrosine-protein kinase JAK2']","['ROCK1', 'ROCK2', 'JAK1', 'JAK2']"
+NCT06255379,"['Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT06255379,['Thymidylate synthase'],['TYMS']
+NCT06358638,['Lymphocyte differentiation antigen CD38'],['CD38']
+NCT06358638,['CAMPATH-1 antigen'],['CD52']
+NCT06358638,['Serine/threonine-protein kinase mTOR'],['mTOR']
+NCT06494514,[],['C5']
+NCT06494514,['DNA'],['DNA']
+NCT06494514,['Thymidylate synthase'],['TYMS']
+NCT06494514,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT06297226,['G-protein coupled receptor family C group 5member D'],['GPRC5D']
+NCT06432296,"['Epithelial cell adhesion molecule', 'T cell surface glycoprotein CD3']","['EpCAM', 'CD3']"
+NCT06099366,['Tubulin beta-1 chain'],['TUBB1']
+NCT06099366,['Asparagine'],['ASN']
+NCT06099366,['Glucocorticoid receptor'],['GR']
+NCT06099366,[],['HPRT1']
+NCT06099366,['DNA'],['DNA']
+NCT06099366,['DNA-directed DNA polymerase'],['DNA-directed DNA polymerase']
+NCT06099366,['Dihydrofolate reductase'],['DHFR']
+NCT06099366,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT05679921,['Programmed cell death protein 1'],['PD-1']
+NCT05679921,"['Platelet-derived growth factor receptor alpha', 'Platelet-derived growth factor receptor beta', 'Stem cell growth factor receptor', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['PDGFRÎ±', 'PDGFRÎ²', 'c-Kit', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT06329999,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT06329999,['DNA-directed DNA polymerase'],['DNA-directed DNA polymerase']
+NCT06329999,['Colony stimulating factor 3 receptor'],['CSF-3R']
+NCT06329999,['Tubulin beta-1 chain'],['TUBB1']
+NCT06208462,['Programmed death-ligand 1'],['PDL1']
+NCT06208462,"['Fibroblast growth factor receptor 1', 'Fibroblast growth factor receptor 2', 'Fibroblast growth factor receptor 3', 'Fibroblast growth factor receptor 4', 'Platelet-derived growth factor receptor alpha', 'Stem cell growth factor receptor', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['FGFR1', 'FGFR2', 'FGFR3', 'FGFR4', 'PDGFRÎ±', 'c-Kit', 'RET', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT06208462,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT06208462,['DNA'],['DNA']
+NCT05967182,['Programmed cell death protein 1'],['PD-1']
+NCT05967182,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT05967182,['DNA'],['DNA']
+NCT06077760,[],[]
+NCT06077760,['Programmed cell death protein 1'],['PD-1']
+NCT05995041,[],[]
+NCT06017323,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT06017323,['Tubulin beta-1 chain'],['TUBB1']
+NCT06017323,['Cholecystokinin receptors'],['CCK receptor']
+NCT06109207,['Programmed cell death protein 1'],['PD-1']
+NCT06109207,"['Cyclin-dependent kinase 4', 'Cyclin-dependent kinase 6']","['CDK4', 'CDK6']"
+NCT06081595,['Poly'],['PARP']
+NCT06081595,"['SRC inhibitors(Tyrosine-protein kinase SRC inhibitors)', 'Stem cell growth factor receptor', 'Vascular endothelial growth factor receptor 2']","['SRC', 'c-Kit', 'VEGFR2']"
+NCT06109064,['Apoptosis regulator Bcl-2'],['Bcl-2']
+NCT06109064,"['DNA', 'DNA (cytosine-5)-methyltransferase 3A', 'DNA (cytosine-5)-methyltransferase 3B']","['DNMT1', 'DNMT3A', 'DNMT3B']"
+NCT06109064,['DNA'],['DNMT1']
+NCT06008119,"['Dual specificity mitogen-activated protein kinase kinase 1', 'Dual specificity mitogen-activated protein kinase kinase 2']","['MEK1', 'MEK2']"
+NCT06008119,[],['BRAF V600E']
+NCT06008119,['Vascular endothelial growth factor A'],['VEGF-A']
+NCT06008119,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT06321887,[],['Fe']
+NCT05863195,['Vascular endothelial growth factor A'],['VEGF-A']
+NCT05863195,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT05863195,['Thymidylate synthase'],['TYMS']
+NCT05863195,['Thymidylate synthase'],['TYMS']
+NCT05863195,['Human herpesvirus 1 DNA polymerase'],['UL30']
+NCT05863195,['DNA topoisomerase I'],['TOP1']
+NCT05863195,[],[]
+NCT05863195,['DNA'],['DNA']
+NCT05863195,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT05318469,[],['GluCls']
+NCT05318469,['Programmed cell death protein 1'],['PD-1']
+NCT06080893,[],[]
+NCT05888844,['Programmed death-ligand 1'],['PDL1']
+NCT06092957,['DNA'],['DNA']
+NCT06092957,['Programmed cell death protein 1'],['PD-1']
+NCT06092957,['Programmed cell death protein 1'],['PD-1']
+NCT06092957,['Programmed death-ligand 1'],['PDL1']
+NCT06045689,['Transforming growth factor beta'],['TGF-Î²']
+NCT06057168,[],[]
+NCT06057168,[],[]
+NCT06015568,"['c-Met inhibitors(Hepatocyte growth factor receptor inhibitors)', 'Epidermal growth factor receptor erbB1']","['c-Met', 'EGFR']"
+NCT06015568,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT06020833,['Hypoxia-inducible factor prolyl hydroxylase'],['HIF-PHs']
+NCT06020833,['Retinoic acid receptors'],['RARs']
+NCT06809426,['Prostate-specific membrane antigen'],['PSMA']
+NCT03529448,['Cannabinoid receptor'],['CB']
+NCT03529448,['DNA'],['DNA']
+NCT05907304,"['C-Raf kinase', 'Serine/threonine-protein kinase B-raf']","['CRAF', 'BRAF']"
+NCT05907304,"['Dual specificity mitogen-activated protein kinase kinase 1', 'Dual specificity mitogen-activated protein kinase kinase 2']","['MEK1', 'MEK2']"
+NCT05918250,[],[]
+NCT05453396,"['B-lymphocyte antigen CD19', 'DNA']","['CD19', 'DNA']"
+NCT05553041,['Prostate-specific antigen'],['KLK3']
+NCT06041425,['Opioid receptors'],['Opioid receptors']
+NCT06041425,['Opioid receptors'],['Opioid receptors']
+NCT05770531,"['DNA topoisomerase I', 'Tumor-associated calcium signal transducer 2']","['TOP1', 'TROP2']"
+NCT06007846,[],[]
+NCT05954312,['Kelch like ECH associated protein 1'],['KEAP1']
+NCT05777278,['c-Met inhibitors(Hepatocyte growth factor receptor inhibitors)'],['c-Met']
+NCT05777278,['Tubulin beta-1 chain'],['TUBB1']
+NCT05850234,"['B-cell maturation protein', 'B-lymphocyte antigen CD19']","['BCMA', 'CD19']"
+NCT05687110,[],[]
+NCT05961696,"['B-lymphocyte antigen CD20', 'T cell surface glycoprotein CD3']","['CD20', 'CD3']"
+NCT05751265,['Programmed cell death protein 1'],['PD-1']
+NCT05751265,['Thymidylate synthase'],['TYMS']
+NCT05751265,['Tubulin beta-1 chain'],['TUBB1']
+NCT05443425,[],['FABP6']
+NCT05443425,['Dihydroorotate dehydrogenase'],['DHODH']
+NCT05812807,['Programmed cell death protein 1'],['PD-1']
+NCT05926960,['Serine/threonine-protein kinase B-raf'],['BRAF']
+NCT05926960,"['Dual specificity mitogen-activated protein kinase kinase 1', 'Dual specificity mitogen-activated protein kinase kinase 2']","['MEK1', 'MEK2']"
+NCT05926960,['Programmed cell death protein 1'],['PD-1']
+NCT05926960,['Cytotoxic T-Lymphocyte-Associated Antigen 4'],['CTLA4']
+NCT05926960,['Programmed cell death protein 1'],['PD-1']
+NCT05443464,[],[]
+NCT05894837,['Programmed cell death protein 1'],['PD-1']
+NCT05894837,"['Colony stimulating factor 1 receptor', 'Ephrin type-A receptor 2', 'Fibroblast growth factor receptor 1', 'Fibroblast growth factor receptor 2', 'Nerve growth factor receptor Trk-A', 'Platelet-derived growth factor receptor alpha', 'Platelet-derived growth factor receptor beta', 'RAF serine/threonine protein kinase', 'Serine/threonine-protein kinase B-raf', 'Stem cell growth factor receptor', 'TEK receptor tyrosine kinase', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['Abl', 'BRAF V600E', 'CSF-1R', 'EphA2', 'FGFR1', 'FGFR2', 'TRKA', 'PDGFRÎ±', 'PDGFRÎ²', 'Raf kinase', 'BRAF', 'c-Kit', 'Tie-2', 'RET', 'VEGFR1', 'VEGFR2', 'VEGFR3', 'DDR2', 'FRK', 'MAPK11']"
+NCT05400902,['DNA'],['DNA']
+NCT05400902,[],[]
+NCT05400902,['Thymidylate synthase'],['TYMS']
+NCT05400902,['Programmed cell death protein 1'],['PD-1']
+NCT05400902,['Vascular endothelial growth factor A'],['VEGF-A']
+NCT05885464,['T-cell antigen CD7'],['CD7']
+NCT05976997,"['Phosphatidylinositol 3 kinase delta', 'Phosphatidylinositol 3 kinase gamma']","['PI3KÎ´', 'PI3KÎ³']"
+NCT05976997,['Histone deacetylase'],['HDAC']
+NCT05716516,['Estrogen receptors'],['ER']
+NCT05848999,['MSLN inhibitors(Mesothelin inhibitors)'],['MSLN']
+NCT05843448,"['Indoleamine 2,3-dioxygenase', 'Programmed death-ligand 1']","['IDO1', 'PDL1']"
+NCT05843448,['Programmed cell death protein 1'],['PD-1']
+NCT05701709,"['DNA topoisomerase I', 'nectin-4 inhibitors(Nectin-4 inhibitors)']","['TOP1', 'NECTIN4']"
+NCT05371054,['Apoptosis regulator Bcl-2'],['Bcl-2']
+NCT05371054,['Cyclin-dependent kinase 9'],['CDK9']
+NCT05371054,['Glucocorticoid receptor'],['GR']
+NCT05661591,['Histone-lysine N-methyltransferase EZH2'],['EZH2']
+NCT05661591,['Cytochrome P450 51'],['CYP51A1']
+NCT05715398,['Src homology phosphotyrosyl phosphatase 2'],['SHP2']
+NCT05715398,"['Stem cell growth factor receptor', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['c-Kit', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT05675813,['DNA'],['DNA']
+NCT05675813,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT05675813,['Tubulin beta-1 chain'],['TUBB1']
+NCT05675813,['Glucocorticoid receptor'],['GR']
+NCT05675813,['DNA'],['DNMT1']
+NCT05675813,['Exportin-1 protein'],['XPO1']
+NCT05675813,"['Phosphatidylinositol 3 kinase delta', 'Phosphatidylinositol 3 kinase gamma']","['PI3KÎ´', 'PI3KÎ³']"
+NCT05675813,['Programmed cell death protein 1'],['PD-1']
+NCT05675813,['Histone deacetylase'],['HDAC']
+NCT05716113,['T-cell antigen CD7'],['CD7']
+NCT05784870,[],[]
+NCT05722795,"['Bcr-Abl tyrosine kinase', 'Platelet-derived growth factor receptor beta', 'Stem cell growth factor receptor']","['BCR-ABL1', 'PDGFRÎ²', 'c-Kit']"
+NCT05870995,['Ribonucleotide reductase'],['RNR']
+NCT05870995,['DNA-directed DNA polymerase'],['DNA-directed DNA polymerase']
+NCT05870995,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT05870995,['Apoptosis regulator Bcl-2'],['Bcl-2']
+NCT05870995,"['Ribonucleotide reductase', 'RNA polymerase II']","['DNA polymerase III', 'RNR', 'RNA polymerase II']"
+NCT05870995,['DNA'],['DNA']
+NCT05870995,['DNA'],['DNA']
+NCT05679258,['Lymphocyte differentiation antigen CD38'],['CD38']
+NCT05608785,"['Programmed cell death protein 1', 'Receptor protein-tyrosine kinase erbB-2']","['PD-1', 'HER2']"
+NCT05608785,['DNA'],['DNA']
+NCT05608785,['Thymidylate synthase'],['TYMS']
+NCT05608785,['Claudin 18.2'],['CLDN18.2']
+NCT05608785,['Programmed death-ligand 1'],['PDL1']
+NCT05608785,"['Stem cell growth factor receptor', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['c-Kit', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT05668767,"['Colony stimulating factor 1 receptor', 'Fibroblast growth factor receptor 1', 'Vascular endothelial growth factor receptor']","['CSF-1R', 'FGFR1', 'VEGFR']"
+NCT05668767,['Programmed death-ligand 1'],['PDL1']
+NCT05668767,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT05668767,['DNA'],['DNA']
+NCT05668767,['DNA'],['DNA']
+NCT05669807,['Programmed cell death protein 1'],['PD-1']
+NCT05669807,['Tubulin beta-1 chain'],['TUBB1']
+NCT05669807,['DNA topoisomerase I'],['TOP1']
+NCT05990998,['Somatostatin receptor'],['SSTR']
+NCT05990998,['Fibroblast activation protein alpha'],['FAP']
+NCT05198843,"['Bcr-Abl tyrosine kinase', 'Ephrin type-A receptor 2']","['BCR-ABL1', 'EphA2', 'FYN']"
+NCT05208762,['Programmed death-ligand 1'],"['Beta-tubulin ', 'PDL1']"
+NCT05208762,['Programmed cell death protein 1'],['PD-1']
+NCT05425862,['G-Quadruplex'],['G4']
+NCT05425862,"['PARP1 inhibitors(Poly (ADP-Ribose) polymerase 1 inhibitors)', 'PARP2 inhibitors(Poly (ADP-Ribose) Polymerase 2 inhibitors)']","['PARP1', 'PARP2']"
+NCT04892277,['DNA'],['DNA']
+NCT04892277,['DNA'],['DNA']
+NCT04892277,"['Ribonucleotide reductase', 'RNA polymerase II']","['DNA polymerase III', 'RNR', 'RNA polymerase II']"
+NCT05521412,['Prostate-specific membrane antigen'],['PSMA']
+NCT05489731,"['Neurotrophic tyrosine kinase receptor', 'Serine/threonine-protein kinase Aurora-A']","['NTRK', 'Aurora A']"
+NCT05489731,[],[]
+NCT05285358,['DNA'],['DNA']
+NCT05285358,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT05285358,['Tubulin beta-1 chain'],['TUBB1']
+NCT05322135,[],[]
+NCT05496231,[],[]
+NCT05496231,[],[]
+NCT05779514,[],['GP IIb/IIIa']
+NCT05111574,[],[]
+NCT05111574,['Programmed cell death protein 1'],['PD-1']
+NCT05491512,['DNA'],['DNA']
+NCT05491512,['DNA'],['DNA']
+NCT05491512,['Thymidylate synthase'],['TYMS']
+NCT05491512,['Tubulin beta-1 chain'],['TUBB1']
+NCT06469138,['AXL receptor tyrosine kinase'],['AXL']
+NCT05463601,['Colony stimulating factor 3 receptor'],['CSF-3R']
+NCT05463601,"['Cyclin-dependent kinase 4', 'Cyclin-dependent kinase 6']","['CDK4', 'CDK6']"
+NCT05463601,['Aromatase'],['aromatase']
+NCT05463601,['Estrogen receptors'],['ER']
+NCT05463601,"['Aromatase', 'Estrogen receptors']","['aromatase', 'ER']"
+NCT05463601,['Estrogen receptors'],['ER']
+NCT05406466,['Programmed cell death protein 1'],['PD-1']
+NCT05406466,"['Fibroblast growth factor receptor 1', 'Fibroblast growth factor receptor 2', 'Fibroblast growth factor receptor 3', 'Fibroblast growth factor receptor 4', 'Platelet-derived growth factor receptor alpha', 'Stem cell growth factor receptor', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['FGFR1', 'FGFR2', 'FGFR3', 'FGFR4', 'PDGFRÎ±', 'c-Kit', 'RET', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT05465343,['EGFR T790M'],['EGFR T790M']
+NCT05480865,['Src homology phosphotyrosyl phosphatase 2'],['SHP2']
+NCT05480865,['GTPase KRas G12C'],['KRAS G12C']
+NCT04978727,['Baculoviral IAP repeat-containing protein 5'],['survivin']
+NCT04978727,['Granulocyte-macrophage colony-stimulating factor receptor'],['CSF-2R']
+NCT04978727,[],[]
+NCT05186545,"['Colony stimulating factor 1 receptor', 'Fibroblast growth factor receptor 1', 'Vascular endothelial growth factor receptor']","['CSF-1R', 'FGFR1', 'VEGFR']"
+NCT05186545,['Estrogen receptors'],['ER']
+NCT05186545,['Histone deacetylase'],['HDAC']
+NCT05381038,['DNA'],['DNMT1']
+NCT05381038,['Tubulin beta-1 chain'],['TUBB1']
+NCT05381038,['Tubulin beta-1 chain'],['TUBB1']
+NCT05381038,['DNA topoisomerase I'],['TOP1']
+NCT05429398,['Phosphatidylinositol 3 kinase delta'],['PI3KÎ´']
+NCT05429398,['Programmed cell death protein 1'],['PD-1']
+NCT05362409,[],[]
+NCT04655391,[],[]
+NCT04655391,"['DNA', 'DNA (cytosine-5)-methyltransferase 3A', 'DNA (cytosine-5)-methyltransferase 3B']","['DNMT1', 'DNMT3A', 'DNMT3B']"
+NCT04655391,[],[]
+NCT04655391,[],[]
+NCT04655391,[],[]
+NCT04655391,['Isocitrate dehydrogenase [NADP] cytoplasmic'],['IDH1']
+NCT04655391,['Apoptosis regulator Bcl-2'],['Bcl-2']
+NCT05600309,['Lymphocyte activation gene 3 protein'],['LAG3']
+NCT05600309,['Programmed cell death protein 1'],['PD-1']
+NCT05600309,"['Colony stimulating factor 1 receptor', 'Ephrin type-A receptor 2', 'Fibroblast growth factor receptor 1', 'Fibroblast growth factor receptor 2', 'Nerve growth factor receptor Trk-A', 'Platelet-derived growth factor receptor alpha', 'Platelet-derived growth factor receptor beta', 'RAF serine/threonine protein kinase', 'Serine/threonine-protein kinase B-raf', 'Stem cell growth factor receptor', 'TEK receptor tyrosine kinase', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['Abl', 'BRAF V600E', 'CSF-1R', 'EphA2', 'FGFR1', 'FGFR2', 'TRKA', 'PDGFRÎ±', 'PDGFRÎ²', 'Raf kinase', 'BRAF', 'c-Kit', 'Tie-2', 'RET', 'VEGFR1', 'VEGFR2', 'VEGFR3', 'DDR2', 'FRK', 'MAPK11']"
+NCT05600309,"['Thymidine phosphorylase', 'Thymidylate synthase']","['TYMP', 'TYMS']"
+NCT05085054,[],[]
+NCT05389293,"['B-lymphocyte antigen CD20', 'T cell surface glycoprotein CD3']","['CD20', 'CD3']"
+NCT05389293,['Tyrosine-protein kinase BTK'],['BTK']
+NCT05393804,['B-cell maturation protein'],['BCMA']
+NCT05393804,['B-cell maturation protein'],['BCMA']
+NCT05479812,['Interleukin-2'],['IL-2']
+NCT05479812,['Programmed cell death protein 1'],['PD-1']
+NCT05055063,['B-cell maturation protein'],"['Beta-tubulin ', 'BCMA']"
+NCT05135715,['Receptor protein-tyrosine kinase erbB-2'],"['Beta-tubulin ', 'HER2']"
+NCT05198934,['GTPase KRas G12C'],['KRAS G12C']
+NCT05198934,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT05198934,['DNA-directed DNA polymerase'],['DNA-directed DNA polymerase']
+NCT05198934,"['Thymidine phosphorylase', 'Thymidylate synthase']","['TYMP', 'TYMS']"
+NCT05198934,"['Colony stimulating factor 1 receptor', 'Ephrin type-A receptor 2', 'Fibroblast growth factor receptor 1', 'Fibroblast growth factor receptor 2', 'Nerve growth factor receptor Trk-A', 'Platelet-derived growth factor receptor alpha', 'Platelet-derived growth factor receptor beta', 'RAF serine/threonine protein kinase', 'Serine/threonine-protein kinase B-raf', 'Stem cell growth factor receptor', 'TEK receptor tyrosine kinase', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['Abl', 'BRAF V600E', 'CSF-1R', 'EphA2', 'FGFR1', 'FGFR2', 'TRKA', 'PDGFRÎ±', 'PDGFRÎ²', 'Raf kinase', 'BRAF', 'c-Kit', 'Tie-2', 'RET', 'VEGFR1', 'VEGFR2', 'VEGFR3', 'DDR2', 'FRK', 'MAPK11']"
+NCT05327582,['Programmed death-ligand 1'],['PDL1']
+NCT05327582,"['Fibroblast growth factor receptor 1', 'Fibroblast growth factor receptor 2', 'Fibroblast growth factor receptor 3', 'Fibroblast growth factor receptor 4', 'Platelet-derived growth factor receptor alpha', 'Stem cell growth factor receptor', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['FGFR1', 'FGFR2', 'FGFR3', 'FGFR4', 'PDGFRÎ±', 'c-Kit', 'RET', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT05327582,['Tubulin beta-1 chain'],['TUBB1']
+NCT05317325,[],[]
+NCT04826016,['C-X-C motif chemokine receptor 4'],['CXCR4']
+NCT04826016,['Tubulin beta-1 chain'],['TUBB1']
+NCT04826016,['Tubulin beta-1 chain'],['TUBB1']
+NCT05315700,"['Epidermal growth factor receptor erbB1', 'Receptor protein-tyrosine kinase erbB-2']","['EGFR', 'HER2']"
+NCT05024305,[],[]
+NCT05081193,['Androgen Receptor'],['AR']
+NCT05081193,['Androgen Receptor'],['AR']
+NCT05231850,['Programmed cell death protein 1'],['PD-1']
+NCT05296772,['Interleukin-21'],['IL-21']
+NCT05296772,['Interleukin 21 Receptor'],['IL-21R']
+NCT05296772,['Programmed cell death protein 1'],['PD-1']
+NCT05302921,['Programmed cell death protein 1'],['PD-1']
+NCT05302921,['Cytotoxic T-Lymphocyte-Associated Antigen 4'],['CTLA4']
+NCT05636566,[],[]
+NCT05636566,['Gamma-aminobutyric acid A receptor'],['GABAA receptor']
+NCT05636566,['Adrenergic receptors alpha-2'],['ADRA2']
+NCT05204628,"['Anaplastic lymphoma kinase', 'Proto-oncogene tyrosine-protein kinase ROS']","['ALK', 'ROS1']"
+NCT05204628,"['Anaplastic lymphoma kinase', 'c-Met inhibitors(Hepatocyte growth factor receptor inhibitors)', 'Macrophage-stimulating protein receptor', 'Proto-oncogene tyrosine-protein kinase ROS']","['ALK', 'c-Met', 'MST1R', 'ROS1']"
+NCT04119830,['Programmed cell death protein 1'],['PD-1']
+NCT04119830,['Toll like receptor 3'],['TLR3']
+NCT04591028,[],[]
+NCT05239182,['Glycogen synthase kinase-3 beta'],['GSK-3Î²']
+NCT05239182,['Programmed cell death protein 1'],['PD-1']
+NCT05239182,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT05239182,['Tubulin beta-1 chain'],['TUBB1']
+NCT04965077,['Tumor necrosis factor receptor superfamily member 5'],['CD40']
+NCT05305859,['Apoptosis regulator Bcl-2'],['Bcl-2']
+NCT05305859,['Histone deacetylase'],['HDAC']
+NCT05305859,['DNA'],['DNMT1']
+NCT05111366,['Programmed death-ligand 1'],['PDL1']
+NCT05111366,[],[]
+NCT04956276,['Superoxide dismutase'],['SOD1']
+NCT05796089,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT05796089,['DNA'],['DNA']
+NCT05796089,['DNA'],['DNA']
+NCT05796089,['Programmed death-ligand 1'],['PDL1']
+NCT05183958,['Programmed cell death protein 1'],['PD-1']
+NCT05067283,['GTPase KRas G12C'],['KRAS G12C']
+NCT05067283,['Programmed cell death protein 1'],['PD-1']
+NCT05067283,['DNA'],['DNA']
+NCT05067283,"['Dihydrofolate reductase', 'GAR transformylase', 'Thymidylate synthase']","['DHFR', 'GART', 'TYMS']"
+NCT05067283,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT05067283,['DNA'],['DNA']
+NCT05067283,[],[]
+NCT05067283,['Thymidylate synthase'],['TYMS']
+NCT05078671,"['PARP1 inhibitors(Poly (ADP-Ribose) polymerase 1 inhibitors)', 'PARP2 inhibitors(Poly (ADP-Ribose) Polymerase 2 inhibitors)', 'Poly']","['PARP1', 'PARP2', 'PARP3']"
+NCT05078671,[],"['CYP3A4', 'CYP3A5', 'CYP3A7']"
+NCT05170334,"['Dual specificity mitogen-activated protein kinase kinase 1', 'Dual specificity mitogen-activated protein kinase kinase 2']","['MEK1', 'MEK2']"
+NCT05170334,['Histone deacetylase'],['HDAC']
+NCT04372927,['DNA'],['DNA']
+NCT04372927,['Programmed death-ligand 1'],['PDL1']
+NCT04372927,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT04372927,"['Dihydrofolate reductase', 'GAR transformylase', 'Thymidylate synthase']","['DHFR', 'GART', 'TYMS']"
+NCT05155189,[],[]
+NCT05155189,"['Fibroblast growth factor receptor 1', 'Fibroblast growth factor receptor 2', 'Fibroblast growth factor receptor 3', 'Fibroblast growth factor receptor 4', 'Platelet-derived growth factor receptor alpha', 'Stem cell growth factor receptor', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['FGFR1', 'FGFR2', 'FGFR3', 'FGFR4', 'PDGFRÎ±', 'c-Kit', 'RET', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT04837196,"[""Wilms' Tumour 1""]",['WT1']
+NCT04837196,['Programmed cell death protein 1'],['PD-1']
+NCT05114720,[],"['Bacterial DNA gyrase', 'Topoisomerase IV']"
+NCT05114720,['Tubulin beta-1 chain'],['TUBB1']
+NCT05114720,['Tubulin beta-1 chain'],['TUBB1']
+NCT05114720,['DNA'],['DNA']
+NCT05114720,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT05001347,"[""5'-nucleotidase""]",['CD73']
+NCT04999540,['Histone deacetylase'],['HDAC']
+NCT04999540,['Estrogen receptors'],['ER']
+NCT05627778,['Prostate-specific membrane antigen'],['PSMA']
+NCT05627778,[],[]
+NCT04337177,['DNA topoisomerase I'],['TOP1']
+NCT04337177,['DNA'],['DNA']
+NCT04891809,['Lymphocyte differentiation antigen CD38'],['CD38']
+NCT04891809,"['casein kinase 1 alpha 1', 'Cereblon', 'DNA-binding protein Ikaros', 'Interleukin-2', 'Interleukin-6', 'Tumor necrosis factor Î±', 'Zinc finger protein Aiolos']","['IFNÎ³', 'CK1Î±', 'CRBN', 'IKZF1', 'IL-2', 'IL-6', 'TNF-Î±', 'IKZF3']"
+NCT04891809,['Glucocorticoid receptor'],['GR']
+NCT05061537,[],[]
+NCT05061537,['Programmed cell death protein 1'],['PD-1']
+NCT05083481,['diacylglycerol kinase zeta'],['DGKÎ¶']
+NCT05083481,['Programmed cell death protein 1'],['PD-1']
+NCT05008224,['Programmed cell death protein 1'],['PD-1']
+NCT05008224,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT05008224,['Tubulin beta-1 chain'],['TUBB1']
+NCT05008224,['DNA'],['DNA']
+NCT05008224,[],[]
+NCT05008224,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT05008224,['DNA'],['DNA']
+NCT05008224,['Tubulin beta-1 chain'],['TUBB1']
+NCT05008224,['DNA'],['DNA']
+NCT05008224,['Glucocorticoid receptor'],['GR']
+NCT04933903,['Cytotoxic T-Lymphocyte-Associated Antigen 4'],['CTLA4']
+NCT04933903,['Programmed cell death protein 1'],['PD-1']
+NCT04982900,['EGFR T790M'],['EGFR T790M']
+NCT04278651,[],[]
+NCT04278651,[],[]
+NCT04985851,['Programmed death-ligand 1'],['PDL1']
+NCT04985851,"['Stem cell growth factor receptor', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['c-Kit', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT04003896,"['Cyclin-dependent kinase 4', 'Cyclin-dependent kinase 6']","['CDK4', 'CDK6']"
+NCT05017012,[],[]
+NCT05017012,['Programmed cell death protein 1'],['PD-1']
+NCT05017012,"['Dihydrofolate reductase', 'GAR transformylase', 'Thymidylate synthase']","['DHFR', 'GART', 'TYMS']"
+NCT05017012,['DNA'],['DNA']
+NCT05017012,['Tubulin beta-1 chain'],['TUBB1']
+NCT05017012,['Tubulin beta-1 chain'],['TUBB1']
+NCT05017012,"['Protein-tyrosine kinases', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['Protein-tyrosine kinases', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT05017012,['DNA'],['DNA']
+NCT05039931,"['CD3e molecule', 'Inactive tyrosine-protein kinase transmembrane receptor ROR1', 'Programmed death-ligand 1', 'Tumor necrosis factor receptor superfamily member 9']","['CD3Îµ', 'ROR1', 'PDL1', '4-1BB']"
+NCT05002270,['GTPase KRas G12C'],['KRAS G12C']
+NCT05002270,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT05103891,"['Dual specificity mitogen-activated protein kinase kinase 1', 'Dual specificity mitogen-activated protein kinase kinase 2']","['MEK1', 'MEK2']"
+NCT05078138,['Erythropoietin receptor'],['EPO receptor']
+NCT04826107,['Receptor protein-tyrosine kinase erbB-2'],"['Beta-tubulin ', 'HER2']"
+NCT04955886,"['Colony stimulating factor 1 receptor', 'Fibroblast growth factor receptor 1', 'Vascular endothelial growth factor receptor']","['CSF-1R', 'FGFR1', 'VEGFR']"
+NCT04955886,['Programmed cell death protein 1'],['PD-1']
+NCT04807166,"['Stem cell growth factor receptor', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['c-Kit', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT04807166,['Tubulin beta-1 chain'],['TUBB1']
+NCT04807166,['DNA'],['DNA']
+NCT04877613,"['Ribonucleotide reductase', 'RNA polymerase II']","['DNA polymerase III', 'RNR', 'RNA polymerase II']"
+NCT04877613,['DNA'],['DNA']
+NCT05075122,['Programmed cell death protein 1'],['PD-1']
+NCT05075122,['Granulocyte-macrophage colony-stimulating factor receptor'],['CSF-2R']
+NCT04517227,['Programmed death-ligand 1'],['PDL1']
+NCT04924101,['Programmed cell death protein 1'],['PD-1']
+NCT04924101,['Leukocyte immunoglobulin-like receptor subfamily B member 2'],['LILRB2']
+NCT04924101,['CD27 antigen'],['CD27']
+NCT04924101,"['Fibroblast growth factor receptor 1', 'Fibroblast growth factor receptor 2', 'Fibroblast growth factor receptor 3', 'Fibroblast growth factor receptor 4', 'Platelet-derived growth factor receptor alpha', 'Stem cell growth factor receptor', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['FGFR1', 'FGFR2', 'FGFR3', 'FGFR4', 'PDGFRÎ±', 'c-Kit', 'RET', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT04924101,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT04924101,['DNA'],['DNA']
+NCT04924101,['DNA'],['DNA']
+NCT04898634,"['Kallikrein 2', 'T cell surface glycoprotein CD3']","['KLK2', 'CD3']"
+NCT04906395,[],[]
+NCT04906395,['Estrogen receptors'],['ER']
+NCT04906395,"['Aromatase', 'Estrogen receptors']","['aromatase', 'ER']"
+NCT04906395,['Aromatase'],['aromatase']
+NCT04906395,['Aromatase'],['aromatase']
+NCT04937972,"['Programmed death-ligand 1', 'Transforming growth factor beta receptor 2']","['PDL1', 'TGFBR2']"
+NCT04937972,['Poly'],['PARP']
+NCT04946890,"['Tyrosine-protein kinase Mer', 'Tyrosine-protein kinase receptor FLT3']","['MerTK', 'FLT3']"
+NCT04961788,['Programmed cell death protein 1'],['PD-1']
+NCT04961788,['DNA'],['DNA']
+NCT04961788,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT04846920,['Endothelial PAS domain-containing protein 1'],['HIF-2Î±']
+NCT04808570,"['Phosphatidylinositol 3 kinase alpha', 'Phosphatidylinositol 3 kinase delta']","['PI3KÎ±', 'PI3KÎ´']"
+NCT04717531,"['Epidermal growth factor receptor erbB1', 'Receptor protein-tyrosine kinase erbB-2', 'Receptor protein-tyrosine kinase erbB-4']","['EGFR', 'HER2', 'HER4']"
+NCT04717531,['Receptor protein-tyrosine kinase erbB-2'],['HER2']
+NCT04717531,['Receptor protein-tyrosine kinase erbB-2'],['HER2']
+NCT04717531,['Tubulin beta-1 chain'],['TUBB1']
+NCT04717531,"['DNA', 'Top II inhibitors (Topoisomerase II inhibitors)']","['DNA', 'TOP2']"
+NCT04717531,['DNA'],['DNA']
+NCT04938297,['B-lymphocyte antigen CD20'],['CD20']
+NCT04938297,"['casein kinase 1 alpha 1', 'Cereblon', 'DNA-binding protein Ikaros', 'Interleukin-2', 'Interleukin-6', 'Tumor necrosis factor Î±', 'Zinc finger protein Aiolos']","['IFNÎ³', 'CK1Î±', 'CRBN', 'IKZF1', 'IL-2', 'IL-6', 'TNF-Î±', 'IKZF3']"
+NCT04938297,['Tyrosine-protein kinase BTK'],['BTK']
+NCT04902885,"['Cyclin-dependent kinase 4', 'Cyclin-dependent kinase 6']","['CDK4', 'CDK6']"
+NCT04902885,['DNA'],['DNA']
+NCT04902885,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT04902885,['DNA topoisomerase I'],['TOP1']
+NCT06669013,['Disialoganglioside GD2'],['GD2']
+NCT05893654,['DNA'],['DNA']
+NCT04912765,['Programmed cell death protein 1'],['PD-1']
+NCT04868747,['Sodium channel alpha subunit'],['SCN1A']
+NCT04868747,[],[]
+NCT04954001,"['Dual specificity mitogen-activated protein kinase kinase 1', 'Dual specificity mitogen-activated protein kinase kinase 2']","['MEK1', 'MEK2']"
+NCT04649476,['Programmed cell death protein 1'],['PD-1']
+NCT04649476,['Tubulin beta-1 chain'],['TUBB1']
+NCT04649476,['DNA'],['DNA']
+NCT04649476,['Thymidylate synthase'],['TYMS']
+NCT04965155,['Lymphocyte differentiation antigen CD38'],['CD38']
+NCT04965155,['Glucocorticoid receptor'],['GR']
+NCT04731467,[],['CEACAM1']
+NCT04731467,['Programmed cell death protein 1'],['PD-1']
+NCT04731467,['Tubulin beta-1 chain'],['TUBB1']
+NCT04731467,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT04731467,[],['C5']
+NCT04731467,['Thymidylate synthase'],['TYMS']
+NCT04749394,['Programmed cell death protein 1'],['PD-1']
+NCT04749394,"['SRC inhibitors(Tyrosine-protein kinase SRC inhibitors)', 'Stem cell growth factor receptor', 'Vascular endothelial growth factor receptor 2']","['SRC', 'c-Kit', 'VEGFR2']"
+NCT04508309,[],[]
+NCT04508309,[],[]
+NCT04923529,"['Thymidine phosphorylase', 'Thymidylate synthase']","['TYMP', 'TYMS']"
+NCT04721015,"['Apoptosis regulator Bcl-X', 'Epidermal growth factor receptor erbB1']","['Bcl-XL', 'EGFR']"
+NCT04721015,['Tubulin beta-1 chain'],['TUBB1']
+NCT04721015,['EGFR T790M'],"['EGFR L858R', 'EGFR-Ex19del', 'EGFR T790M']"
+NCT04709731,"['Bcr-Abl tyrosine kinase', 'Protein-tyrosine kinases']","['BCR-ABL1', 'Protein-tyrosine kinases']"
+NCT04688983,"['Bcr-Abl tyrosine kinase', 'Protein-tyrosine kinases']","['BCR-ABL1', 'Protein-tyrosine kinases']"
+NCT04688983,"['B-lymphocyte antigen CD19', 'T cell surface glycoprotein CD3']","['CD19', 'CD3']"
+NCT04688983,"['Bcr-Abl tyrosine kinase', 'Platelet-derived growth factor receptor beta', 'Stem cell growth factor receptor']","['BCR-ABL1', 'PDGFRÎ²', 'c-Kit']"
+NCT04471974,['Bromodomain and extra terminal domain protein'],['BET']
+NCT04471974,['Androgen Receptor'],['AR']
+NCT04471974,['Programmed cell death protein 1'],['PD-1']
+NCT04640246,[],[]
+NCT04942730,"['Ribonucleotide reductase', 'RNA polymerase II']","['DNA polymerase III', 'RNR', 'RNA polymerase II']"
+NCT04942730,[],[]
+NCT04942730,['DNA'],['DNA']
+NCT04942730,['DNA'],['DNA']
+NCT04942730,"[""Inosine-5'-monophosphate dehydrogenase""]",['IMPDH']
+NCT04942730,[],['CaN']
+NCT04943757,[],[]
+NCT04943757,['DNA'],['DNA']
+NCT04890392,['Programmed cell death protein 1'],['PD-1']
+NCT04890392,['Thymidylate synthase'],['TYMS']
+NCT04890392,['DNA'],['DNA']
+NCT05906615,['Sodium channel alpha subunit'],['SCN1A']
+NCT04634071,[],['nAChRÎ±4&Î²2']
+NCT04634071,['Dopamine transporter'],"['5-HT3A receptor', 'SLC6A2', 'CHRNA3', 'DAT']"
+NCT04605185,"['C-Raf kinase', 'Platelet-derived growth factor receptor beta', 'Vascular endothelial growth factor receptor']","['CRAF', 'PDGFRÎ²', 'VEGFR']"
+NCT04605185,['Programmed cell death protein 1'],['PD-1']
+NCT05549778,[],[]
+NCT05549778,['Steroid 17-alpha-hydroxylase'],['CYP17A1']
+NCT04622566,"['Fibroblast growth factor receptor 1', 'Fibroblast growth factor receptor 2', 'Fibroblast growth factor receptor 3', 'Fibroblast growth factor receptor 4', 'Platelet-derived growth factor receptor alpha', 'Stem cell growth factor receptor', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['FGFR1', 'FGFR2', 'FGFR3', 'FGFR4', 'PDGFRÎ±', 'c-Kit', 'RET', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT04622566,['Programmed cell death protein 1'],['PD-1']
+NCT04686383,[],[]
+NCT04493060,['Programmed cell death protein 1'],['PD-1']
+NCT04493060,"['PARP1 inhibitors(Poly (ADP-Ribose) polymerase 1 inhibitors)', 'PARP2 inhibitors(Poly (ADP-Ribose) Polymerase 2 inhibitors)']","['PARP1', 'PARP2']"
+NCT04683354,"['Dual specificity mitogen-activated protein kinase kinase 1', 'Dual specificity mitogen-activated protein kinase kinase 2']","['MEK1', 'MEK2']"
+NCT05304754,[],[]
+NCT05304754,[],[]
+NCT05304754,[],[]
+NCT04602689,['Protease'],"['Trypsin', 'Protease']"
+NCT04501094,"['Programmed death-ligand 1', 'Transforming growth factor beta']","['PDL1', 'TGF-Î²']"
+NCT04225676,['B-lymphocyte antigen CD19'],['CD19']
+NCT04614636,['Low affinity immunoglobulin gamma Fc region receptor III-A'],['CD16a']
+NCT04614636,['DNA'],['DNA']
+NCT04614636,"['Ribonucleotide reductase', 'RNA polymerase II']","['DNA polymerase III', 'RNR', 'RNA polymerase II']"
+NCT04614636,['Lymphocyte differentiation antigen CD38'],['CD38']
+NCT04614636,['SLAM family member 7'],['SLAMF7']
+NCT04604132,"['Fibroblast growth factor receptor 1', 'Fibroblast growth factor receptor 2', 'Fibroblast growth factor receptor 3']","['FGFR1', 'FGFR2', 'FGFR3']"
+NCT04604132,['Tubulin beta-1 chain'],['TUBB1']
+NCT04604132,['Vascular endothelial growth factor receptor 2'],['VEGFR2']
+NCT04592653,['Interleukin-2 receptor'],['IL-2R']
+NCT04592653,['Programmed cell death protein 1'],['PD-1']
+NCT04552769,"['Cyclin-dependent kinase 4', 'Cyclin-dependent kinase 6']","['CDK4', 'CDK6']"
+NCT04566380,['Programmed cell death protein 1'],['PD-1']
+NCT04566380,['DNA'],['DNA']
+NCT04566380,['Thymidylate synthase'],['TYMS']
+NCT04566380,['Thymidylate synthase'],['TYMS']
+NCT04566380,['Vascular endothelial growth factor A'],['VEGF-A']
+NCT04566380,['DNA'],['DNA']
+NCT04459663,['Programmed cell death protein 1'],['PD-1']
+NCT04459663,"['Protein-tyrosine kinases', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['Protein-tyrosine kinases', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT04512417,['Programmed cell death protein 1'],['PD-1']
+NCT04398108,['Receptor protein-tyrosine kinase erbB-2'],['HER2']
+NCT04398108,['Thymidylate synthase'],['TYMS']
+NCT04398108,['Tubulin beta-1 chain'],['TUBB1']
+NCT04398108,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT04189107,['Glucocorticoid receptor'],['GR']
+NCT04344158,['Programmed cell death protein 1'],['PD-1']
+NCT04344158,[],[]
+NCT04344158,[],[]
+NCT04435197,['Programmed cell death protein 1'],['PD-1']
+NCT05513612,"['Ribonucleotide reductase', 'RNA polymerase II']","['DNA polymerase III', 'RNR', 'RNA polymerase II']"
+NCT05513612,['DNA'],['DNA']
+NCT04379739,['Programmed cell death protein 1'],['PD-1']
+NCT04469075,[],[]
+NCT04469075,[],[]
+NCT04433221,[],[]
+NCT04433221,[],[]
+NCT06540937,['Dihydroorotate dehydrogenase'],['DHODH']
+NCT04329949,['Glucocorticoid receptor'],['GR']
+NCT04329949,['Tubulin beta-1 chain'],['TUBB1']
+NCT04427774,"['Colony stimulating factor 1 receptor', 'Fibroblast growth factor receptor 1', 'Vascular endothelial growth factor receptor']","['CSF-1R', 'FGFR1', 'VEGFR']"
+NCT04427774,['Programmed cell death protein 1'],['PD-1']
+NCT04992988,['Programmed cell death protein 1'],['PD-1']
+NCT04314089,[],['CFH']
+NCT04400383,['Claudin 18.2'],['CLDN18.2']
+NCT04400383,[],"['Bacterial DNA gyrase', 'Topoisomerase IV']"
+NCT04383977,"['SRC inhibitors(Tyrosine-protein kinase SRC inhibitors)', 'Stem cell growth factor receptor', 'Vascular endothelial growth factor receptor 2']","['SRC', 'c-Kit', 'VEGFR2']"
+NCT04383977,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT04334174,['CD30 modulators(Tumor necrosis factor receptor superfamily member 8 modulators)'],"['Beta-tubulin ', 'CD30']"
+NCT04275713,['Protein kinase AMP-activated non-catalytic subunit beta 1'],['PRKAB1']
+NCT04275713,['DNA'],['DNA']
+NCT04426669,['DNA'],['DNA']
+NCT04426669,[],[]
+NCT04426669,"['Ribonucleotide reductase', 'RNA polymerase II']","['DNA polymerase III', 'RNR', 'RNA polymerase II']"
+NCT04426669,['Interleukin-2 receptor'],['IL-2R']
+NCT04272957,"['Isocitrate dehydrogenase [NADP] cytoplasmic', 'Isocitrate dehydrogenase [NADP], mitochondrial']","['IDH1', 'IDH2']"
+NCT04353102,['Tumor necrosis factor receptor superfamily member 4'],['OX40']
+NCT04279561,['Prostate-specific membrane antigen'],['PSMA']
+NCT04134884,"['PARP1 inhibitors(Poly (ADP-Ribose) polymerase 1 inhibitors)', 'PARP2 inhibitors(Poly (ADP-Ribose) Polymerase 2 inhibitors)']","['PARP1', 'PARP2']"
+NCT04134884,"['Cytidine deaminase', 'DNA']","['CDA', 'DNMT1']"
+NCT04102020,['Apoptosis regulator Bcl-2'],['Bcl-2']
+NCT04102020,['DNA'],['DNMT1']
+NCT03996473,[],[]
+NCT03996473,['Programmed cell death protein 1'],['PD-1']
+NCT04319263,[],[]
+NCT05999994,['Vascular endothelial growth factor receptor 2'],['VEGFR2']
+NCT05999994,['DNA'],['DNA']
+NCT05999994,['Tubulin beta-1 chain'],['TUBB1']
+NCT05999994,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT05999994,['Tubulin beta-1 chain'],['TUBB1']
+NCT05999994,"['Cyclin-dependent kinase 4', 'Cyclin-dependent kinase 6']","['CDK4', 'CDK6']"
+NCT05999994,['DNA topoisomerase I'],['TOP1']
+NCT05999994,['DNA'],['DNA']
+NCT04192253,['Tubulin beta-1 chain'],['TUBB1']
+NCT04192253,['DNA'],['DNA']
+NCT04187456,['c-Met inhibitors(Hepatocyte growth factor receptor inhibitors)'],['c-Met']
+NCT04187456,['Gamma-aminobutyric acid A receptor'],['GABAA receptor']
+NCT04132050,[],[]
+NCT04193904,['Toll like receptor 5'],['TLR5']
+NCT04187352,['Programmed death-ligand 1'],['PDL1']
+NCT04187352,['Thymidylate synthase'],['TYMS']
+NCT04187352,['DNA'],['DNA']
+NCT04200417,[],[]
+NCT04200417,[],[]
+NCT03935893,['Interleukin-2 receptor'],['IL-2R']
+NCT03935893,"['Ribonucleotide reductase', 'RNA polymerase II']","['DNA polymerase III', 'RNR', 'RNA polymerase II']"
+NCT03935893,['DNA'],['DNA']
+NCT04133337,"['SRC inhibitors(Tyrosine-protein kinase SRC inhibitors)', 'Stem cell growth factor receptor', 'Vascular endothelial growth factor receptor 2']","['SRC', 'c-Kit', 'VEGFR2']"
+NCT04133337,['Programmed cell death protein 1'],['PD-1']
+NCT03984448,['DNA'],['DNA']
+NCT03984448,[],[]
+NCT03984448,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT03984448,['Glucocorticoid receptor'],['GR']
+NCT03984448,['B-lymphocyte antigen CD20'],['CD20']
+NCT03984448,['Apoptosis regulator Bcl-2'],['Bcl-2']
+NCT03984448,[],[]
+NCT04865289,"['Fibroblast growth factor receptor 1', 'Fibroblast growth factor receptor 2', 'Fibroblast growth factor receptor 3', 'Fibroblast growth factor receptor 4', 'Platelet-derived growth factor receptor alpha', 'Stem cell growth factor receptor', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['FGFR1', 'FGFR2', 'FGFR3', 'FGFR4', 'PDGFRÎ±', 'c-Kit', 'RET', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT04865289,['Programmed cell death protein 1'],['PD-1']
+NCT04865289,['Tubulin beta-1 chain'],['TUBB1']
+NCT04865289,['DNA'],['DNA']
+NCT04074187,['Glucocorticoid receptor'],['GR']
+NCT04074187,['Glucocorticoid receptor'],['GR']
+NCT04074187,['B-lymphocyte antigen CD20'],['CD20']
+NCT03994796,"['Cyclin-dependent kinase 4', 'Cyclin-dependent kinase 6']","['CDK4', 'CDK6']"
+NCT03994796,[],['PI3K family']
+NCT03994796,"['Anaplastic lymphoma kinase', 'Nerve growth factor receptor Trk-A', 'Neurotrophic tyrosine kinase receptor type 2', 'Neurotrophic tyrosine kinase receptor type 3', 'Proto-oncogene tyrosine-protein kinase ROS']","['ALK', 'TRKA', 'TrkB', 'TrkC', 'ROS1']"
+NCT03994796,['GTPase KRas G12C'],['KRAS G12C']
+NCT03792763,['Tumor necrosis factor ligand superfamily member 11'],['RANKL']
+NCT04050462,['Programmed cell death protein 1'],['PD-1']
+NCT04050462,['Colony stimulating factor 1 receptor'],['CSF-1R']
+NCT04050462,['Interleukin-8'],['IL-8']
+NCT04021368,"['Cyclin-dependent kinase 19', 'Cyclin-dependent kinase 8']","['CDK19', 'CDK8']"
+NCT04139772,['Tubulin beta-1 chain'],['TUBB1']
+NCT04139772,['Glucocorticoid receptor'],['GR']
+NCT04139772,['Steroid 17-alpha-hydroxylase'],['CYP17A1']
+NCT04139772,['Androgen Receptor'],['AR']
+NCT04043494,['DNA'],['DNA']
+NCT04043494,['DNA-directed DNA polymerase'],['DNA-directed DNA polymerase']
+NCT04043494,['Glucocorticoid receptor'],['GR']
+NCT04043494,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT04043494,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT04043494,['DNA'],['DNA']
+NCT04043494,[],['HPRT1']
+NCT04043494,['Dihydrofolate reductase'],['DHFR']
+NCT04043494,['Asparagine'],['ASN']
+NCT04043494,['Glucocorticoid receptor'],['GR']
+NCT04043494,['Glucocorticoid receptor'],['GR']
+NCT04043494,['DNA'],['DNA']
+NCT04043494,['Tubulin beta-1 chain'],['TUBB1']
+NCT04043494,['Tubulin beta-1 chain'],['TUBB1']
+NCT04439890,[],[]
+NCT04439890,['DNA'],['DNA']
+NCT04439890,[],[]
+NCT05585645,['Erythropoietin receptor'],['EPO receptor']
+NCT03892018,"['P-glycoprotein 1', 'Tubulin beta-1 chain']","['P-gp', 'TUBB1']"
+NCT03984097,['Lymphocyte differentiation antigen CD38'],['CD38']
+NCT03984097,"['casein kinase 1 alpha 1', 'Cereblon', 'DNA-binding protein Ikaros', 'Interleukin-2', 'Interleukin-6', 'Tumor necrosis factor Î±', 'Zinc finger protein Aiolos']","['IFNÎ³', 'CK1Î±', 'CRBN', 'IKZF1', 'IL-2', 'IL-6', 'TNF-Î±', 'IKZF3']"
+NCT03984097,['Glucocorticoid receptor'],['GR']
+NCT03984097,['Proteasome'],['Proteasome']
+NCT03984097,"['Cereblon', 'DNA-binding protein Ikaros', 'Interleukin-6', 'Tumor necrosis factor Î±', 'Zinc finger protein Aiolos']","['CRBN', 'IKZF1', 'IL-6', 'TNF-Î±', 'IKZF3']"
+NCT03977194,['DNA'],['DNA']
+NCT03977194,['Tubulin beta-1 chain'],['TUBB1']
+NCT03977194,['Programmed death-ligand 1'],['PDL1']
+NCT03492671,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT03492671,['Tubulin beta-1 chain'],['TUBB1']
+NCT04025593,['DNA'],['DNA']
+NCT04025593,['B-lymphocyte antigen CD20'],['CD20']
+NCT04025593,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT04025593,['Tubulin beta-1 chain'],['TUBB1']
+NCT04025593,['Glucocorticoid receptor'],['GR']
+NCT04025593,['Tyrosine-protein kinase BTK'],['BTK']
+NCT04025593,"['casein kinase 1 alpha 1', 'Cereblon', 'DNA-binding protein Ikaros', 'Interleukin-2', 'Interleukin-6', 'Tumor necrosis factor Î±', 'Zinc finger protein Aiolos']","['IFNÎ³', 'CK1Î±', 'CRBN', 'IKZF1', 'IL-2', 'IL-6', 'TNF-Î±', 'IKZF3']"
+NCT04025593,['Histone deacetylase'],['HDAC']
+NCT04025593,"['DNA', 'DNA (cytosine-5)-methyltransferase 3A', 'DNA (cytosine-5)-methyltransferase 3B']","['DNMT1', 'DNMT3A', 'DNMT3B']"
+NCT03933735,"['B-cell maturation protein', 'T cell surface glycoprotein CD3']","['BCMA', 'CD3']"
+NCT04121507,[],['HIV-1 RT']
+NCT04121507,[],[]
+NCT03983759,['Programmed cell death protein 1'],['PD-1']
+NCT03795597,['Proteasome'],['Proteasome']
+NCT03795597,['DNA'],['DNA']
+NCT03795597,['DNA'],['DNA']
+NCT03930953,['Cereblon'],['CRBN']
+NCT03930953,['B-lymphocyte antigen CD20'],['CD20']
+NCT03930953,['B-lymphocyte antigen CD20'],['CD20']
+NCT03930953,['B-lymphocyte antigen CD19'],['CD19']
+NCT03930953,"['Enhancer of zeste homolog 1', 'Histone-lysine N-methyltransferase EZH2']","['EZH1', 'EZH2']"
+NCT03910387,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT03910387,['Tubulin beta-1 chain'],['TUBB1']
+NCT03910387,[],[]
+NCT04356430,['Steroid 17-alpha-hydroxylase'],['CYP17A1']
+NCT04356430,['Glucocorticoid receptor'],['GR']
+NCT04356430,['Gonadotropin-releasing hormone receptor'],['GnRHR']
+NCT03924986,['Programmed cell death protein 1'],['PD-1']
+NCT03924986,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT03924986,['DNA'],['DNA']
+NCT03818061,['Programmed death-ligand 1'],['PDL1']
+NCT03818061,['Vascular endothelial growth factor A'],['VEGF-A']
+NCT03802058,['Tubulin beta-1 chain'],['TUBB1']
+NCT03802058,['DNA'],['DNA']
+NCT03764137,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT03825744,[],[]
+NCT03754933,['Purine nucleoside phosphorylase'],['PNP']
+NCT03754933,[],[]
+NCT03967938,"['PARP1 inhibitors(Poly (ADP-Ribose) polymerase 1 inhibitors)', 'PARP2 inhibitors(Poly (ADP-Ribose) Polymerase 2 inhibitors)', 'Poly']","['PARP1', 'PARP2', 'PARP3']"
+NCT03671811,[],[]
+NCT03486197,['Programmed cell death protein 1'],['PD-1']
+NCT03724968,['Programmed cell death protein 1'],['PD-1']
+NCT03724968,['Lymphocyte activation gene 3 protein'],['LAG3']
+NCT03724968,['Cytotoxic T-Lymphocyte-Associated Antigen 4'],['CTLA4']
+NCT03851237,[],[]
+NCT05728632,['Beta-1 adrenergic receptor'],['Î²1-adrenergic receptor']
+NCT03616886,['Tubulin beta-1 chain'],['TUBB1']
+NCT03616886,['DNA'],['DNA']
+NCT03616886,['Programmed death-ligand 1'],['PDL1']
+NCT03616886,"[""5'-nucleotidase""]",['CD73']
+NCT03819465,['Programmed death-ligand 1'],['PDL1']
+NCT03819465,['Signal transducer and activator of transcription 3'],['STAT3']
+NCT03819465,"[""5'-nucleotidase""]",['CD73']
+NCT03819465,"['Cytotoxic T-Lymphocyte-Associated Antigen 4', 'Programmed cell death protein 1']","['CTLA4', 'PD-1']"
+NCT03819465,"['Dihydrofolate reductase', 'GAR transformylase', 'Thymidylate synthase']","['DHFR', 'GART', 'TYMS']"
+NCT03819465,['DNA'],['DNA']
+NCT03819465,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT03819465,['DNA'],['DNA']
+NCT03819465,['Tubulin beta-1 chain'],['TUBB1']
+NCT03819465,"['Programmed cell death protein 1', 'T cell immunoglobulin and ITIM domains']","['PD-1', 'TIGIT']"
+NCT03755141,['Receptor protein-tyrosine kinase erbB-2'],['HER2']
+NCT03596281,['Programmed cell death protein 1'],['PD-1']
+NCT03596281,['Vascular endothelial growth factor A'],['VEGF-A']
+NCT03596281,"['DNA', 'Top II inhibitors (Topoisomerase II inhibitors)']","['DNA', 'TOP2']"
+NCT03579446,['Mu opioid receptor'],['Î¼ opioid receptor']
+NCT03579446,"['Kappa opioid receptor', 'Mu opioid receptor']","['Î´ opioid receptor', 'Îº opioid receptor', 'Î¼ opioid receptor']"
+NCT03579446,['Opioid receptors'],['Opioid receptors']
+NCT03579446,['Opioid receptors'],['Opioid receptors']
+NCT03663166,['DNA'],['DNA']
+NCT03663166,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT03663166,['DNA'],['DNA']
+NCT03663166,['Tubulin beta-1 chain'],['TUBB1']
+NCT03663166,"['Dihydrofolate reductase', 'GAR transformylase', 'Thymidylate synthase']","['DHFR', 'GART', 'TYMS']"
+NCT03663166,['Cytotoxic T-Lymphocyte-Associated Antigen 4'],['CTLA4']
+NCT03663166,['Programmed cell death protein 1'],['PD-1']
+NCT03513484,['DNA'],['DNMT1']
+NCT03513484,"['Fibroblast growth factor receptor 1', 'Fibroblast growth factor receptor 2', 'Fibroblast growth factor receptor 3', 'Platelet-derived growth factor receptor alpha', 'Platelet-derived growth factor receptor beta', 'Tyrosine-protein kinase receptor FLT3', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['FGFR1', 'FGFR2', 'FGFR3', 'PDGFRÎ±', 'PDGFRÎ²', 'FLT3', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT03664687,"['Bone resorption factor', 'FDPS inhibitors(Farnesyl diphosphate synthase inhibitors)']","['Bone resorption factor', 'FDPS']"
+NCT03706547,"['B-cell maturation protein', 'B-lymphocyte antigen CD19']","['BCMA', 'CD19']"
+NCT03706547,"['Ribonucleotide reductase', 'RNA polymerase II']","['DNA polymerase III', 'RNR', 'RNA polymerase II']"
+NCT03706547,['DNA'],['DNA']
+NCT03714490,['Glucocorticoid receptor'],['GR']
+NCT03714490,['Thymidylate synthase'],['TYMS']
+NCT03714490,['DNA'],['DNA']
+NCT03646461,['Tyrosine-protein kinase BTK'],['BTK']
+NCT03646461,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT03646461,['Programmed cell death protein 1'],['PD-1']
+NCT03708328,"['Hepatitis A virus cellular receptor 2', 'Programmed cell death protein 1']","['TIM3', 'PD-1']"
+NCT03689699,['Programmed cell death protein 1'],['PD-1']
+NCT03689699,['Gonadotropin-releasing hormone receptor'],['GnRHR']
+NCT03689699,['Interleukin-8'],['IL-8']
+NCT03715517,['Sodium channel alpha subunit'],['SCN1A']
+NCT03715517,"['Kappa opioid receptor', 'Mu opioid receptor']","['Î´ opioid receptor', 'Îº opioid receptor', 'Î¼ opioid receptor']"
+NCT03715517,[],[]
+NCT03715517,['Mu opioid receptor'],['Î¼ opioid receptor']
+NCT03011671,[],['CAs']
+NCT03011671,['DNA'],['DNA']
+NCT03707093,['Tumor necrosis factor receptor superfamily member 9'],['4-1BB']
+NCT03090880,['Antithrombin-III'],['AT III']
+NCT03457142,"['Cluster of differentiation 80', 'Cluster of differentiation 86']","['CD80', 'CD86']"
+NCT03457142,['Glucocorticoid receptor'],['GR']
+NCT03457142,['Proteasome'],['Proteasome']
+NCT03587038,[],[]
+NCT03587038,['DNA'],['DNA']
+NCT03664895,[],[]
+NCT03664895,[],[]
+NCT03600467,"['Androgen Receptor', 'Steroid 17-alpha-hydroxylase']","['AR', 'CYP17A1']"
+NCT03600467,['Glucocorticoid receptor'],['GR']
+NCT03580928,['Apoptosis regulator Bcl-2'],['Bcl-2']
+NCT03580928,['B-lymphocyte antigen CD20'],['CD20']
+NCT03580928,['Tyrosine-protein kinase BTK'],['BTK']
+NCT03617003,[],[]
+NCT03265717,['Telomerase reverse transcriptase'],['TERT']
+NCT03600129,['Sodium channel alpha subunit'],['SCN1A']
+NCT03600129,[],[]
+NCT03363867,['Programmed death-ligand 1'],['PDL1']
+NCT03363867,['Vascular endothelial growth factor A'],['VEGF-A']
+NCT03363867,"['Dual specificity mitogen-activated protein kinase kinase 1', 'Dual specificity mitogen-activated protein kinase kinase 2']","['MEK1', 'MEK2']"
+NCT03574402,"['Epidermal growth factor receptor erbB1', 'Receptor protein-tyrosine kinase erbB-2', 'Receptor protein-tyrosine kinase erbB-4']","['EGFR L858R', 'EGFR-Ex19del', 'EGFR', 'HER2', 'HER4']"
+NCT03574402,"['Anaplastic lymphoma kinase', 'c-Met inhibitors(Hepatocyte growth factor receptor inhibitors)', 'Macrophage-stimulating protein receptor', 'Proto-oncogene tyrosine-protein kinase ROS']","['ALK', 'c-Met', 'MST1R', 'ROS1']"
+NCT03574402,"['Anaplastic lymphoma kinase', 'c-Met inhibitors(Hepatocyte growth factor receptor inhibitors)', 'Proto-oncogene tyrosine-protein kinase ROS']","['ALK', 'c-Met', 'ROS1']"
+NCT03574402,['Histone deacetylase'],['HDAC']
+NCT03574402,[],[]
+NCT03574402,[],"['EGFR L858R', 'EGFR-Ex19del']"
+NCT03574402,"['Epidermal growth factor receptor erbB1', 'Receptor protein-tyrosine kinase erbB-2', 'Receptor protein-tyrosine kinase erbB-4']","['EGFR', 'HER2', 'HER4']"
+NCT03574402,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT03574402,"['Dihydrofolate reductase', 'GAR transformylase', 'Thymidylate synthase']","['DHFR', 'GART', 'TYMS']"
+NCT03574402,['DNA'],['DNA']
+NCT03574402,['Programmed cell death protein 1'],['PD-1']
+NCT03574402,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT03574402,['DNA'],['DNA']
+NCT03516591,"['Myeloid cell surface antigen CD33', 'T cell surface glycoprotein CD3']","['CD33', 'CD3']"
+NCT03535727,['Tubulin beta-1 chain'],['TUBB1']
+NCT03535727,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT03535727,['Thymidylate synthase'],['TYMS']
+NCT03535727,['DNA'],['DNA']
+NCT03535727,['DNA topoisomerase I'],['TOP1']
+NCT03410693,['Fibroblast growth factor receptors'],['FGFRs']
+NCT03410693,['Tubulin beta-1 chain'],['TUBB1']
+NCT03410693,['Tubulin beta-1 chain'],['TUBB1']
+NCT03410693,['Tubulin beta-1 chain'],['TUBB1']
+NCT03533582,['DNA'],['DNA']
+NCT03533582,['DNA'],['DNA']
+NCT03533582,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT03533582,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT03533582,['Thymidylate synthase'],['TYMS']
+NCT03533582,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT03533582,['DNA topoisomerase I'],['TOP1']
+NCT03533582,['DNA'],['DNA']
+NCT03533582,"['C-Raf kinase', 'Platelet-derived growth factor receptor beta', 'Serine/threonine-protein kinase B-raf', 'Stem cell growth factor receptor', 'Tyrosine-protein kinase receptor FLT3', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['CRAF', 'PDGFRÎ²', 'BRAF', 'c-Kit', 'FLT3', 'RET', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT03533582,[],[]
+NCT03473756,['Fibroblast growth factor receptors'],['FGFRs']
+NCT03473756,['Programmed death-ligand 1'],['PDL1']
+NCT03544125,['Programmed death-ligand 1'],['PDL1']
+NCT03544125,"['PARP1 inhibitors(Poly (ADP-Ribose) polymerase 1 inhibitors)', 'PARP2 inhibitors(Poly (ADP-Ribose) Polymerase 2 inhibitors)', 'Poly']","['PARP1', 'PARP2', 'PARP3']"
+NCT03245554,['Beta adrenergic receptors'],['Î²-adrenoceptors']
+NCT04263298,['Estrogen receptors'],['ER']
+NCT04263298,['Thymidylate synthase'],['TYMS']
+NCT03341520,['B-lymphocyte antigen CD20'],['CD20']
+NCT03464201,['Androgen Receptor'],['AR']
+NCT03239392,"['Interleukin-15', 'Interleukin-2', 'Interleukin-9']","['IL-15', 'IL-2', 'IL-9']"
+NCT03488225,['DNA'],['DNA']
+NCT03488225,['DNA-directed DNA polymerase'],['DNA-directed DNA polymerase']
+NCT03488225,['Glucocorticoid receptor'],['GR']
+NCT03488225,[],[]
+NCT03488225,"['CD22', 'DNA']","['CD22', 'DNA']"
+NCT03488225,[],[]
+NCT03488225,[],['HPRT1']
+NCT03488225,['Dihydrofolate reductase'],['DHFR']
+NCT03488225,['B-lymphocyte antigen CD20'],['CD20']
+NCT03488225,['Glucocorticoid receptor'],['GR']
+NCT03488225,['B-lymphocyte antigen CD20'],['CD20']
+NCT03488225,[],[]
+NCT03407300,['Tubulin beta-1 chain'],['TUBB1']
+NCT03395873,"['DNA', 'DNA (cytosine-5)-methyltransferase 3A', 'DNA (cytosine-5)-methyltransferase 3B']","['DNMT1', 'DNMT3A', 'DNMT3B']"
+NCT03395873,['Programmed death-ligand 1'],['PDL1']
+NCT03390062,"['SRC inhibitors(Tyrosine-protein kinase SRC inhibitors)', 'Stem cell growth factor receptor', 'Vascular endothelial growth factor receptor 2']","['SRC', 'c-Kit', 'VEGFR2']"
+NCT03164772,['Programmed death-ligand 1'],['PDL1']
+NCT03164772,['Cytotoxic T-Lymphocyte-Associated Antigen 4'],['CTLA4']
+NCT03164772,['Trophoblast glycoprotein'],"['MAGEC1', 'MAGEC2', '5T4']"
+NCT03231176,"['Epidermal growth factor receptor erbB1', 'Receptor protein-tyrosine kinase erbB-2', 'Receptor protein-tyrosine kinase erbB-4']","['EGFR', 'HER2', 'HER4']"
+NCT03231176,['Thymidylate synthase'],['TYMS']
+NCT03315364,['Tubulin beta-1 chain'],['TUBB1']
+NCT03298893,['Programmed cell death protein 1'],['PD-1']
+NCT03298893,['DNA'],['DNA']
+NCT03362723,['p53-binding protein Mdm-2'],['MDM2']
+NCT03352947,"['C-Raf kinase', 'Serine/threonine-protein kinase B-raf']","['CRAF', 'BRAF']"
+NCT03352947,"['Dual specificity mitogen-activated protein kinase kinase 1', 'Dual specificity mitogen-activated protein kinase kinase 2']","['MEK1', 'MEK2']"
+NCT03427242,"['SRC inhibitors(Tyrosine-protein kinase SRC inhibitors)', 'Stem cell growth factor receptor', 'Vascular endothelial growth factor receptor 2']","['SRC', 'c-Kit', 'VEGFR2']"
+NCT02570958,[],[]
+NCT03222609,"['Tyrosine-protein kinase JAK1', 'Tyrosine-protein kinase JAK2']","['JAK1', 'JAK2']"
+NCT03222609,"['Apoptosis regulator Bcl-2', 'Apoptosis regulator Bcl-X']","['Bcl-2', 'Bcl-XL']"
+NCT03106779,['Bcr-Abl tyrosine kinase'],['BCR-ABL1']
+NCT03106779,"['Bcr-Abl tyrosine kinase', 'SRC inhibitors(Tyrosine-protein kinase SRC inhibitors)']","['BCR-ABL1', 'SRC']"
+NCT02760953,"['DNA', 'Top II inhibitors (Topoisomerase II inhibitors)']","['DNA', 'TOP2']"
+NCT03233347,['CD30 modulators(Tumor necrosis factor receptor superfamily member 8 modulators)'],"['Beta-tubulin ', 'CD30']"
+NCT03233347,['DNA'],['DNA']
+NCT03233347,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT03233347,['Programmed cell death protein 1'],['PD-1']
+NCT03233347,['Tubulin beta-1 chain'],['TUBB1']
+NCT03168100,['SLAM family member 7'],['SLAMF7']
+NCT03168100,"['casein kinase 1 alpha 1', 'Cereblon', 'DNA-binding protein Ikaros', 'Interleukin-2', 'Interleukin-6', 'Tumor necrosis factor Î±', 'Zinc finger protein Aiolos']","['IFNÎ³', 'CK1Î±', 'CRBN', 'IKZF1', 'IL-2', 'IL-6', 'TNF-Î±', 'IKZF3']"
+NCT03168100,['Glucocorticoid receptor'],['GR']
+NCT03168100,['Proteasome'],['Proteasome']
+NCT03256071,"['DNA', 'DNA (cytosine-5)-methyltransferase 3A', 'DNA (cytosine-5)-methyltransferase 3B']","['DNMT1', 'DNMT3A', 'DNMT3B']"
+NCT03256071,['DNA'],['DNA']
+NCT03256071,['DNA-directed DNA polymerase'],['DNA-directed DNA polymerase']
+NCT03256071,['DNA'],['DNA']
+NCT03256071,['DNA'],['DNA']
+NCT03288493,['FK506-binding protein 1A ligand'],['FKBP12']
+NCT03045653,['Estrogen receptors'],['ER']
+NCT03280264,['Calcium sensing receptor'],['CaSR']
+NCT03194932,['Apoptosis regulator Bcl-2'],['Bcl-2']
+NCT03194932,['DNA-directed DNA polymerase'],['DNA-directed DNA polymerase']
+NCT03194932,"['DNA', 'Top II inhibitors (Topoisomerase II inhibitors)']","['DNA', 'TOP2']"
+NCT03194932,['DNA'],['DNMT1']
+NCT03950141,"['SRC inhibitors(Tyrosine-protein kinase SRC inhibitors)', 'Stem cell growth factor receptor', 'Vascular endothelial growth factor receptor 2']","['SRC', 'c-Kit', 'VEGFR2']"
+NCT03950141,['Thymidylate synthase'],['TYMS']
+NCT03042416,[],[]
+NCT03229200,['Tyrosine-protein kinase BTK'],['BTK']
+NCT03085069,['Programmed cell death protein 1'],['PD-1']
+NCT02567422,['Serine-protein kinase ATR'],['ATR']
+NCT02567422,['DNA'],['DNA']
+NCT06390839,"['Cyclin-dependent kinase 4', 'Cyclin-dependent kinase 6']","['CDK4', 'CDK6']"
+NCT03020030,['Asparagine'],['ASN']
+NCT03020030,['Asparagine'],['ASN']
+NCT03020030,['DNA'],['DNA']
+NCT03020030,['DNA-directed DNA polymerase'],['DNA-directed DNA polymerase']
+NCT03020030,"['Bcr-Abl tyrosine kinase', 'Ephrin type-A receptor 2']","['BCR-ABL1', 'EphA2', 'FYN']"
+NCT03020030,['Glucocorticoid receptor'],['GR']
+NCT03020030,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT03020030,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT03020030,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT03020030,['Glucocorticoid receptor'],['GR']
+NCT03020030,[],[]
+NCT03020030,[],['HPRT1']
+NCT03020030,['Dihydrofolate reductase'],['DHFR']
+NCT03020030,['DNA polymerase alpha subunit'],['POLA1']
+NCT03020030,['Tubulin beta-1 chain'],['TUBB1']
+NCT03052127,[],[]
+NCT02216578,"['AXL receptor tyrosine kinase', 'c-Met inhibitors(Hepatocyte growth factor receptor inhibitors)', 'Stem cell growth factor receptor', 'Tyrosine-protein kinase receptor FLT3', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['AXL', 'c-Met', 'c-Kit', 'FLT3', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT02782546,[],['CaN']
+NCT02782546,"[""Inosine-5'-monophosphate dehydrogenase""]",['IMPDH']
+NCT02782546,['Colony stimulating factor 3 receptor'],['CSF-3R']
+NCT02782546,[],"['GCGR', 'GLP-1R']"
+NCT02935205,['Androgen Receptor'],['AR']
+NCT02935205,['Cyclooxygenases'],['COX']
+NCT03141463,"['HPV E6', 'Protein E7']","['HPV E6', 'E7']"
+NCT03096184,[],[]
+NCT03096184,['Thymidylate synthase'],['TYMS']
+NCT02881554,[],[]
+NCT02970539,"['P-glycoprotein 1', 'Tubulin beta-1 chain']","['P-gp', 'TUBB1']"
+NCT02970539,['Tubulin beta-1 chain'],['TUBB1']
+NCT02970539,['P-glycoprotein 1'],['P-gp']
+NCT02970539,['Vascular endothelial growth factor receptor 2'],['VEGFR2']
+NCT02962063,['Programmed death-ligand 1'],['PDL1']
+NCT02962063,['DNA'],['DNA']
+NCT02962063,['Tubulin beta-1 chain'],['TUBB1']
+NCT02962063,['Cytotoxic T-Lymphocyte-Associated Antigen 4'],['CTLA4']
+NCT03027739,['B-lymphocyte antigen CD19'],['CD19']
+NCT02810990,"['Bcr-Abl tyrosine kinase', 'SRC inhibitors(Tyrosine-protein kinase SRC inhibitors)']","['BCR-ABL1', 'SRC']"
+NCT02873598,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT02873598,['Tubulin beta-1 chain'],['TUBB1']
+NCT02921919,"['PARP1 inhibitors(Poly (ADP-Ribose) polymerase 1 inhibitors)', 'PARP2 inhibitors(Poly (ADP-Ribose) Polymerase 2 inhibitors)']","['PARP1', 'PARP2']"
+NCT02940886,[],['Phosphates']
+NCT02921893,['Glucocorticoid receptor'],['GR']
+NCT02921893,['Proteasome'],['Proteasome']
+NCT02921893,"['casein kinase 1 alpha 1', 'Cereblon', 'DNA-binding protein Ikaros', 'Interleukin-2', 'Interleukin-6', 'Tumor necrosis factor Î±', 'Zinc finger protein Aiolos']","['IFNÎ³', 'CK1Î±', 'CRBN', 'IKZF1', 'IL-2', 'IL-6', 'TNF-Î±', 'IKZF3']"
+NCT02946021,[],[]
+NCT02873975,"['Checkpoint kinase 1', 'Checkpoint kinase 2']","['Chk1', 'Chk2']"
+NCT02829840,"['Bcr-Abl tyrosine kinase', 'Protein-tyrosine kinases']","['BCR-ABL1', 'Protein-tyrosine kinases']"
+NCT02829840,['DNA'],['DNMT1']
+NCT03070548,"['PARP1 inhibitors(Poly (ADP-Ribose) polymerase 1 inhibitors)', 'PARP2 inhibitors(Poly (ADP-Ribose) Polymerase 2 inhibitors)']","['PARP1', 'PARP2']"
+NCT02903914,['Arginase-1'],['ARG1']
+NCT02903914,['Programmed cell death protein 1'],['PD-1']
+NCT02880371,['Colony stimulating factor 1 receptor'],['CSF-1R']
+NCT02880371,['Programmed cell death protein 1'],['PD-1']
+NCT02768792,['Programmed cell death protein 1'],['PD-1']
+NCT02693067,[],[]
+NCT02886897,['Histone deacetylase'],['HDAC']
+NCT02924753,['DNA'],['DNA']
+NCT02924753,"['Ribonucleotide reductase', 'RNA polymerase II']","['DNA polymerase III', 'RNR', 'RNA polymerase II']"
+NCT02924753,[],[]
+NCT02724878,['Vascular endothelial growth factor A'],['VEGF-A']
+NCT02724878,['Programmed death-ligand 1'],['PDL1']
+NCT02725489,['Programmed death-ligand 1'],['PDL1']
+NCT02808442,['B-lymphocyte antigen CD19'],['CD19']
+NCT02775370,[],[]
+NCT02787369,['Histone deacetylase 6'],['HDAC6']
+NCT02787369,['Tyrosine-protein kinase BTK'],['BTK']
+NCT02787369,['Phosphatidylinositol 3 kinase delta'],['PI3KÎ´']
+NCT04439123,"['Serine/threonine-protein kinase AKT', 'Serine/threonine-protein kinase AKT2', 'Serine/threonine-protein kinase AKT3']","['AKT1', 'AKT2', 'AKT3']"
+NCT01821833,[],[]
+NCT01821833,['Tubulin beta-1 chain'],['TUBB1']
+NCT02780310,"['Fibroblast growth factor receptor 1', 'Fibroblast growth factor receptor 2', 'Fibroblast growth factor receptor 3', 'Fibroblast growth factor receptor 4', 'Platelet-derived growth factor receptor alpha', 'Stem cell growth factor receptor', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['FGFR1', 'FGFR2', 'FGFR3', 'FGFR4', 'PDGFRÎ±', 'c-Kit', 'RET', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT02692248,['Tyrosine-protein kinase BTK'],['BTK']
+NCT02692248,['B-lymphocyte antigen CD20'],['CD20']
+NCT02692248,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT02692248,['DNA'],['DNA']
+NCT02692248,['Glucocorticoid receptor'],['GR']
+NCT02697058,['Thymidylate synthase'],['TYMS']
+NCT02697058,[],[]
+NCT02688712,['Transforming growth factor beta receptor 1'],['ALK5']
+NCT02688712,['Thymidylate synthase'],['TYMS']
+NCT02688712,['Thymidylate synthase'],['TYMS']
+NCT02712112,[],[]
+NCT02680574,['Erythropoietin receptor'],['EPO receptor']
+NCT03564704,['Glucocorticoid receptor'],['GR']
+NCT03564704,['Tubulin beta-1 chain'],['TUBB1']
+NCT03564704,['DNA'],['DNA']
+NCT03564704,"['DNA', 'Top II inhibitors (Topoisomerase II inhibitors)']","['DNA', 'TOP2']"
+NCT03564704,['Asparagine'],['ASN']
+NCT03564704,[],[]
+NCT03564704,['Dihydrofolate reductase'],['DHFR']
+NCT03564704,[],['HPRT1']
+NCT03564704,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT03564704,['DNA-directed DNA polymerase'],['DNA-directed DNA polymerase']
+NCT03564704,['Histone deacetylase'],['HDAC']
+NCT02460367,['Tubulin beta-1 chain'],['TUBB1']
+NCT02460367,[],[]
+NCT02460367,"['Indoleamine 2,3-dioxygenase']",['IDO1']
+NCT02621970,['DNA'],['DNA']
+NCT02621970,['Tubulin beta-1 chain'],['TUBB1']
+NCT02621970,['Thymidylate synthase'],['TYMS']
+NCT02671955,['V-domain Ig suppressor of T-cell activation'],['VISTA']
+NCT02523469,[],"['GCGR', 'GLP-1R']"
+NCT02523469,['Programmed cell death protein 1'],['PD-1']
+NCT02459067,[],[]
+NCT02634827,"['DNA', 'DNA (cytosine-5)-methyltransferase 3A', 'DNA (cytosine-5)-methyltransferase 3B']","['DNMT1', 'DNMT3A', 'DNMT3B']"
+NCT02634827,"['Platelet-derived growth factor receptor beta', 'Protein kinase C alpha', 'Stem cell growth factor receptor', 'Tyrosine-protein kinase receptor FLT3', 'Vascular endothelial growth factor receptor 2']","['PDGFRÎ²', 'PKCÎ±', 'c-Kit', 'FLT3', 'VEGFR2']"
+NCT02622932,"['Stem cell growth factor receptor', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['c-Kit', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT02384382,['Androgen Receptor'],['AR']
+NCT02496741,['Protein kinase AMP-activated non-catalytic subunit beta 1'],['PRKAB1']
+NCT02496741,[],[]
+NCT02549352,['Protein kinase C'],['PKC']
+NCT02608216,[],[]
+NCT02608216,"['Cyclin-dependent kinase 4', 'Cyclin-dependent kinase 6']","['CDK4', 'CDK6']"
+NCT02608216,['Tubulin beta-1 chain'],['TUBB1']
+NCT02501902,"['Cyclin-dependent kinase 4', 'Cyclin-dependent kinase 6']","['CDK4', 'CDK6']"
+NCT02501902,['Tubulin beta-1 chain'],['TUBB1']
+NCT02494713,['Gonadotropin-releasing hormone receptor'],['GnRHR']
+NCT02494713,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT02494713,[],['C14DM']
+NCT02494713,['Tubulin beta-1 chain'],['TUBB1']
+NCT02494713,['Src homology phosphotyrosyl phosphatase 2'],['SHP2']
+NCT02514603,"['Checkpoint kinase 1', 'Checkpoint kinase 2']","['Chk1', 'Chk2']"
+NCT02574533,"['Dopamine receptors', 'Dopamine transporter']","['DRDs', 'DAT']"
+NCT02574533,['Programmed cell death protein 1'],['PD-1']
+NCT02648711,['Vascular endothelial growth factor A'],['VEGF-A']
+NCT02752204,['Serine/threonine-protein kinase mTOR'],['mTOR']
+NCT02752204,['B-lymphocyte antigen CD20'],['CD20']
+NCT02308072,"['PARP1 inhibitors(Poly (ADP-Ribose) polymerase 1 inhibitors)', 'PARP2 inhibitors(Poly (ADP-Ribose) Polymerase 2 inhibitors)', 'Poly']","['PARP1', 'PARP2', 'PARP3']"
+NCT02308072,['DNA'],['DNA']
+NCT02166658,['Tubulin beta-1 chain'],['TUBB1']
+NCT02514382,['Proteasome'],['Proteasome']
+NCT02514382,['Glucocorticoid receptor'],['GR']
+NCT02514382,[],[]
+NCT02367040,"['Phosphatidylinositol 3 kinase alpha', 'Phosphatidylinositol 3 kinase delta']","['PI3KÎ±', 'PI3KÎ´']"
+NCT02367040,['B-lymphocyte antigen CD20'],['CD20']
+NCT02383966,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT02383966,['DNA'],['DNA']
+NCT02383966,['DNA'],['DNA']
+NCT02383966,['Thymidylate synthase'],['TYMS']
+NCT02496208,[],[]
+NCT02496208,['Cytotoxic T-Lymphocyte-Associated Antigen 4'],['CTLA4']
+NCT02496208,['Programmed cell death protein 1'],['PD-1']
+NCT02420223,['Beta adrenergic receptors'],['Î²-adrenoceptors']
+NCT02436408,['Smoothened receptor'],['SMO']
+NCT02497378,['Lymphocyte differentiation antigen CD38'],['CD38']
+NCT02497378,['Proteasome'],['Proteasome']
+NCT02497378,['Glucocorticoid receptor'],['GR']
+NCT02482311,['Serine/threonine-protein kinase WEE1'],['WEE1']
+NCT02438358,['Cathepsin'],['Cathepsin']
+NCT02489903,"['Cluster of differentiation 47', 'NACHT, LRR and PYD domains-containing protein 3']","['c-Myc', 'CD47', 'NLRP3']"
+NCT02489903,['DNA'],['DNA']
+NCT02489903,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT02489903,['DNA'],['DNA']
+NCT02489903,['DNA topoisomerase I'],['TOP1']
+NCT02489903,['Tubulin beta-1 chain'],['TUBB1']
+NCT02489903,"['DNA', 'Top II inhibitors (Topoisomerase II inhibitors)']","['DNA', 'TOP2']"
+NCT02489903,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT02489903,['Tubulin beta-1 chain'],['TUBB1']
+NCT02489903,['Tubulin beta-1 chain'],['TUBB1']
+NCT02489903,['Tubulin beta-1 chain'],['TUBB1']
+NCT02489903,"['Dihydrofolate reductase', 'GAR transformylase', 'Thymidylate synthase']","['DHFR', 'GART', 'TYMS']"
+NCT02207309,"['Platelet-derived growth factor receptor alpha', 'Platelet-derived growth factor receptor beta', 'Stem cell growth factor receptor', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['PDGFRÎ±', 'PDGFRÎ²', 'c-Kit', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT03757754,[],[]
+NCT03757754,['Serine/threonine-protein kinase AKT'],['AKT1']
+NCT02394795,['DNA'],['DNA']
+NCT02394795,[],[]
+NCT02394795,['Thymidylate synthase'],['TYMS']
+NCT02394795,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT02394795,['Vascular endothelial growth factor A'],['VEGF-A']
+NCT04440956,['Somatostatin receptor 2'],['SSTR2']
+NCT02292550,"['Cyclin-dependent kinase 4', 'Cyclin-dependent kinase 6']","['CDK4', 'CDK6']"
+NCT02292550,['Anaplastic lymphoma kinase'],['ALK']
+NCT02314169,['Cytotoxic T-Lymphocyte-Associated Antigen 4'],['CTLA4']
+NCT02314169,['Programmed cell death protein 1'],['PD-1']
+NCT02291055,['Protein E7'],['E7']
+NCT02291055,['Programmed death-ligand 1'],['PDL1']
+NCT02353741,['Epidermal growth factor receptor erbB1'],"['EGFR L858R', 'EGFR-Ex19del', 'EGFR']"
+NCT02530411,['Estrogen receptors'],['ER']
+NCT02530411,"['Epidermal growth factor receptor erbB1', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 2']","['EGFR', 'RET', 'VEGFR2']"
+NCT02866370,"['Fibroblast growth factor receptor 1', 'Fibroblast growth factor receptor 2', 'Fibroblast growth factor receptor 3', 'Platelet-derived growth factor receptor alpha', 'Platelet-derived growth factor receptor beta', 'Tyrosine-protein kinase receptor FLT3', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['FGFR1', 'FGFR2', 'FGFR3', 'PDGFRÎ±', 'PDGFRÎ²', 'FLT3', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT02866370,['Tubulin beta-1 chain'],['TUBB1']
+NCT02866370,['DNA'],['DNA']
+NCT02866370,"['DNA', 'Top II inhibitors (Topoisomerase II inhibitors)']","['DNA', 'TOP2']"
+NCT02866370,['DNA topoisomerase I'],['TOP1']
+NCT02866370,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT02437227,['RAF serine/threonine protein kinase'],['Raf kinase']
+NCT02322281,['EGFR T790M'],['EGFR T790M']
+NCT02322281,"['Dihydrofolate reductase', 'GAR transformylase', 'Thymidylate synthase']","['DHFR', 'GART', 'TYMS']"
+NCT02322281,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT02322281,['Tubulin beta-1 chain'],['TUBB1']
+NCT02322281,['Tubulin beta-1 chain'],['TUBB1']
+NCT02517918,['Serine/threonine-protein kinase mTOR'],['mTOR']
+NCT02517918,['DNA'],['DNA']
+NCT02517918,['Dihydrofolate reductase'],['DHFR']
+NCT02517918,"['Bone resorption factor', 'FDPS inhibitors(Farnesyl diphosphate synthase inhibitors)']","['Bone resorption factor', 'FDPS']"
+NCT02616601,['Thymidylate synthase'],['TYMS']
+NCT03862170,[],['Bacterial DNA gyrase']
+NCT02276560,['DNA'],['DNA']
+NCT02276560,['Tubulin beta-1 chain'],['TUBB1']
+NCT02276560,"['Dihydrofolate reductase', 'GAR transformylase', 'Thymidylate synthase']","['DHFR', 'GART', 'TYMS']"
+NCT02276560,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT02314052,[],['c-Myc']
+NCT02254954,"['Endothelin receptor type A', 'Endothelin receptor type B']","['ETA', 'ETRB']"
+NCT02254954,['DNA'],['DNA']
+NCT02391038,['Heat-stable enterotoxin receptor'],"['Beta-tubulin ', 'GC-C']"
+NCT02298387,"['Delta-like protein 4', 'Vascular endothelial growth factor']","['DLL4', 'VEGF']"
+NCT02306278,[],"['CACNA2D1', 'CACNA2D2']"
+NCT02285179,['Phosphatidylinositol 3 kinase alpha'],['PI3KÎ±']
+NCT02285179,['Estrogen receptors'],['ER']
+NCT03012945,['Sodium channel alpha subunit'],['SCN1A']
+NCT03012945,['Opioid receptors'],['Opioid receptors']
+NCT03012945,['Gamma-aminobutyric acid A receptor'],['GABAA receptor']
+NCT03012945,[],[]
+NCT03012945,"['Kappa opioid receptor', 'Mu opioid receptor']","['Î´ opioid receptor', 'Îº opioid receptor', 'Î¼ opioid receptor']"
+NCT02212197,[],[]
+NCT02274337,['EGFR T790M'],['EGFR T790M']
+NCT02217709,[],[]
+NCT02231723,['Signal transducer and activator of transcription 3'],['STAT3']
+NCT02231723,['Tubulin beta-1 chain'],['TUBB1']
+NCT02231723,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT02231723,['DNA'],['DNA']
+NCT02231723,[],[]
+NCT02231723,['DNA topoisomerase I'],['TOP1']
+NCT02231723,['Thymidylate synthase'],['TYMS']
+NCT02361112,"['Epidermal growth factor receptor erbB1', 'Receptor protein-tyrosine kinase erbB-2', 'Receptor protein-tyrosine kinase erbB-4']","['EGFR', 'HER2', 'HER4']"
+NCT02361112,['Thymidylate synthase'],['TYMS']
+NCT02029417,['DNA-directed DNA polymerase'],['DNA-directed DNA polymerase']
+NCT02029417,[],['80s ribosome']
+NCT02029417,"['DNA', 'DNA (cytosine-5)-methyltransferase 3A', 'DNA (cytosine-5)-methyltransferase 3B']","['DNMT1', 'DNMT3A', 'DNMT3B']"
+NCT02115035,[],['BRAF V600E']
+NCT02128191,"['Cyclooxygenase-1', 'Cyclooxygenase-2']","['COX-1', 'COX-2']"
+NCT02128191,[],[]
+NCT02194426,"['c-Met inhibitors(Hepatocyte growth factor receptor inhibitors)', 'Vascular endothelial growth factor receptor']","['c-Met', 'VEGFR']"
+NCT01880359,['DNA'],['DNA']
+NCT01880359,[],[]
+NCT02195869,['Tyrosine-protein kinase BTK'],['BTK']
+NCT02101684,['Steroid 17-alpha-hydroxylase'],['CYP17A1']
+NCT02119468,['Proteasome'],['Proteasome']
+NCT02119468,['Glucocorticoid receptor'],['GR']
+NCT02119468,"['Cereblon', 'DNA-binding protein Ikaros', 'Interleukin-6', 'Tumor necrosis factor Î±', 'Zinc finger protein Aiolos']","['CRBN', 'IKZF1', 'IL-6', 'TNF-Î±', 'IKZF3']"
+NCT02176746,[],[]
+NCT02252146,"['Toll like receptor 7', 'Toll like receptor 8', 'Toll like receptor 9']","['TLR7', 'TLR8', 'TLR9']"
+NCT02059239,['DNA'],['DNA']
+NCT02059239,['DNA'],['DNA']
+NCT02059239,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT02059239,['DNA'],['DNA']
+NCT02059239,['DNA-directed DNA polymerase'],['DNA-directed DNA polymerase']
+NCT02059239,['CAMPATH-1 antigen'],['CD52']
+NCT02059239,['B-lymphocyte antigen CD20'],['CD20']
+NCT01802814,['CD22'],['CD22']
+NCT01943188,['DNA'],['DNA']
+NCT02069093,['Glucocorticoid receptor'],['GR']
+NCT02069093,"['Mammalian target of Rapamycin', 'mTOR Complex 2']","['mTORC1', 'mTORC2']"
+NCT02069093,['Aromatase'],['aromatase']
+NCT02137785,[],[]
+NCT02137785,[],[]
+NCT02111577,['Tubulin beta-1 chain'],['TUBB1']
+NCT02111577,['Glucocorticoid receptor'],['GR']
+NCT02111577,[],[]
+NCT02038010,['Phosphatidylinositol 3 kinase alpha'],['PI3KÎ±']
+NCT02038010,['Receptor protein-tyrosine kinase erbB-2'],"['Beta-tubulin ', 'HER2']"
+NCT02071537,[],[]
+NCT02071537,['DNA'],['DNA']
+NCT02071537,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT02058381,['Phosphatidylinositol 3 kinase alpha'],['PI3KÎ±']
+NCT02058381,"['Phosphatidylinositol 3 kinase alpha', 'Phosphatidylinositol 3 kinase beta', 'Phosphatidylinositol 3 kinase delta', 'Phosphatidylinositol 3 kinase gamma']","['PI3KÎ±', 'PI3KÎ²', 'PI3KÎ´', 'PI3KÎ³']"
+NCT05008237,['Tubulin beta-1 chain'],['TUBB1']
+NCT05008237,['DNA'],['DNA']
+NCT01991873,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT02065869,[],[]
+NCT02065869,['FK506-binding protein 1A ligand'],['FKBP12']
+NCT02146118,['Epidermal growth factor receptor erbB1'],"['EGFR L858R', 'EGFR-Ex19del', 'EGFR']"
+NCT02117167,['Serine/threonine-protein kinase mTOR'],['mTOR']
+NCT02117167,"['Fibroblast growth factor receptor 1', 'Fibroblast growth factor receptor 2', 'Fibroblast growth factor receptor 3']","['FGFR1', 'FGFR2', 'FGFR3']"
+NCT02117167,"['Serine/threonine-protein kinase AKT', 'Serine/threonine-protein kinase AKT2', 'Serine/threonine-protein kinase AKT3']","['AKT1', 'AKT2', 'AKT3']"
+NCT02117167,"['Epidermal growth factor receptor erbB1', 'HER3 antagonists(Receptor tyrosine-protein kinase erbB-3 antagonists)', 'Receptor protein-tyrosine kinase erbB-2']","['EGFR', 'HER3', 'HER2']"
+NCT02117167,"['Dual specificity mitogen-activated protein kinase kinase 1', 'Dual specificity mitogen-activated protein kinase kinase 2']","['MEK1', 'MEK2']"
+NCT02117167,"['Epidermal growth factor receptor erbB1', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 2']","['EGFR', 'RET', 'VEGFR2']"
+NCT02117167,"['Dihydrofolate reductase', 'GAR transformylase', 'Thymidylate synthase']","['DHFR', 'GART', 'TYMS']"
+NCT02117167,['Programmed death-ligand 1'],['PDL1']
+NCT02117167,['c-Met inhibitors(Hepatocyte growth factor receptor inhibitors)'],['c-Met']
+NCT02117167,"['PARP1 inhibitors(Poly (ADP-Ribose) polymerase 1 inhibitors)', 'PARP2 inhibitors(Poly (ADP-Ribose) Polymerase 2 inhibitors)', 'Poly']","['PARP1', 'PARP2', 'PARP3']"
+NCT02697552,['Histone deacetylase'],['HDAC']
+NCT02159365,['SLAM family member 7'],['SLAMF7']
+NCT02159365,"['casein kinase 1 alpha 1', 'Cereblon', 'DNA-binding protein Ikaros', 'Interleukin-2', 'Interleukin-6', 'Tumor necrosis factor Î±', 'Zinc finger protein Aiolos']","['IFNÎ³', 'CK1Î±', 'CRBN', 'IKZF1', 'IL-2', 'IL-6', 'TNF-Î±', 'IKZF3']"
+NCT02159365,['Glucocorticoid receptor'],['GR']
+NCT01895842,"['Tyrosine-protein kinase JAK1', 'Tyrosine-protein kinase JAK2']","['JAK1', 'JAK2']"
+NCT02041429,"['Tyrosine-protein kinase JAK1', 'Tyrosine-protein kinase JAK2']","['JAK1', 'JAK2']"
+NCT02041429,['Tubulin beta-1 chain'],['TUBB1']
+NCT02076230,[],[]
+NCT02076230,['DNA'],['DNA']
+NCT02089178,['Gamma-aminobutyric acid A receptor'],['GABAA receptor']
+NCT02089178,['Mu opioid receptor'],['Î¼ opioid receptor']
+NCT02089178,[],[]
+NCT03977103,"['Adrenergic receptor alpha-1', 'Beta-1 adrenergic receptor', 'Beta-2 adrenergic receptor']","['adrenergic receptor', 'ADRA1A', 'Î²1-adrenergic receptor', 'Î²2-adrenergic receptor']"
+NCT03977103,[],[]
+NCT02027090,['Epidermal growth factor receptor erbB1'],"['EGFR L858R', 'EGFR']"
+NCT01397799,"['SRC inhibitors(Tyrosine-protein kinase SRC inhibitors)', 'Tubulin beta-1 chain']","['SRC', 'TUBB1']"
+NCT01588951,['DNA-directed DNA polymerase'],['DNA-directed DNA polymerase']
+NCT01659502,[],['H2 receptor']
+NCT01987102,[],[]
+NCT01987102,['Thymidylate synthase'],['TYMS']
+NCT02001272,['Tubulin beta-1 chain'],['TUBB1']
+NCT02001272,['DNA'],['DNA']
+NCT01969695,['Apoptosis regulator Bcl-2'],['Bcl-2']
+NCT01974349,"['Dual specificity mitogen-activated protein kinase kinase 1', 'Dual specificity mitogen-activated protein kinase kinase 2']","['MEK1', 'MEK2']"
+NCT01809171,['Vitamin D receptor'],['VDR']
+NCT01866449,['Tubulin beta-1 chain'],['TUBB1']
+NCT01976195,['Glucocorticoid receptor'],['GR']
+NCT01976195,"['Alpha-1-acid glycoprotein 1', 'Alpha-1-acid glycoprotein 2', 'Cereblon', 'DNA-binding protein Ikaros', 'Sal-like protein 4', 'Tumor necrosis factor', 'Zinc finger protein Aiolos']","['AGP1', 'AGP2', 'CRBN', 'IKZF1', 'SALL4', 'TNF', 'IKZF3']"
+NCT01989845,['Factor Xa'],['factor Xa']
+NCT01848132,['Proteasome'],['Proteasome']
+NCT01848132,['B-lymphocyte antigen CD20'],['CD20']
+NCT01848132,['DNA'],['DNA']
+NCT01848132,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT01848132,['Glucocorticoid receptor'],['GR']
+NCT01848132,['Tubulin beta-1 chain'],['TUBB1']
+NCT01864772,['DNA'],['DNA']
+NCT01864772,['Thymidylate synthase'],['TYMS']
+NCT01864772,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT01820325,"['Phosphatidylinositol 3 kinase alpha', 'Phosphatidylinositol 3 kinase beta', 'Phosphatidylinositol 3 kinase delta', 'Phosphatidylinositol 3 kinase gamma']","['PI3KÎ±', 'PI3KÎ²', 'PI3KÎ´', 'PI3KÎ³']"
+NCT01820325,['DNA'],['DNA']
+NCT01820325,['Tubulin beta-1 chain'],['TUBB1']
+NCT02083692,['Protein kinase AMP-activated non-catalytic subunit beta 1'],['PRKAB1']
+NCT01816594,"['Phosphatidylinositol 3 kinase alpha', 'Phosphatidylinositol 3 kinase beta', 'Phosphatidylinositol 3 kinase delta', 'Phosphatidylinositol 3 kinase gamma']","['PI3KÎ±', 'PI3KÎ²', 'PI3KÎ´', 'PI3KÎ³']"
+NCT01816594,['Receptor protein-tyrosine kinase erbB-2'],['HER2']
+NCT01816594,['Tubulin beta-1 chain'],['TUBB1']
+NCT01932580,['Thymidylate synthase'],['TYMS']
+NCT01932580,['DNA'],['DNA']
+NCT01932580,['Tubulin beta-1 chain'],['TUBB1']
+NCT01795430,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT01795430,['DNA'],['DNA']
+NCT01795430,[],[]
+NCT01795430,['DNA'],['DNA']
+NCT01795430,['DNA'],['DNA']
+NCT01849380,['Thymidylate synthase'],['TYMS']
+NCT01849380,['Thymidylate synthase'],['TYMS']
+NCT01481233,['Tubulin beta-1 chain'],['TUBB1']
+NCT01849250,[],[]
+NCT01867866,"['Thymidine phosphorylase', 'Thymidylate synthase']","['TYMP', 'TYMS']"
+NCT01867866,['DNA-directed DNA polymerase'],['DNA-directed DNA polymerase']
+NCT01846416,['Programmed death-ligand 1'],['PDL1']
+NCT04635852,['Opioid receptors'],['Opioid receptors']
+NCT04635852,"['Kappa opioid receptor', 'Mu opioid receptor']","['Î´ opioid receptor', 'Îº opioid receptor', 'Î¼ opioid receptor']"
+NCT01630564,['Interleukin-2 receptor'],['IL-2R']
+NCT01805037,['CD30 modulators(Tumor necrosis factor receptor superfamily member 8 modulators)'],"['Beta-tubulin ', 'CD30']"
+NCT01805037,['B-lymphocyte antigen CD20'],['CD20']
+NCT01783522,[],[]
+NCT01790737,['DNA'],['DNA']
+NCT01790737,['Colony stimulating factor 3 receptor'],['CSF-3R']
+NCT01859819,['B-lymphocyte antigen CD20'],['CD20']
+NCT01859819,['DNA-directed DNA polymerase'],['DNA-directed DNA polymerase']
+NCT01738451,"['C-Raf kinase', 'Serine/threonine-protein kinase B-raf']","['CRAF', 'BRAF']"
+NCT01740271,"['DNA', 'Top II inhibitors (Topoisomerase II inhibitors)']","['DNA', 'TOP2']"
+NCT01759810,[],[]
+NCT01729338,['Proteasome'],['Proteasome']
+NCT01729338,['DNA'],['DNA']
+NCT01729338,"['casein kinase 1 alpha 1', 'Cereblon', 'DNA-binding protein Ikaros', 'Interleukin-2', 'Interleukin-6', 'Tumor necrosis factor Î±', 'Zinc finger protein Aiolos']","['IFNÎ³', 'CK1Î±', 'CRBN', 'IKZF1', 'IL-2', 'IL-6', 'TNF-Î±', 'IKZF3']"
+NCT01763606,[],[]
+NCT01763606,['Cyclooxygenases'],['COX']
+NCT01659021,['Phosphatidylinositol 3 kinase delta'],['PI3KÎ´']
+NCT01659021,['B-lymphocyte antigen CD20'],['CD20']
+NCT01764880,[],['HPSE']
+NCT02724267,[],[]
+NCT01680965,['B-lymphocyte antigen CD20'],['CD20']
+NCT01585350,[],[]
+NCT01585350,['Toll like receptor 3'],['TLR3']
+NCT01671774,['Claudin 18.2'],['CLDN18.2']
+NCT01671774,"['Bone resorption factor', 'FDPS inhibitors(Farnesyl diphosphate synthase inhibitors)']","['Bone resorption factor', 'FDPS']"
+NCT01671774,[],[]
+NCT01633060,['Estrogen receptors'],['ER']
+NCT01633060,"['Phosphatidylinositol 3 kinase alpha', 'Phosphatidylinositol 3 kinase beta', 'Phosphatidylinositol 3 kinase delta', 'Phosphatidylinositol 3 kinase gamma']","['PI3KÎ±', 'PI3KÎ²', 'PI3KÎ´', 'PI3KÎ³']"
+NCT01617226,['DNA'],['DNMT1']
+NCT01617226,['Histone deacetylase'],['HDAC']
+NCT01746992,['DNA'],['DNA']
+NCT01746992,['Tubulin beta-1 chain'],['TUBB1']
+NCT01746992,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT01746992,['Glucocorticoid receptor'],['GR']
+NCT01746992,['DNA'],['DNA']
+NCT01746992,"['DNA', 'Top II inhibitors (Topoisomerase II inhibitors)']","['DNA', 'TOP2']"
+NCT01746992,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT01746992,['Dihydrofolate reductase'],['DHFR']
+NCT01728623,"['Fibroblast growth factor receptor 1', 'Fibroblast growth factor receptor 2', 'Fibroblast growth factor receptor 3', 'Fibroblast growth factor receptor 4', 'Platelet-derived growth factor receptor alpha', 'Stem cell growth factor receptor', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['FGFR1', 'FGFR2', 'FGFR3', 'FGFR4', 'PDGFRÎ±', 'c-Kit', 'RET', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT01663415,['Androgen Receptor'],['AR']
+NCT01634880,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT01929980,['Proteasome'],['Proteasome']
+NCT01607580,['Glucocorticoid receptor'],['GR']
+NCT01693445,['DNA'],['DNA']
+NCT01693445,['DNA topoisomerase I'],['TOP1']
+NCT01693445,['Thymidylate synthase'],['TYMS']
+NCT01531387,['Ribonucleotide reductase'],['RNR']
+NCT01583816,"['Toll like receptor 7', 'Toll like receptor 8']","['TLR7', 'TLR8']"
+NCT01596647,[],[]
+NCT01596647,['Cyclooxygenases'],['COX']
+NCT01596647,[],['Proton pump']
+NCT01596647,['Gamma-aminobutyric acid A receptor'],['GABAA receptor']
+NCT01596647,[],[]
+NCT01570868,"['Bcr-Abl tyrosine kinase', 'Protein-tyrosine kinases']","['BCR-ABL1', 'Protein-tyrosine kinases']"
+NCT01655719,['Peroxisome proliferator-activated receptor Î³'],['PPARÎ³']
+NCT01572662,[],[]
+NCT01572662,['DNA'],['DNA']
+NCT01572662,[],['CaN']
+NCT01572662,['Dihydrofolate reductase'],['DHFR']
+NCT01572662,['Colony stimulating factor 3 receptor'],['CSF-3R']
+NCT01334502,['B-lymphocyte antigen CD20'],['CD20']
+NCT01334502,['DNA'],['DNA']
+NCT01334502,[],[]
+NCT01334502,"['Mammalian target of Rapamycin', 'mTOR Complex 2']","['mTORC1', 'mTORC2']"
+NCT01334502,['Glucocorticoid receptor'],['GR']
+NCT01334502,[],[]
+NCT01516996,['Tubulin beta-1 chain'],['TUBB1']
+NCT01516996,['DNA'],['DNA']
+NCT01516996,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT01554254,[],[]
+NCT01886066,[],[]
+NCT01876043,['Elongation factor 1-alpha 1'],['EEF1A1']
+NCT01527136,['Toll like receptor 5'],['TLR5']
+NCT01542437,"['Epidermal growth factor receptor erbB1', 'Receptor protein-tyrosine kinase erbB-2', 'Receptor protein-tyrosine kinase erbB-4']","['EGFR L858R', 'EGFR-Ex19del', 'EGFR', 'HER2', 'HER4']"
+NCT01620736,['Gag-Pol polyprotein'],"['HIV-1 integrase', 'Gag-pol']"
+NCT01428492,[],['AKT']
+NCT01428492,['Proteasome'],['Proteasome']
+NCT01428492,['Glucocorticoid receptor'],['GR']
+NCT01469572,['Somatostatin receptor 2'],"['SSTR2', 'SSTR1', 'SSTR3', 'SSTR5']"
+NCT01469572,"['Mammalian target of Rapamycin', 'mTOR Complex 2']","['mTORC1', 'mTORC2']"
+NCT01481129,[],['AKT']
+NCT01510756,"['C-Raf kinase', 'Platelet-derived growth factor receptor beta', 'Serine/threonine-protein kinase B-raf', 'Stem cell growth factor receptor', 'Tyrosine-protein kinase receptor FLT3', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['CRAF', 'PDGFRÎ²', 'BRAF', 'c-Kit', 'FLT3', 'RET', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT01468389,['Thymidylate synthase'],['TYMS']
+NCT01339442,"['Phosphatidylinositol 3 kinase alpha', 'Phosphatidylinositol 3 kinase beta', 'Phosphatidylinositol 3 kinase delta', 'Phosphatidylinositol 3 kinase gamma']","['PI3KÎ±', 'PI3KÎ²', 'PI3KÎ´', 'PI3KÎ³']"
+NCT01339442,['Estrogen receptors'],['ER']
+NCT03117335,['Tubulin beta-1 chain'],['TUBB1']
+NCT03117335,['DNA'],['DNA']
+NCT01460979,['Serine/threonine-protein kinase mTOR'],['mTOR']
+NCT01431664,"['Bcr-Abl tyrosine kinase', 'Serine/threonine-protein kinase Aurora-A', 'Serine/threonine-protein kinase Aurora-B', 'Tyrosine-protein kinase JAK2', 'Tyrosine-protein kinase receptor FLT3']","['BCR-ABL1', 'Aurora A', 'Aurora B', 'JAK2', 'FLT3']"
+NCT01394120,['Thymidylate synthase'],['TYMS']
+NCT01394120,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT01394120,['Epidermal growth factor receptor erbB1'],"['EGFR L858R', 'EGFR-Ex19del', 'EGFR']"
+NCT01429051,['Opioid receptors'],['Opioid receptors']
+NCT02043756,"['DNA', 'Top II inhibitors (Topoisomerase II inhibitors)']","['DNA', 'TOP2']"
+NCT00816959,"['B-lymphocyte antigen CD20', 'Hyaluronic acid']","['CD20', 'Hyaluronic acid']"
+NCT01232296,"['Colony stimulating factor 1 receptor', 'Fibroblast growth factor receptor 1', 'Fibroblast growth factor receptor 3', 'Platelet-derived growth factor receptor beta', 'Stem cell growth factor receptor', 'Tyrosine-protein kinase receptor FLT3', 'Vascular endothelial growth factor receptor']","['CSF-1R', 'FGFR1', 'FGFR3', 'PDGFRÎ²', 'c-Kit', 'FLT3', 'VEGFR']"
+NCT01232296,"['C-Raf kinase', 'Platelet-derived growth factor receptor beta', 'Serine/threonine-protein kinase B-raf', 'Stem cell growth factor receptor', 'Tyrosine-protein kinase receptor FLT3', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['CRAF', 'PDGFRÎ²', 'BRAF', 'c-Kit', 'FLT3', 'RET', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT01384253,['Receptor protein-tyrosine kinase erbB-2'],['HER2']
+NCT01384253,['Receptor protein-tyrosine kinase erbB-2'],['HER2']
+NCT01362374,['Thymidylate synthase'],['TYMS']
+NCT01362374,['Tubulin beta-1 chain'],['TUBB1']
+NCT01362374,['Androgen Receptor'],['AR']
+NCT01362374,[],['AKT']
+NCT01362374,[],[]
+NCT01362374,['DNA'],['DNA']
+NCT01362374,['Tubulin beta-1 chain'],['TUBB1']
+NCT01430013,['Vascular endothelial growth factor receptor'],['VEGFR']
+NCT01430013,['DNA'],['DNA']
+NCT01430013,"['DNA', 'Top II inhibitors (Topoisomerase II inhibitors)']","['DNA', 'TOP2']"
+NCT01430013,['Tubulin beta-1 chain'],['TUBB1']
+NCT01430013,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT01430013,['Glucocorticoid receptor'],['GR']
+NCT01328496,"['Ribonucleotide reductase', 'RNA polymerase II']","['DNA polymerase III', 'RNR', 'RNA polymerase II']"
+NCT01328496,['DNA'],['DNA']
+NCT01328496,[],['CaN']
+NCT01328496,"[""Inosine-5'-monophosphate dehydrogenase""]",['IMPDH']
+NCT01328496,['Colony stimulating factor 3 receptor'],['CSF-3R']
+NCT01382706,['Tubulin beta-1 chain'],['TUBB1']
+NCT01382706,[],[]
+NCT01639625,['Casein kinase II'],['CK2']
+NCT01074177,"['Epidermal growth factor receptor erbB1', 'Receptor protein-tyrosine kinase erbB-2', 'Receptor protein-tyrosine kinase erbB-4']","['EGFR L858R', 'EGFR-Ex19del', 'EGFR', 'HER2', 'HER4']"
+NCT01191697,['Vascular endothelial growth factor A'],['VEGF-A']
+NCT01191697,['Receptor protein-tyrosine kinase erbB-2'],['HER2']
+NCT01191697,['DNA'],['DNA']
+NCT01191697,['Thymidylate synthase'],['TYMS']
+NCT01320020,"['Epithelial cell adhesion molecule', 'T cell surface glycoprotein CD3']","['EpCAM', 'CD3']"
+NCT01409499,"['C-Raf kinase', 'Platelet-derived growth factor receptor beta', 'Serine/threonine-protein kinase B-raf', 'Stem cell growth factor receptor', 'Tyrosine-protein kinase receptor FLT3', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['CRAF', 'PDGFRÎ²', 'BRAF', 'c-Kit', 'FLT3', 'RET', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT01558947,"['DNA', 'Top II inhibitors (Topoisomerase II inhibitors)']","['DNA', 'TOP2']"
+NCT01558947,['Thymidylate synthase'],['TYMS']
+NCT01558947,['DNA'],['DNA']
+NCT01251172,['Gamma-secretase'],['Î³-secretase']
+NCT01251172,['DNA'],['DNA']
+NCT01260506,"['Apoptosis-mediating surface antigen FAS', 'Tumor necrosis factor receptor superfamily member 1A']","['FasR', 'TNFR1']"
+NCT01260506,['Vascular endothelial growth factor A'],['VEGF-A']
+NCT01308645,['Beta-1 adrenergic receptor'],['Î²1-adrenergic receptor']
+NCT05167370,"['Alkaline phosphatase, tissue-nonspecific isozyme']",['TNSALP']
+NCT05167370,['DNA'],['DNA']
+NCT05167370,['DNA'],['DNA']
+NCT01238770,"['Platelet-derived growth factor receptor alpha', 'Platelet-derived growth factor receptor beta', 'Stem cell growth factor receptor', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['PDGFRÎ±', 'PDGFRÎ²', 'c-Kit', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT01238770,['DNA'],['DNA']
+NCT01242449,['Receptor protein-tyrosine kinase erbB-2'],['HER2']
+NCT01242449,['Tubulin beta-1 chain'],['TUBB1']
+NCT01222754,"['casein kinase 1 alpha 1', 'Cereblon', 'DNA-binding protein Ikaros', 'Interleukin-2', 'Interleukin-6', 'Tumor necrosis factor Î±', 'Zinc finger protein Aiolos']","['IFNÎ³', 'CK1Î±', 'CRBN', 'IKZF1', 'IL-2', 'IL-6', 'TNF-Î±', 'IKZF3']"
+NCT01222754,['Adenosine A2b receptor'],"['A1R', 'PDE', 'A2bR']"
+NCT01217437,['Vascular endothelial growth factor A'],['VEGF-A']
+NCT01217437,[],[]
+NCT01217437,['DNA'],['DNA']
+NCT01195376,['Serine/threonine-protein kinase mTOR'],"['PI3K family', 'mTOR']"
+NCT01240577,['Thymidine kinase'],['thymidine kinase']
+NCT01197625,[],[]
+NCT01226407,['Histone deacetylase'],['HDAC']
+NCT01271920,['Heat shock protein HSP90'],['HSP90']
+NCT01271920,['Receptor protein-tyrosine kinase erbB-2'],['HER2']
+NCT01370876,['DNA'],['DNA']
+NCT01370876,['Thymidylate synthase'],['TYMS']
+NCT02225652,['Thymidylate synthase'],['TYMS']
+NCT02225652,"['DNA', 'Top II inhibitors (Topoisomerase II inhibitors)']","['DNA', 'TOP2']"
+NCT02225652,['DNA'],['DNA']
+NCT02225652,['Colony stimulating factor 3 receptor'],['CSF-3R']
+NCT02225652,['Tubulin beta-1 chain'],['TUBB1']
+NCT02817555,['Erythropoietin receptor'],['EPO receptor']
+NCT02817555,['Erythropoietin receptor'],['EPO receptor']
+NCT01270724,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT01270724,['Tubulin beta-1 chain'],['TUBB1']
+NCT01270724,['DNA'],['DNA']
+NCT01270724,[],[]
+NCT01718379,"['casein kinase 1 alpha 1', 'Cereblon', 'DNA-binding protein Ikaros', 'Interleukin-2', 'Interleukin-6', 'Tumor necrosis factor Î±', 'Zinc finger protein Aiolos']","['IFNÎ³', 'CK1Î±', 'CRBN', 'IKZF1', 'IL-2', 'IL-6', 'TNF-Î±', 'IKZF3']"
+NCT01718379,['Erythropoietin receptor'],['EPO receptor']
+NCT00829413,[],[]
+NCT01091454,['DNA'],['DNA']
+NCT01091454,['DNA'],['DNA']
+NCT01138163,['Tubulin beta-1 chain'],['TUBB1']
+NCT01138163,['Phosphatidylserine'],['Phosphatidylserine']
+NCT01146574,"['activin A receptor type 2A', 'Growth/differentiation factor 8']","[' ACVR1B', 'GDF11', 'ACVR2A', 'MSTN']"
+NCT01159028,['Growth factor receptor-bound protein 2'],['GRB2']
+NCT01208194,['Toll like receptor 9'],['TLR9']
+NCT01323933,['Lysyl oxidase homolog 2'],['LOXL2']
+NCT01369121,[],[]
+NCT01094860,['DNA polymerase alpha subunit'],['POLA1']
+NCT01209208,['Glucocorticoid receptor'],['GR']
+NCT01209208,[],['PP2A']
+NCT01110785,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT01110785,['HMG-CoA reductase'],['HMG-CoA reductase']
+NCT01077453,"['Aromatase', 'Estrogen receptors']","['aromatase', 'ER']"
+NCT01118975,['Histone deacetylase'],['HDAC']
+NCT01118975,"['Epidermal growth factor receptor erbB1', 'Receptor protein-tyrosine kinase erbB-2']","['EGFR', 'HER2']"
+NCT01042522,[],[]
+NCT01042522,['DNA'],['DNA']
+NCT01042522,['DNA'],['DNA']
+NCT01042522,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT01042522,['Tubulin beta-1 chain'],['TUBB1']
+NCT01024920,"['Fibroblast growth factor receptor 1', 'Fibroblast growth factor receptor 2', 'Fibroblast growth factor receptor 3', 'Platelet-derived growth factor receptor alpha', 'Platelet-derived growth factor receptor beta', 'Tyrosine-protein kinase receptor FLT3', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['FGFR1', 'FGFR2', 'FGFR3', 'PDGFRÎ±', 'PDGFRÎ²', 'FLT3', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT01024920,"['Platelet-derived growth factor receptor beta', 'RTK inhibitors(Receptor protein-tyrosine kinase inhibitors)', 'Vascular endothelial growth factor receptor']","['PDGFRÎ²', 'RTK', 'VEGFR']"
+NCT01059552,['Histone deacetylase'],['HDAC']
+NCT01183494,['Vascular endothelial growth factor A'],['VEGF-A']
+NCT01183494,['DNA topoisomerase I'],['TOP1']
+NCT01183494,['Thymidylate synthase'],['TYMS']
+NCT01013740,['Tubulin beta-1 chain'],['TUBB1']
+NCT01013740,"['Epidermal growth factor receptor erbB1', 'Receptor protein-tyrosine kinase erbB-2']","['EGFR', 'HER2']"
+NCT01013740,['Thymidylate synthase'],['TYMS']
+NCT01019382,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT01019382,[],[]
+NCT00788697,[],[]
+NCT00982436,['Tubulin beta-1 chain'],['TUBB1']
+NCT00982436,['DNA'],['DNA']
+NCT00982436,['DNA'],['DNA']
+NCT01160484,['Glucocorticoid receptor'],['GR']
+NCT01160484,['Proteasome'],['Proteasome']
+NCT01160484,"['casein kinase 1 alpha 1', 'Cereblon', 'DNA-binding protein Ikaros', 'Interleukin-2', 'Interleukin-6', 'Tumor necrosis factor Î±', 'Zinc finger protein Aiolos']","['IFNÎ³', 'CK1Î±', 'CRBN', 'IKZF1', 'IL-2', 'IL-6', 'TNF-Î±', 'IKZF3']"
+NCT00952289,"['Tyrosine-protein kinase JAK1', 'Tyrosine-protein kinase JAK2']","['JAK1', 'JAK2']"
+NCT00838513,[],['C5']
+NCT00927589,['DNA'],['DNA']
+NCT00927589,['Tubulin beta-1 chain'],['TUBB1']
+NCT00927589,['Receptor protein-tyrosine kinase erbB-2'],['HER2']
+NCT00933374,['Tubulin beta-1 chain'],['TUBB1']
+NCT00933374,"['Mammalian target of Rapamycin', 'mTOR Complex 2']","['mTORC1', 'mTORC2']"
+NCT00961896,['Smoothened receptor'],['SMO']
+NCT00962507,"['Mammalian target of Rapamycin', 'mTOR Complex 2']","['mTORC1', 'mTORC2']"
+NCT00962507,"['Hypoxia-inducible factor 1 alpha', 'Vascular endothelial growth factor']","['HDACs', 'HIF-1Î±', 'VEGF']"
+NCT05278728,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT05278728,['DNA topoisomerase I'],['TOP1']
+NCT00918723,[],[]
+NCT00918723,['DNA'],['DNA']
+NCT00918723,['B-lymphocyte antigen CD20'],['CD20']
+NCT00918723,['Histone deacetylase'],['HDAC']
+NCT00940784,[],['P2Y12 receptor']
+NCT00940784,['Cyclooxygenases'],['COX']
+NCT00940784,['Ribonucleotide reductase'],['RNR']
+NCT01528501,"['Hypoxia-inducible factor 1 alpha', 'Vascular endothelial growth factor']","['HDACs', 'HIF-1Î±', 'VEGF']"
+NCT00807170,"['Epidermal growth factor receptor erbB1', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 2']","['EGFR', 'RET', 'VEGFR2']"
+NCT00911326,['Macrophage mannose receptor 1'],['CD206']
+NCT01449344,['B-lymphocyte antigen CD20'],['CD20']
+NCT01449344,['DNA-directed DNA polymerase'],['DNA-directed DNA polymerase']
+NCT01449344,['Glucocorticoid receptor'],['GR']
+NCT01449344,['Proteasome'],['Proteasome']
+NCT00833040,['Opioid receptors'],['Opioid receptors']
+NCT00868478,['HLA-DR antigens-associated invariant chain'],['CD74']
+NCT01729663,[],[]
+NCT01729663,['Granulocyte-macrophage colony-stimulating factor receptor'],['CSF-2R']
+NCT01729663,['Interferon alpha/beta receptor'],['IFNAR']
+NCT00858429,['Thymidylate synthase'],['TYMS']
+NCT00723398,[],"['Lipid', 'Triglyceride']"
+NCT00723398,"['Estrogen receptor beta', 'Estrogen receptors']","['ERÎ²', 'ER']"
+NCT00866177,"['Dual specificity mitogen-activated protein kinase kinase 1', 'Dual specificity mitogen-activated protein kinase kinase 2']","['MEK1', 'MEK2']"
+NCT00931450,['Aromatase'],['aromatase']
+NCT00931450,[],[]
+NCT01775423,['Signal transducer and activator of transcription 3'],['STAT3']
+NCT00821886,['Tubulin beta-1 chain'],['TUBB1']
+NCT00821886,['Receptor protein-tyrosine kinase erbB-2'],['HER2']
+NCT00821886,['DNA'],['DNA']
+NCT00832819,"['Fibroblast growth factor receptor 1', 'Fibroblast growth factor receptor 2', 'Fibroblast growth factor receptor 3', 'Fibroblast growth factor receptor 4', 'Platelet-derived growth factor receptor alpha', 'Stem cell growth factor receptor', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['FGFR1', 'FGFR2', 'FGFR3', 'FGFR4', 'PDGFRÎ±', 'c-Kit', 'RET', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT00832819,['Tubulin beta-1 chain'],['TUBB1']
+NCT00832819,['DNA'],['DNA']
+NCT00846508,['DNA'],['DNA']
+NCT01227408,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT01227408,['Tubulin beta-1 chain'],['TUBB1']
+NCT01227408,['Thymidylate synthase'],['TYMS']
+NCT01227408,['DNA'],['DNA']
+NCT01227408,['Dihydrofolate reductase'],['DHFR']
+NCT00923247,['Proteasome'],['Proteasome']
+NCT00923247,"['Epidermal growth factor receptor erbB1', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 2']","['EGFR', 'RET', 'VEGFR2']"
+NCT00841555,['DNA'],['DNA']
+NCT00850785,['Tubulin beta-1 chain'],['TUBB1']
+NCT00850785,['Granulocyte-macrophage colony-stimulating factor receptor'],['CSF-2R']
+NCT00850785,['Toll-like receptor'],['TLR']
+NCT00807872,[],[]
+NCT00828841,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT00828841,['Tubulin beta-1 chain'],['TUBB1']
+NCT00828841,['DNA'],['DNA']
+NCT00828841,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT00828841,['DNA'],['DNA']
+NCT00832520,['Adrenergic receptors alpha-2'],['ADRA2']
+NCT00906750,[],[]
+NCT00729833,['Insulin-like growth factor I receptor'],['IGF-1R']
+NCT00729833,"['Platelet-derived growth factor receptor beta', 'RTK inhibitors(Receptor protein-tyrosine kinase inhibitors)', 'Vascular endothelial growth factor receptor']","['PDGFRÎ²', 'RTK', 'VEGFR']"
+NCT00860600,[],[]
+NCT00882973,['Tubulin beta-1 chain'],['TUBB1']
+NCT01198392,['Thymidylate synthase'],['TYMS']
+NCT01198392,['DNA'],['DNA']
+NCT01198392,['Thymidylate synthase'],['TYMS']
+NCT00750841,"['Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT00750841,[],['RNAP']
+NCT00733850,"['Apoptosis-mediating surface antigen FAS', 'Apoptosis regulator Bcl-2']","['FasR', 'Bcl-2']"
+NCT00733850,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT00764517,['Ribonucleotide reductase'],['RNR']
+NCT00764517,['B-lymphocyte antigen CD20'],['CD20']
+NCT00764517,['Histone deacetylase'],['HDAC']
+NCT00786812,"['Bcr-Abl tyrosine kinase', 'Platelet-derived growth factor receptor beta', 'Stem cell growth factor receptor']","['BCR-ABL1', 'PDGFRÎ²', 'c-Kit']"
+NCT00669565,['Phosphatidylserine'],['Phosphatidylserine']
+NCT00669565,['DNA'],['DNA']
+NCT00669565,['Tubulin beta-1 chain'],['TUBB1']
+NCT00738764,['TNF superfamily receptor 12A'],['TWEAKR']
+NCT00906360,[],[]
+NCT00906360,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT00722293,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT00722293,"['Platelet-derived growth factor receptor alpha', 'Platelet-derived growth factor receptor beta', 'Stem cell growth factor receptor', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['PDGFRÎ±', 'PDGFRÎ²', 'c-Kit', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT00722293,"['DNA', 'Top II inhibitors (Topoisomerase II inhibitors)']","['DNA', 'TOP2']"
+NCT00684996,['Integrin alpha-V/beta-3'],['Î±vÎ²3']
+NCT00684996,['Vascular endothelial growth factor A'],['VEGF-A']
+NCT00691054,['Tubulin beta-1 chain'],['TUBB1']
+NCT00698009,"['Ribonucleotide reductase', 'RNA polymerase II']","['DNA polymerase III', 'RNR', 'RNA polymerase II']"
+NCT00698009,['DNA'],['DNA']
+NCT00698009,[],[]
+NCT00698009,[],[]
+NCT00698009,[],[]
+NCT00702494,['Phosphatidylinositol glycan synthesis F'],['PIGF']
+NCT00715793,"['DNA', 'DNA (cytosine-5)-methyltransferase 3A', 'DNA (cytosine-5)-methyltransferase 3B']","['DNMT1', 'DNMT3A', 'DNMT3B']"
+NCT00715793,['DNA'],['DNA']
+NCT01922492,['Protein kinase AMP-activated non-catalytic subunit beta 1'],['PRKAB1']
+NCT01922492,['Dipeptidyl peptidase IV'],['DPP-4']
+NCT00666081,[],['AKT']
+NCT00677144,['DNA'],['DNA']
+NCT00677144,['Thymidylate synthase'],['TYMS']
+NCT00677144,['Thymidylate synthase'],['TYMS']
+NCT00629057,[],[]
+NCT00634894,"['Aromatase', 'Estrogen receptors']","['aromatase', 'ER']"
+NCT01442909,['Tubulin beta-1 chain'],['TUBB1']
+NCT01442909,"['Dihydrofolate reductase', 'GAR transformylase', 'Thymidylate synthase']","['DHFR', 'GART', 'TYMS']"
+NCT00615589,"['Ribonucleotide reductase', 'RNA polymerase II']","['DNA polymerase III', 'RNR', 'RNA polymerase II']"
+NCT00615589,['DNA'],['DNA']
+NCT00624182,[],[]
+NCT00624182,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT00602030,[],['HDACs']
+NCT00602030,['Epidermal growth factor receptor erbB1'],"['EGFR L858R', 'EGFR-Ex19del', 'EGFR']"
+NCT00761085,"['Kappa opioid receptor', 'Mu opioid receptor']","['Î´ opioid receptor', 'Îº opioid receptor', 'Î¼ opioid receptor']"
+NCT00761085,"['Glutamate [NMDA] receptor', 'Mu opioid receptor']","['NMDA receptor', 'Î¼ opioid receptor']"
+NCT00357760,"['Placental Growth Factor', 'Vascular endothelial growth factor A']","['PGF', 'VEGF-A']"
+NCT00573755,['Aromatase'],['aromatase']
+NCT00573755,['Aromatase'],['aromatase']
+NCT00573755,"['Aromatase', 'Estrogen receptors']","['aromatase', 'ER']"
+NCT00573755,[],[]
+NCT00585845,['MSLN inhibitors(Mesothelin inhibitors)'],['MSLN']
+NCT00613743,"['Kappa opioid receptor', 'Mu opioid receptor']","['Î´ opioid receptor', 'Îº opioid receptor', 'Î¼ opioid receptor']"
+NCT00467051,['DNA'],['DNA']
+NCT00467051,['Colony stimulating factor 3 receptor'],['CSF-3R']
+NCT00467051,['DNA'],['DNA']
+NCT00467051,['Tubulin beta-1 chain'],['TUBB1']
+NCT00431704,['Tubulin beta-1 chain'],['TUBB1']
+NCT00431704,['DNA'],['DNA']
+NCT00431704,['Receptor protein-tyrosine kinase erbB-2'],['HER2']
+NCT00471445,['Glutamate [NMDA] receptor'],['NMDA receptor']
+NCT00471445,"['Norepinephrine transporter', 'Serotonin transporter']","['NET', 'SERT']"
+NCT00502307,"['Platelet-derived growth factor receptor beta', 'Stem cell growth factor receptor', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['PDGFRÎ²', 'c-Kit', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT00557609,['c-Met inhibitors(Hepatocyte growth factor receptor inhibitors)'],['c-Met']
+NCT00526799,"['C-Raf kinase', 'Platelet-derived growth factor receptor beta', 'Serine/threonine-protein kinase B-raf', 'Stem cell growth factor receptor', 'Tyrosine-protein kinase receptor FLT3', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['CRAF', 'PDGFRÎ²', 'BRAF', 'c-Kit', 'FLT3', 'RET', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT00526799,['DNA topoisomerase I'],['TOP1']
+NCT00527930,['Thymidylate synthase'],['TYMS']
+NCT00527930,['DNA'],['DNA']
+NCT00531401,['GTPase Ras'],['Ras']
+NCT00954135,"['Aromatase', 'Estrogen receptors']","['aromatase', 'ER']"
+NCT00954135,['DNA'],['DNA']
+NCT00954135,"['C-Raf kinase', 'Platelet-derived growth factor receptor beta', 'Serine/threonine-protein kinase B-raf', 'Stem cell growth factor receptor', 'Tyrosine-protein kinase receptor FLT3', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['CRAF', 'PDGFRÎ²', 'BRAF', 'c-Kit', 'FLT3', 'RET', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT00446069,[],[]
+NCT00471276,"['Platelet-derived growth factor receptor beta', 'RTK inhibitors(Receptor protein-tyrosine kinase inhibitors)', 'Vascular endothelial growth factor receptor']","['PDGFRÎ²', 'RTK', 'VEGFR']"
+NCT00849186,[],[]
+NCT01268163,['Tubulin beta-1 chain'],['TUBB1']
+NCT01706627,[],['Melatonin receptor']
+NCT00565656,['Vascular endothelial growth factor A'],['VEGF-A']
+NCT00372905,['B-lymphocyte antigen CD20'],['CD20']
+NCT00372905,['Proteasome'],['Proteasome']
+NCT00372905,['B-lymphocyte antigen CD20'],['CD20']
+NCT00429182,['DNA'],['DNA']
+NCT00429182,['DNA'],['DNA']
+NCT00429182,['DNA'],['DNA']
+NCT00469859,['DNA-directed DNA polymerase'],['DNA-directed DNA polymerase']
+NCT00469859,"['DNA', 'Top II inhibitors (Topoisomerase II inhibitors)']","['DNA', 'TOP2']"
+NCT00469859,['Tyrosine-protein kinase receptor FLT3'],['FLT3']
+NCT00474669,['Tubulin beta-1 chain'],['TUBB1']
+NCT00498407,['DNA'],['DNA']
+NCT00653848,['Tubulin beta-1 chain'],['TUBB1']
+NCT00466843,[],[]
+NCT00466843,['Glucocorticoid receptor'],['GR']
+NCT00568815,['B-lymphocyte antigen CD20'],['CD20']
+NCT00568815,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT00568815,['DNA-directed DNA polymerase'],['DNA-directed DNA polymerase']
+NCT00568815,['DNA'],['DNA']
+NCT00568815,[],[]
+NCT00598091,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT00598091,"['Bcr-Abl tyrosine kinase', 'Ephrin type-A receptor 2']","['BCR-ABL1', 'EphA2', 'FYN']"
+NCT00620295,['Proteasome'],['Proteasome']
+NCT00620295,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT00620295,[],[]
+NCT00723216,[],[]
+NCT00432562,[],[]
+NCT00444535,"['Epidermal growth factor receptor erbB1', 'Receptor protein-tyrosine kinase erbB-2']","['EGFR', 'HER2']"
+NCT00444535,['Vascular endothelial growth factor A'],['VEGF-A']
+NCT00085098,['Colony stimulating factor 3 receptor'],['CSF-3R']
+NCT00085098,['DNA'],['DNA']
+NCT00085098,['DNA'],['DNA']
+NCT00085098,['DNA'],['DNA']
+NCT00085098,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT00406302,['Tubulin beta-1 chain'],['TUBB1']
+NCT00406302,['DNA'],['DNA']
+NCT00406302,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT00434330,['Erythropoietin receptor'],['EPO receptor']
+NCT00434330,['Erythropoietin receptor'],['EPO receptor']
+NCT00434330,['Erythropoietin receptor'],['EPO receptor']
+NCT00733889,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT00733889,['Tubulin beta-1 chain'],['TUBB1']
+NCT00733889,['DNA'],['DNA']
+NCT00733889,['Thymidylate synthase'],['TYMS']
+NCT00382733,['DNA topoisomerase I'],['TOP1']
+NCT00398281,['Steroid 5 alpha reductase'],['5Î±-reductase']
+NCT00551512,['Calmodulin'],['CaM']
+NCT00551512,['DNA'],['DNA']
+NCT00625937,['DNA'],['DNA']
+NCT00625937,['Tubulin beta-1 chain'],['TUBB1']
+NCT00625937,['Thymidylate synthase'],['TYMS']
+NCT00411138,['DNA'],['DNA']
+NCT00411138,['DNA'],['DNA']
+NCT00411138,['Tubulin beta-1 chain'],['TUBB1']
+NCT00373373,"['C-Raf kinase', 'Platelet-derived growth factor receptor beta', 'Serine/threonine-protein kinase B-raf', 'Stem cell growth factor receptor', 'Tyrosine-protein kinase receptor FLT3', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['CRAF', 'PDGFRÎ²', 'BRAF', 'c-Kit', 'FLT3', 'RET', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT00418093,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT00418093,['DNA'],['DNA']
+NCT00418093,['Vascular endothelial growth factor A'],['VEGF-A']
+NCT00368121,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT00368121,['Glucocorticoid receptor'],['GR']
+NCT00463073,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT00463073,['Vascular endothelial growth factor A'],['VEGF-A']
+NCT00463073,['DNA topoisomerase I'],['TOP1']
+NCT00743067,"['c-Met inhibitors(Hepatocyte growth factor receptor inhibitors)', 'Hepatocyte growth factor', 'Vascular endothelial growth factor receptor 2']","['c-Met', 'HGF', 'VEGFR2']"
+NCT00345163,['Vascular endothelial growth factor A'],['VEGF-A']
+NCT00345163,['DNA topoisomerase I'],['TOP1']
+NCT00381875,[],[]
+NCT00381875,[],[]
+NCT00381875,['Granulocyte-macrophage colony-stimulating factor receptor'],['CSF-2R']
+NCT00330915,"['Dihydrofolate reductase', 'GAR transformylase', 'Thymidylate synthase']","['DHFR', 'GART', 'TYMS']"
+NCT00336856,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT00336856,['DNA topoisomerase I'],['TOP1']
+NCT00387205,"['Platelet-derived growth factor receptor alpha', 'Platelet-derived growth factor receptor beta', 'Stem cell growth factor receptor', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['PDGFRÎ±', 'PDGFRÎ²', 'c-Kit', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT00387205,"['Epidermal growth factor receptor erbB1', 'Receptor protein-tyrosine kinase erbB-2']","['EGFR', 'HER2']"
+NCT00307723,['Vascular endothelial growth factor A'],['VEGF-A']
+NCT00307723,['Thymidylate synthase'],['TYMS']
+NCT00307723,['DNA'],['DNA']
+NCT00307723,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT00316875,[],[]
+NCT00316875,"['DNA', 'Top II inhibitors (Topoisomerase II inhibitors)']","['DNA', 'TOP2']"
+NCT00352755,['Thymidylate synthase'],['TYMS']
+NCT00319748,['Toll like receptor 7'],['TLR7']
+NCT00454324,['DNA'],['DNA']
+NCT00454324,['Tubulin beta-1 chain'],['TUBB1']
+NCT00508807,"['Nuclear factor erythroid 2-related factor 2', 'Nuclear factor NF-kappa-B complex']","['Nrf2', 'NF-ÎºB']"
+NCT01087424,['Glucocorticoid receptor'],['GR']
+NCT01087424,['B-lymphocyte antigen CD20'],['CD20']
+NCT01087424,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT01087424,['DNA'],['DNA']
+NCT01087424,['Tubulin beta-1 chain'],['TUBB1']
+NCT00321100,['Vascular endothelial growth factor A'],['VEGF-A']
+NCT00321100,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT00321100,['DNA'],['DNA']
+NCT00321100,['Thymidylate synthase'],['TYMS']
+NCT00319839,['Tubulin beta-1 chain'],['TUBB1']
+NCT00319839,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT00420485,['DNA topoisomerase I'],['TOP1']
+NCT00446290,['Tubulin beta-1 chain'],['TUBB1']
+NCT00446290,['Thymidylate synthase'],['TYMS']
+NCT00446290,['DNA'],['DNA']
+NCT00458796,"['Bone resorption factor', 'FDPS inhibitors(Farnesyl diphosphate synthase inhibitors)']","['Bone resorption factor', 'FDPS']"
+NCT00406978,['Glucocorticoid receptor'],['GR']
+NCT00406978,['DNA'],['DNA']
+NCT00406978,"['Alpha-1-acid glycoprotein 1', 'Alpha-1-acid glycoprotein 2', 'Cereblon', 'DNA-binding protein Ikaros', 'Sal-like protein 4', 'Tumor necrosis factor', 'Zinc finger protein Aiolos']","['AGP1', 'AGP2', 'CRBN', 'IKZF1', 'SALL4', 'TNF', 'IKZF3']"
+NCT00406978,"['Plasminogen activator inhibitor 1', 'plasminogen activator, tissue type', 'Von willebrand factor']","['PAI-1', 'tPA', 'vWF']"
+NCT00303953,['Histone deacetylase'],['HDAC']
+NCT00389922,[],[]
+NCT00389922,[],[]
+NCT00543231,[],[]
+NCT00543231,['Apoptosis regulator Bcl-2'],['Bcl-2']
+NCT00861419,"['C-Raf kinase', 'Platelet-derived growth factor receptor beta', 'Serine/threonine-protein kinase B-raf', 'Stem cell growth factor receptor', 'Tyrosine-protein kinase receptor FLT3', 'Tyrosine-protein kinase receptor RET', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['CRAF', 'PDGFRÎ²', 'BRAF', 'c-Kit', 'FLT3', 'RET', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT00861419,[],[]
+NCT00861419,"['Angiopoietin-1', 'Angiopoietin-2', 'TEK receptor tyrosine kinase']","['Ang1', 'Ang2', 'Tie-2']"
+NCT00861419,"['Platelet-derived growth factor receptor beta', 'RTK inhibitors(Receptor protein-tyrosine kinase inhibitors)', 'Vascular endothelial growth factor receptor']","['PDGFRÎ²', 'RTK', 'VEGFR']"
+NCT00861419,['Vascular endothelial growth factor A'],['VEGF-A']
+NCT00174369,"['Dual specificity mitogen-activated protein kinase kinase 1', 'Dual specificity mitogen-activated protein kinase kinase 2']","['MEK1', 'MEK2']"
+NCT00237575,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT00237575,['DNA'],['DNA']
+NCT00237575,['Granulocyte-macrophage colony-stimulating factor receptor'],['CSF-2R']
+NCT00237575,['Colony stimulating factor 3 receptor'],['CSF-3R']
+NCT01058538,"['Human fibronectin extra domain B', 'Interleukin-2 receptor']","['EDB-FN', 'IL-2R']"
+NCT01058538,[],[]
+NCT03362684,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT00240682,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT00310050,[],[]
+NCT00310050,"['Dihydrofolate reductase', 'GAR transformylase', 'Thymidylate synthase']","['DHFR', 'GART', 'TYMS']"
+NCT02013817,['B-lymphocyte antigen CD20'],['CD20']
+NCT02013817,"['Ribonucleotide reductase', 'RNA polymerase II']","['DNA polymerase III', 'RNR', 'RNA polymerase II']"
+NCT02013817,['DNA'],['DNA']
+NCT00121225,['Histone deacetylase'],['HDAC']
+NCT00247507,[],[]
+NCT00248404,['Thymidylate synthase'],['TYMS']
+NCT00250419,"['Carcinoembryonic antigen', 'Receptor protein-tyrosine kinase erbB-2']","['CEA', 'HER2']"
+NCT00288925,['Cholecystokinin B receptor'],['CCKBR']
+NCT00376740,"['Bone resorption factor', 'FDPS inhibitors(Farnesyl diphosphate synthase inhibitors)']","['Bone resorption factor', 'FDPS']"
+NCT00532285,['Tubulin beta-1 chain'],['TUBB1']
+NCT00532285,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT00129571,"['Platelet-derived growth factor receptor beta', 'Stem cell growth factor receptor', 'Vascular endothelial growth factor receptor 2']","['PDGFRÎ²', 'c-Kit', 'VEGFR2']"
+NCT00207077,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT00207077,['Epidermal growth factor receptor erbB1'],"['EGFR L858R', 'EGFR-Ex19del', 'EGFR']"
+NCT00361088,['Proteasome'],['Proteasome']
+NCT00361088,['Protein farnesyltransferase'],['Ftase']
+NCT02182050,['Prostanoid EP4 receptor'],['EP4']
+NCT00100945,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT00125749,[],[]
+NCT00138177,['DNA'],['DNA']
+NCT00138177,[],[]
+NCT00138177,['Histone deacetylase'],['HDAC']
+NCT00138177,['Thymidylate synthase'],['TYMS']
+NCT00176748,"['Protein-tyrosine kinases', 'Vascular endothelial growth factor receptor 1', 'Vascular endothelial growth factor receptor 2', 'Vascular endothelial growth factor receptor 3']","['Protein-tyrosine kinases', 'VEGFR1', 'VEGFR2', 'VEGFR3']"
+NCT00196820,['Thymidylate synthase'],['TYMS']
+NCT00271804,['Proteasome'],['Proteasome']
+NCT00398554,['DNA'],['DNA']
+NCT00398554,[],[]
+NCT00398554,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT00398554,['Glucocorticoid receptor'],['GR']
+NCT00398554,[],[]
+NCT00398554,[],[]
+NCT00544986,['Aromatase'],['aromatase']
+NCT00217711,['Thymidylate synthase'],['TYMS']
+NCT00217711,[],[]
+NCT00217711,['DNA'],['DNA']
+NCT00295971,[],[]
+NCT00295971,[],[]
+NCT00295971,['DNA'],['DNA']
+NCT00083083,['DNA'],['DNA']
+NCT00083083,['DNA'],['DNA']
+NCT00083083,['Tubulin beta-1 chain'],['TUBB1']
+NCT00083083,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT00083083,['Tubulin beta-1 chain'],['TUBB1']
+NCT00083083,[],[]
+NCT00083083,[],[]
+NCT00083083,[],[]
+NCT00101270,[],[]
+NCT00101270,['DNA'],['DNA']
+NCT00106262,['Proteasome'],['Proteasome']
+NCT00106262,['DNA topoisomerase I'],['TOP1']
+NCT00121602,['Erythropoietin receptor'],['EPO receptor']
+NCT00191854,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT00191854,['Tubulin beta-1 chain'],['TUBB1']
+NCT00191854,['DNA'],['DNA']
+NCT00191854,['DNA'],['DNA']
+NCT00142415,['Carbonic anhydrase IX'],['CAIX']
+NCT00806923,['DNA'],['DNA']
+NCT00806923,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT00806923,['Vascular endothelial growth factor A'],['VEGF-A']
+NCT00147901,['CAMPATH-1 antigen'],['CD52']
+NCT00147901,['DNA'],['DNA']
+NCT00147901,"['Ribonucleotide reductase', 'RNA polymerase II']","['DNA polymerase III', 'RNR', 'RNA polymerase II']"
+NCT00457743,[],[]
+NCT00874978,"['casein kinase 1 alpha 1', 'Cereblon', 'DNA-binding protein Ikaros', 'Interleukin-2', 'Interleukin-6', 'Tumor necrosis factor Î±', 'Zinc finger protein Aiolos']","['IFNÎ³', 'CK1Î±', 'CRBN', 'IKZF1', 'IL-2', 'IL-6', 'TNF-Î±', 'IKZF3']"
+NCT00216437,['Thymidylate synthase'],['TYMS']
+NCT00041262,['DNA'],['DNA']
+NCT00041262,[],[]
+NCT00041262,['Thymidylate synthase'],['TYMS']
+NCT00096135,['Colony stimulating factor 3 receptor'],['CSF-3R']
+NCT00096135,['DNA'],['DNA']
+NCT00096135,['DNA-directed DNA polymerase'],['DNA-directed DNA polymerase']
+NCT00096135,[],[]
+NCT00096135,['Glucocorticoid receptor'],['GR']
+NCT00096135,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT00096135,[],[]
+NCT00096135,[],['HPRT1']
+NCT00096135,['Dihydrofolate reductase'],['DHFR']
+NCT00096135,['Asparagine'],['ASN']
+NCT00096135,['Glucocorticoid receptor'],['GR']
+NCT00096135,[],[]
+NCT00155259,['Tubulin beta-1 chain'],['TUBB1']
+NCT00155259,['DNA'],['DNA']
+NCT00155259,['Thymidylate synthase'],['TYMS']
+NCT00088556,[],[]
+NCT00088556,['DNA'],['DNA']
+NCT00088556,['Tubulin beta-1 chain'],['TUBB1']
+NCT00093730,"['Epidermal growth factor receptor erbB1', 'Receptor protein-tyrosine kinase erbB-2']","['EGFR', 'HER2']"
+NCT00076102,[],[]
+NCT00227682,[],[]
+NCT00227682,['Retinoic acid receptor alpha'],['RARÎ±']
+NCT00227682,['Glucocorticoid receptor'],['GR']
+NCT00227682,"['Alpha-1-acid glycoprotein 1', 'Alpha-1-acid glycoprotein 2', 'Cereblon', 'DNA-binding protein Ikaros', 'Sal-like protein 4', 'Tumor necrosis factor', 'Zinc finger protein Aiolos']","['AGP1', 'AGP2', 'CRBN', 'IKZF1', 'SALL4', 'TNF', 'IKZF3']"
+NCT00085462,['Interleukin-2 receptor'],['IL-2R']
+NCT00085462,['Colony stimulating factor 3 receptor'],['CSF-3R']
+NCT00085462,['DNA'],['DNA']
+NCT00085462,[],[]
+NCT00245089,['DNA'],['DNA']
+NCT00245089,['DNA'],['DNA']
+NCT00245089,[],[]
+NCT02461121,[],['CaN']
+NCT02461121,"[""Inosine-5'-monophosphate dehydrogenase""]",['IMPDH']
+NCT02461121,['DNA-directed DNA polymerase'],['DNA-directed DNA polymerase']
+NCT02461121,"['Ribonucleotide reductase', 'RNA polymerase II']","['DNA polymerase III', 'RNR', 'RNA polymerase II']"
+NCT02461121,[],[]
+NCT02461121,['DNA'],['DNA']
+NCT00159445,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT00159445,['Thymidylate synthase'],['TYMS']
+NCT00080990,['Cyclin-dependent kinase 9'],['CDK9']
+NCT00080990,['Thymidylate synthase'],['TYMS']
+NCT00080990,['DNA'],['DNA']
+NCT00080990,[],[]
+NCT00072670,['DNA'],['DNA']
+NCT00077025,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT00077025,['Aromatase'],['aromatase']
+NCT00077493,['CD22'],['CD22']
+NCT00077493,['CD22'],"['EEF2', 'CD22']"
+NCT00077493,[],[]
+NCT00191477,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT00426101,['Glucocorticoid receptor'],['GR']
+NCT00426101,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT00426101,[],['CaN']
+NCT00426101,['Dihydrofolate reductase'],['DHFR']
+NCT00426101,['Glucocorticoid receptor'],['GR']
+NCT02494596,['Thymidylate synthase'],['TYMS']
+NCT02494596,['Receptor protein-tyrosine kinase erbB-2'],['HER2']
+NCT00226798,['Thymidylate synthase'],['TYMS']
+NCT01270906,[],[]
+NCT00154349,[],[]
+NCT00617968,['Tubulin beta-1 chain'],['TUBB1']
+NCT00069160,['Tubulin beta-1 chain'],['TUBB1']
+NCT00069160,['P-glycoprotein 1'],['P-gp']
+NCT00086931,['Thymidylate synthase'],['TYMS']
+NCT00086931,['DNA'],['DNA']
+NCT00504660,['Thymidylate synthase'],['TYMS']
+NCT00504660,['Cyclooxygenase-2'],['COX-2']
+NCT00504660,['DNA'],['DNA']
+NCT00504660,['DNA'],['DNA']
+NCT00504660,['DNA'],['DNA']
+NCT00489983,"['Dihydrofolate reductase', 'GAR transformylase', 'Thymidylate synthase']","['DHFR', 'GART', 'TYMS']"
+NCT00489983,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT00061958,['Retinoic acid receptor alpha'],['RARÎ±']
+NCT00319618,['Epidermal growth factor receptor erbB1'],['EGFR']
+NCT00319618,['Tubulin beta-1 chain'],['TUBB1']
+NCT00168727,['B-lymphocyte antigen CD20'],['CD20']
+NCT00060645,"['Mammalian target of Rapamycin', 'mTOR Complex 2']","['mTORC1', 'mTORC2']"
+NCT00126269,['DNA'],['DNA']
+NCT00126269,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT00488709,['DNA topoisomerase I'],['TOP1']
+NCT00488709,"['Ribonucleotide reductase', 'RNA polymerase II']","['DNA polymerase III', 'RNR', 'RNA polymerase II']"
+NCT00488709,['DNA-directed DNA polymerase'],['DNA-directed DNA polymerase']
+NCT01085058,['Colony stimulating factor 3 receptor'],['CSF-3R']
+NCT00193479,['DNA'],['DNA']
+NCT00193479,"['DNA', 'Top II inhibitors (Topoisomerase II inhibitors)']","['DNA', 'TOP2']"
+NCT00193479,['Tubulin beta-1 chain'],['TUBB1']
+NCT00193479,['Glucocorticoid receptor'],['GR']
+NCT00193479,['B-lymphocyte antigen CD20'],['CD20']
+NCT00431561,['TGF-Beta 2 mRNA'],['TGF-B2 mRNA']
+NCT00431561,['DNA'],['DNA']
+NCT00431561,['DNA'],['DNA']
+NCT00431561,['DNA'],['DNA']
+NCT00431561,['Tubulin beta-1 chain'],['TUBB1']
+NCT00060567,"['DDB1 and CUL4 associated factor 15', 'RNA binding motif protein 39']","['DCAF15', 'RBM39']"
+NCT00060567,['DNA topoisomerase I'],['TOP1']
+NCT00071955,['Granulocyte-macrophage colony-stimulating factor receptor'],['CSF-2R']
+NCT00060242,[],[]
+NCT00122499,['Phosphodiesterase 5A'],['PDE5A']
+NCT00334295,['Estrogen receptors'],['ER']
+NCT00058006,['Cyclooxygenase-2'],['COX-2']
+NCT00047242,"['3-phosphoinositide-dependent protein kinase 1', 'Checkpoint kinase 1', 'Protein kinase C']","['PDK1', 'Chk1', 'PKC']"
+NCT00047242,[],[]
+NCT00448643,['DNA'],['DNA']
+NCT00448643,['Tubulin beta-1 chain'],['TUBB1']
+NCT00448643,['DNA'],['DNA']
+NCT00044525,['Tubulin beta-1 chain'],['TUBB1']
+NCT00256230,['Aldehyde dehydrogenase'],['ALDH2']
+NCT00328549,[],[]
+NCT00024310,['Folate receptor'],['Folate receptor']
+NCT00024310,['Enzymes'],['Enzymes']
+NCT00024310,['Tubulin beta-1 chain'],['TUBB1']
+NCT00030069,['Vitamin D receptor'],['VDR']
+NCT00030069,['Glucocorticoid receptor'],['GR']
+NCT00050843,"['Alpha-1-acid glycoprotein 1', 'Alpha-1-acid glycoprotein 2', 'Cereblon', 'DNA-binding protein Ikaros', 'Sal-like protein 4', 'Tumor necrosis factor', 'Zinc finger protein Aiolos']","['AGP1', 'AGP2', 'CRBN', 'IKZF1', 'SALL4', 'TNF', 'IKZF3']"
+NCT00041808,[],[]
+NCT00403624,['DNA'],['DNA']
+NCT00586898,['Gonadotropin-releasing hormone receptor'],['GnRHR']
+NCT00586898,['Gonadotropin-releasing hormone receptor'],['GnRHR']
+NCT00586898,[],['C14DM']
+NCT00586898,['Androgen Receptor'],['AR']
+NCT00586898,['Androgen Receptor'],['AR']
+NCT00586898,['Estrogen receptors'],['ER']
+NCT00038649,[],[]
+NCT00014118,['DNA'],['DNA']
+NCT00014118,['Tubulin beta-1 chain'],['TUBB1']
+NCT00027742,['Interferon alpha/beta receptor'],['IFNAR']
+NCT00027742,['DNA'],['DNA']
+NCT00211198,['Interleukin-2 receptor alpha chain'],['IL2RA']
+NCT00014690,['Voltage-gated L-type calcium channel'],['L-type calcium channel']
+NCT00014690,[],[]
+NCT00550784,['Colony stimulating factor 3 receptor'],['CSF-3R']
+NCT00550784,['DNA'],['DNA']
+NCT00550784,['DNA'],['DNA']
+NCT00550784,['DNA'],['DNA']
+NCT00550784,['Tubulin beta-1 chain'],['TUBB1']
+NCT00550784,[],[]
+NCT00006257,['Tubulin beta-1 chain'],['TUBB1']
+NCT00006257,['Vascular endothelial growth factor receptor 2'],['VEGFR2']
+NCT00006484,['DNA'],['DNA']
+NCT00006484,['Tubulin beta-1 chain'],['TUBB1']
+NCT00006484,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT00004208,[],['CaN']
+NCT00008294,['Glucocorticoid receptor'],['GR']
+NCT00008294,['Thymidylate synthase'],['TYMS']
+NCT00008294,['Thymidylate synthase'],['TYMS']
+NCT00008294,[],[]
+NCT00008294,['DNA'],['DNA']
+NCT00006107,['Tubulin beta-1 chain'],['TUBB1']
+NCT00005841,[],[]
+NCT00006122,['DNA-directed DNA polymerase'],['DNA-directed DNA polymerase']
+NCT00006122,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT00006122,"['DNA', 'Myeloid cell surface antigen CD33']","['DNA', 'CD33']"
+NCT00006122,"['DNA', 'Top II inhibitors (Topoisomerase II inhibitors)']","['DNA', 'TOP2']"
+NCT00006122,[],[]
+NCT00006120,['Tubulin beta-1 chain'],['TUBB1']
+NCT00006120,['Tubulin beta-1 chain'],['TUBB1']
+NCT00015821,"['Alpha-1-acid glycoprotein 1', 'Alpha-1-acid glycoprotein 2', 'Cereblon', 'DNA-binding protein Ikaros', 'Sal-like protein 4', 'Tumor necrosis factor', 'Zinc finger protein Aiolos']","['AGP1', 'AGP2', 'CRBN', 'IKZF1', 'SALL4', 'TNF', 'IKZF3']"
+NCT00005858,['Lewis-Y antigen'],['Lewis-Y antigen']
+NCT01122121,[],[]
+NCT01122121,['Androgen Receptor'],['AR']
+NCT01663714,['DNA'],['DNA']
+NCT01663714,['Tubulin beta-1 chain'],['TUBB1']
+NCT01663714,['Glucocorticoid receptor'],['GR']
+NCT01663714,['B-lymphocyte antigen CD20'],['CD20']
+NCT01663714,['B-lymphocyte antigen CD20'],['CD20']
+NCT00022932,['B-lymphocyte antigen CD20'],['CD20']
+NCT01225874,['Asparagine'],['ASN']
+NCT01225874,['DNA-directed DNA polymerase'],['DNA-directed DNA polymerase']
+NCT01225874,[],[]
+NCT01225874,['Glucocorticoid receptor'],['GR']
+NCT01225874,['Dihydrofolate reductase'],['DHFR']
+NCT01225874,['Asparagine'],['ASN']
+NCT01225874,['Glucocorticoid receptor'],['GR']
+NCT01225874,[],[]
+NCT00004172,['Colony stimulating factor 3 receptor'],['CSF-3R']
+NCT00004172,['DNA'],['DNA']
+NCT00004172,['DNA'],['DNA']
+NCT00004172,['DNA'],['DNA']
+NCT00004172,['DNA'],['DNA']
+NCT00004173,['DNA'],['DNA']
+NCT00004173,['Tubulin beta-1 chain'],['TUBB1']
+NCT00003810,['Tubulin beta-1 chain'],['TUBB1']
+NCT00003810,[],[]
+NCT00563862,['DNA'],['DNA']
+NCT00563862,['Thymidylate synthase'],['TYMS']
+NCT00004158,['DNA'],['DNA']
+NCT00003645,['Androgen Receptor'],['AR']
+NCT00003645,[],[]
+NCT00003779,[],[]
+NCT00003664,['Interleukin-2 receptor'],['IL-2R']
+NCT00003664,['Interferon alpha/beta receptor'],['IFNAR']
+NCT00003664,['Thymidylate synthase'],['TYMS']
+NCT00003664,[],[]
+NCT00003682,[],[]
+NCT00003682,['Glucocorticoid receptor'],['GR']
+NCT00004202,['DNA'],['DNA']
+NCT00004202,['Sickle haemoglobin'],['Sickle haemoglobin']
+NCT00004202,['Tubulin beta-1 chain'],['TUBB1']
+NCT00003447,[],[]
+NCT00003447,[],[]
+NCT00003463,['DNA'],['DNA']
+NCT00003463,[],[]
+NCT00003687,[],[]
+NCT00003687,[],[]
+NCT00003239,['Interferon alpha/beta receptor'],['IFNAR']
+NCT00003239,['DNA-directed DNA polymerase'],['DNA-directed DNA polymerase']
+NCT00003239,[],['80s ribosome']
+NCT00003210,['Cytokines'],['Cytokines']
+NCT00003193,"['Alkaline phosphatase, tissue-nonspecific isozyme']",['TNSALP']
+NCT00003193,['Tubulin beta-1 chain'],['TUBB1']
+NCT00003357,[],[]
+NCT00003128,['Colony stimulating factor 3 receptor'],['CSF-3R']
+NCT00003128,['DNA'],['DNA']
+NCT00003128,['Tubulin beta-1 chain'],['TUBB1']
+NCT00004162,['Granulocyte-macrophage colony-stimulating factor receptor'],['CSF-2R']
+NCT00004162,['Dihydrofolate reductase'],['DHFR']
+NCT00004162,"['DNA', 'Top II inhibitors (Topoisomerase II inhibitors)']","['DNA', 'TOP2']"
+NCT00004162,[],[]
+NCT00001626,[],[]
+NCT00001626,['DNA'],['DNA']
+NCT00001626,[],['CaN']
+NCT00003261,['Dihydrofolate reductase'],['DHFR']
+NCT00003261,['Reverse transcriptase'],['RT']
+NCT00019214,['Interleukin-2 receptor'],['IL-2R']
+NCT00154726,['Tubulin beta-1 chain'],['TUBB1']
+NCT00002990,[],[]
+NCT00003495,"['GTPase Ras', 'Tumor protein p53']","['Ras', 'p53']"
+NCT00003495,"['GTPase Ras', 'Tumor protein p53']","['Ras', 'p53']"
+NCT00001449,"['DNA', 'Ribonucleotide reductase']","['DNA', 'RNR']"
+NCT00001449,['Thymidylate synthase'],['TYMS']
+NCT00001449,[],[]
+NCT00002865,['Colony stimulating factor 3 receptor'],['CSF-3R']
+NCT00002865,['DNA'],['DNA']
+NCT00002865,['DNA-directed DNA polymerase'],['DNA-directed DNA polymerase']
+NCT00002865,['Glucocorticoid receptor'],['GR']
+NCT00002865,[],[]
+NCT00002865,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT00002865,['DNA'],['DNA']
+NCT00002865,[],[]
+NCT00002865,[],[]
+NCT00002865,['Dihydrofolate reductase'],['DHFR']
+NCT00002865,['Glucocorticoid receptor'],['GR']
+NCT00002865,[],[]
+NCT00869284,['DNA'],['DNA']
+NCT00869284,"['DNA', 'Top II inhibitors (Topoisomerase II inhibitors)']","['DNA', 'TOP2']"
+NCT00869284,['Tubulin beta-1 chain'],['TUBB1']
+NCT00869284,['Glucocorticoid receptor'],['GR']
+NCT00869284,"['DNA', 'Top II inhibitors (Topoisomerase II inhibitors)']","['DNA', 'TOP2']"
+NCT00869284,['DNA-directed DNA polymerase'],['DNA-directed DNA polymerase']
+NCT00869284,['DNA'],['DNA']
+NCT00869284,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT00002551,['Thymidylate synthase'],['TYMS']
+NCT00002551,[],[]
+NCT00002551,[],[]
+NCT00003364,['DNA'],['DNA']
+NCT00003364,['DNA'],['DNA']
+NCT00003364,[],[]
+NCT00003364,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT00003364,[],[]
+NCT00002844,['DNA'],['DNA']
+NCT00002456,[],['CaN']
+NCT00002456,['Dihydrofolate reductase'],['DHFR']
+NCT00000660,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT00002003,[],[]
+NCT00002003,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT00041691,['Carcinoembryonic antigen'],['CEA']
+NCT00365755,['DNA'],['DNA']
+NCT00365755,['DNA'],['DNA']
+NCT00365755,['DNA'],['DNA']
+NCT00365755,['Top II inhibitors (Topoisomerase II inhibitors)'],['TOP2']
+NCT00365755,['DNA'],['DNA']
+NCT00365755,[],[]
+NCT01410708,"['Bcr-Abl tyrosine kinase', 'Ephrin type-A receptor 2']","['BCR-ABL1', 'EphA2', 'FYN']"

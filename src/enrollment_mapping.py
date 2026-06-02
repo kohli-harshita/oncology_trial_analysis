@@ -1,0 +1,8 @@
+PHASE_ENROLLMENT_TARGETS = {
+    "PHASE1": 50,
+    "PHASE1/PHASE2": 75,
+    "PHASE2": 100,
+    "PHASE2/PHASE3": 200,
+    "PHASE3": 300,
+    "PHASE4": 500
+}

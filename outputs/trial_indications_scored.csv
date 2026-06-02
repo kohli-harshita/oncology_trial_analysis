@@ -1,0 +1,2232 @@
+nct_id,indication,canonical_indication,indication_score
+NCT06669572,Anorectal Cancer,Anal Cancer,0.45
+NCT06669572,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT06883552,Thoracic Neoplasm,Thoracic Neoplasm (general),0.5
+NCT06366490,Ovarian Cancer,Ovarian Cancer,0.5
+NCT06835387,Small Intestinal Adenocarcinoma,Small Intestinal Cancer,0.4
+NCT06896188,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT06822972,Multiple Myeloma,Multiple Myeloma,0.85
+NCT06822972,Multiple Myeloma,Multiple Myeloma,0.85
+NCT06906562,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT06906562,FGFR Mutation,Biomarker-Defined Tumor,0.7
+NCT06906562,Renal Cell Carcinoma,Renal Cell Carcinoma,0.55
+NCT06906562,FGFR2 Gene Translocation,Biomarker-Defined Tumor,0.7
+NCT06906562,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT06906562,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT06328036,Glioblastoma,Glioblastoma,0.15
+NCT06066138,Soft Tissue Sarcoma,Soft Tissue Sarcoma,0.38
+NCT06066138,Soft Tissue Sarcoma,Soft Tissue Sarcoma,0.38
+NCT06066138,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT06066138,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT06066138,Neuroendocrine Carcinoma,Neuroendocrine Tumors,0.45
+NCT06066138,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT06066138,Hepatocellular Carcinoma,Hepatocellular Carcinoma,0.45
+NCT06066138,Hepatocellular Carcinoma,Hepatocellular Carcinoma,0.45
+NCT06066138,Skin Melanoma,Melanoma,0.62
+NCT06066138,Metastatic Melanoma,Melanoma,0.62
+NCT06908031,Osteosarcoma,Osteosarcoma,0.3
+NCT06908031,MSS,Biomarker-Defined Tumor,0.7
+NCT06908031,Rectal Carcinoma,Colorectal Cancer,0.5
+NCT06912152,Peritoneal Malignant Mesothelioma,Mesothelioma,0.28
+NCT05903833,Vulvar Carcinoma,Vulvar Cancer,0.4
+NCT05903833,Vulvar Carcinoma,Vulvar Cancer,0.4
+NCT05903833,Vulvar Carcinoma,Vulvar Cancer,0.4
+NCT05903833,Vulvar Carcinoma,Vulvar Cancer,0.4
+NCT06364267,Breast Cancer,Breast Cancer (general),0.65
+NCT06508931,Hematology,Hematology (general),0.7
+NCT06517017,Multiple Myeloma,Multiple Myeloma,0.85
+NCT06517017,Plasma Cell Leukemia,Multiple Myeloma,0.85
+NCT06887803,Primary Myelofibrosis,Myeloproliferative Neoplasm,0.65
+NCT06882746,Colorectal Cancer,Colorectal Cancer,0.5
+NCT06882746,Gastric Cancer,Gastric Cancer,0.45
+NCT06882746,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT06682637,Multiple Myeloma,Multiple Myeloma,0.85
+NCT06914128,Solid Tumors,Solid Tumors (general),0.45
+NCT06728072,Colorectal Cancer,Colorectal Cancer,0.5
+NCT06728072,Colorectal Cancer,Colorectal Cancer,0.5
+NCT06417190,Glioma,High-Grade Glioma,0.2
+NCT06417190,Muscle Invasive Bladder Cancer,Bladder Cancer,0.5
+NCT06834672,Fallopian Tube Cancer,Ovarian Cancer,0.5
+NCT06834672,Ovarian Cancer,Ovarian Cancer,0.5
+NCT06834672,Primary Peritoneal Cancer,Ovarian Cancer,0.5
+NCT06856200,HER2-Negative Breast Cancer,Triple-Negative Breast Cancer,0.5
+NCT06856200,Endocrine Neoplasm,Unknown,0.35
+NCT06560879,Thoracic Neoplasm,Thoracic Neoplasm (general),0.5
+NCT06560879,Probiotics,Non-oncology,0.35
+NCT06560879,Gastrointestinal Diseases,Non-oncology,0.35
+NCT06801730,Glioma,High-Grade Glioma,0.2
+NCT06851247,Nasopharyngeal Cancer,Nasopharyngeal Cancer,0.5
+NCT06352866,Multiple Myeloma,Multiple Myeloma,0.85
+NCT06352866,Cytokine Release Syndrome,Unknown,0.35
+NCT06352866,Multiple Myeloma,Multiple Myeloma,0.85
+NCT06352866,Immune Effector Cell Associated Neurotoxicity Syndrome,Unknown,0.35
+NCT06744894,Multiple Myeloma,Multiple Myeloma,0.85
+NCT06772428,Head and Neck Squamous Cell Carcinoma,Head and Neck Cancer,0.48
+NCT06772428,Underwent Surgery Within 6 Weeks and Postoperative Assessment Indicated High-risk Factors,Unknown,0.35
+NCT06720324,Hematology,Hematology (general),0.7
+NCT06735131,Triple-Negative Breast Cancer,Triple-Negative Breast Cancer,0.5
+NCT06730932,Clear Cell Renal Cell Carcinoma,Renal Cell Carcinoma,0.55
+NCT06667908,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT06700395,Multiple Myeloma,Multiple Myeloma,0.85
+NCT06749886,Thoracic Neoplasm,Thoracic Neoplasm (general),0.5
+NCT06171685,Multiple Myeloma,Multiple Myeloma,0.85
+NCT06171685,Multiple Myeloma,Multiple Myeloma,0.85
+NCT06682611,Solid Tumors,Solid Tumors (general),0.45
+NCT06647563,Head and Neck Squamous Cell Carcinoma,Head and Neck Cancer,0.48
+NCT06673693,Head and Neck Squamous Cell Carcinoma,Head and Neck Cancer,0.48
+NCT06673693,Head and Neck Squamous Cell Carcinoma,Head and Neck Cancer,0.48
+NCT06217536,Soft Tissue Sarcoma,Soft Tissue Sarcoma,0.38
+NCT06613152,Solid Tumors,Solid Tumors (general),0.45
+NCT06490536,Colon Carcinoma,Colorectal Cancer,0.5
+NCT06490536,Colon Carcinoma,Colorectal Cancer,0.5
+NCT06253637,T-cell acute lymphoblastic leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT06578286,Breast Cancer,Breast Cancer (general),0.65
+NCT06519370,Triple-Negative Breast Cancer,Triple-Negative Breast Cancer,0.5
+NCT06261814,Liver Cancer,Hepatocellular Carcinoma,0.45
+NCT06416410,Lung Non-Squamous Non-Small Cell Carcinoma,Non-Small Cell Lung Cancer,0.6
+NCT06416410,Lung Non-Squamous Non-Small Cell Carcinoma,Non-Small Cell Lung Cancer,0.6
+NCT06549595,Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT06509568,Esophageal Cancer,Esophageal Cancer,0.42
+NCT06080165,PTEN Gene Mutation,Biomarker-Defined Tumor,0.7
+NCT06080165,PTEN Hamartoma Tumor Syndrome,Unknown,0.35
+NCT06080165,PTEN Hamartoma Syndrome,Unknown,0.35
+NCT06525948,Aplastic Anemia,Aplastic Anemia,0.58
+NCT06525948,Transfusion-dependent Anemia,Unknown,0.35
+NCT06444412,WHO Grade 3 Glioma,High-Grade Glioma,0.2
+NCT06444412,WHO Grade 4 Glioma,High-Grade Glioma,0.2
+NCT06562920,Small Cell Lung Cancer,Small Cell Lung Cancer,0.3
+NCT06260033,Breast Cancer,Breast Cancer (general),0.65
+NCT06260033,Hormone Receptor-Positive Breast Cancer,Hormone Receptor-Positive Breast Cancer,0.7
+NCT06260033,Breast Cancer,Breast Cancer (general),0.65
+NCT05901194,Hepatocellular Carcinoma,Hepatocellular Carcinoma,0.45
+NCT06734182,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT06422156,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT06881537,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT06332430,Solid Tumors,Solid Tumors (general),0.45
+NCT06332430,Hematology,Hematology (general),0.7
+NCT06402383,Cervical Cancer,Cervical Cancer,0.48
+NCT06408194,Leukemia,Hematology (general),0.7
+NCT06408194,Acute Lymphoblastic Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT06428682,Breast Cancer,Breast Cancer (general),0.65
+NCT06428682,"Blood Loss, Surgical",Unknown,0.35
+NCT06300320,Chronic Graft Versus Host Disease,Graft Versus Host Disease,0.52
+NCT06255379,Colorectal Cancer,Colorectal Cancer,0.5
+NCT06255379,Colon Carcinoma,Colorectal Cancer,0.5
+NCT06255379,Rectal Carcinoma,Colorectal Cancer,0.5
+NCT06358638,Sickle Cell Disease,Sickle Cell Disease,0.6
+NCT06494514,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT06271551,Prostate Cancer,Prostate Cancer,0.55
+NCT06297226,Multiple Myeloma,Multiple Myeloma,0.85
+NCT06432296,Malignant Ascites,Unknown,0.35
+NCT06099366,Acute Lymphoblastic Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT05679921,Soft Tissue Sarcoma,Soft Tissue Sarcoma,0.38
+NCT05735028,Thoracic Neoplasm,Thoracic Neoplasm (general),0.5
+NCT06329999,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT06329999,Myelodysplastic Syndrome,Myelodysplastic Syndrome,0.65
+NCT06329999,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT06208462,Intrahepatic Cholangiocarcinoma,Biliary Tract Cancer,0.38
+NCT05967182,Bile Duct Cancer,Biliary Tract Cancer,0.38
+NCT06440811,Gastric Cancer,Gastric Cancer,0.45
+NCT06440811,Immune-related Adverse Event,Unknown,0.35
+NCT06440811,Chemotherapeutic Toxicity,Unknown,0.35
+NCT05567770,Prostate Cancer,Prostate Cancer,0.55
+NCT06077760,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT06132438,Glioblastoma,Glioblastoma,0.15
+NCT05995041,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT06017323,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT06109207,Head and Neck Squamous Cell Carcinoma,Head and Neck Cancer,0.48
+NCT06081595,Ovarian Cancer,Ovarian Cancer,0.5
+NCT06109064,Myelodysplastic Syndrome,Myelodysplastic Syndrome,0.65
+NCT06008119,Colorectal Cancer,Colorectal Cancer,0.5
+NCT06321887,Inflammatory Bowel Disease,Unknown,0.35
+NCT06321887,Iron-Deficiency Anemia,Anemia,0.55
+NCT05863195,Colorectal Cancer,Colorectal Cancer,0.5
+NCT05863195,Liver Cancer,Hepatocellular Carcinoma,0.45
+NCT05863195,Colorectal Cancer,Colorectal Cancer,0.5
+NCT05863195,Colorectal Cancer,Colorectal Cancer,0.5
+NCT05318469,Breast Cancer,Breast Cancer (general),0.65
+NCT05318469,Triple-Negative Breast Cancer,Triple-Negative Breast Cancer,0.5
+NCT06080893,Anemia,Anemia,0.55
+NCT06080893,"Complication,Postoperative",Unknown,0.35
+NCT06080893,Hip Fractures,Unknown,0.35
+NCT05888844,Skin Squamous Cell Carcinoma,Unknown,0.35
+NCT06092957,Nasopharyngeal Cancer,Nasopharyngeal Cancer,0.5
+NCT06092957,De-escalation Therapy,Unknown,0.35
+NCT06045689,Myelodysplastic Syndrome,Myelodysplastic Syndrome,0.65
+NCT05786573,Warm Autoimmune Hemolytic Anemia,Unknown,0.35
+NCT06057168,Central Nervous System Neoplasm,High-Grade Glioma,0.2
+NCT06057168,Central Nervous System Neoplasm,High-Grade Glioma,0.2
+NCT06015568,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT06020833,Myelodysplastic Syndrome,Myelodysplastic Syndrome,0.65
+NCT06809426,Castration-Resistant Prostate Carcinoma,Castration-Resistant Prostate Cancer,0.45
+NCT03529448,Glioblastoma,Glioblastoma,0.15
+NCT05907304,Solid Tumors,Solid Tumors (general),0.45
+NCT05918250,Multiple Myeloma,Multiple Myeloma,0.85
+NCT05453396,Post-Transplant Lymphoproliferative Disorder,Non-Hodgkin Lymphoma,0.7
+NCT05453396,B-Cell Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT05453396,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT05453396,Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT05453396,Mantle Cell Lymphoma,Mantle Cell Lymphoma,0.65
+NCT05453396,Post-Transplant Lymphoproliferative Disorder,Non-Hodgkin Lymphoma,0.7
+NCT05453396,Mantle Cell Lymphoma,Mantle Cell Lymphoma,0.65
+NCT05453396,Post-Transplant Lymphoproliferative Disorder,Non-Hodgkin Lymphoma,0.7
+NCT05453396,B-Cell Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT05453396,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT05453396,Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT05553041,Glioma,High-Grade Glioma,0.2
+NCT05553041,High-Grade Glioma,High-Grade Glioma,0.2
+NCT05553041,High-Grade Glioma,High-Grade Glioma,0.2
+NCT05553041,Glioma,High-Grade Glioma,0.2
+NCT05553041,Glioma,High-Grade Glioma,0.2
+NCT06041425,Hepatocellular Carcinoma,Hepatocellular Carcinoma,0.45
+NCT06041425,Leiomyosarcoma,Soft Tissue Sarcoma,0.38
+NCT06041425,Connective and Soft Tissue Neoplasm,Soft Tissue Sarcoma,0.38
+NCT06041425,Inflammation,Unknown,0.35
+NCT05770531,HER2-Negative Breast Cancer,Triple-Negative Breast Cancer,0.5
+NCT05770531,Triple-Negative Breast Cancer,Triple-Negative Breast Cancer,0.5
+NCT06007846,Hepatocellular Carcinoma,Hepatocellular Carcinoma,0.45
+NCT06007846,Cirrhosis,Unknown,0.35
+NCT05954312,Solid Tumors,Solid Tumors (general),0.45
+NCT05777278,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT05850234,Multiple Myeloma,Multiple Myeloma,0.85
+NCT05687110,Solid Tumors,Solid Tumors (general),0.45
+NCT05687110,Solid Tumors,Solid Tumors (general),0.45
+NCT05961696,Acute Lymphoblastic Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT05751265,Gastric Cancer,Gastric Cancer,0.45
+NCT05443425,Hematology,Hematology (general),0.7
+NCT05443425,Acute Graft Versus Host Disease,Graft Versus Host Disease,0.52
+NCT05812807,Breast Cancer,Breast Cancer (general),0.65
+NCT05812807,Breast Cancer,Breast Cancer (general),0.65
+NCT05812807,Breast Cancer,Breast Cancer (general),0.65
+NCT05812807,Triple-Negative Breast Cancer,Triple-Negative Breast Cancer,0.5
+NCT05926960,Male Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT05443464,Acute Graft Versus Host Disease,Graft Versus Host Disease,0.52
+NCT05894837,Colorectal Cancer,Colorectal Cancer,0.5
+NCT05894837,Liver Cancer,Hepatocellular Carcinoma,0.45
+NCT05400902,Intrahepatic Cholangiocarcinoma,Biliary Tract Cancer,0.38
+NCT05885464,T Lymphoblastic Lymphoma,Acute Lymphoblastic Leukemia,0.72
+NCT05885464,Hematology,Hematology (general),0.7
+NCT05885464,Acute Lymphoblastic Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT05976997,"Peripheral T-Cell Lymphoma, Not Otherwise Specified",T-Cell Lymphoma,0.5
+NCT05716516,Brain Metastasis,Brain Metastasis,0.25
+NCT05139056,Anaplastic Astrocytoma,High-Grade Glioma,0.2
+NCT05139056,WHO Grade 3 Glioma,High-Grade Glioma,0.2
+NCT05139056,Anaplastic Oligodendroglioma,High-Grade Glioma,0.2
+NCT05139056,Glioblastoma,Glioblastoma,0.15
+NCT05139056,Gliosarcoma,Glioblastoma,0.15
+NCT05139056,High-Grade Glioma,High-Grade Glioma,0.2
+NCT05139056,WHO Grade 2 Glioma,High-Grade Glioma,0.2
+NCT05139056,WHO Grade 3 Glioma,High-Grade Glioma,0.2
+NCT05848999,Solid Tumors,Solid Tumors (general),0.45
+NCT05843448,Muscle Invasive Bladder Cancer,Bladder Cancer,0.5
+NCT05843448,Urothelial Carcinoma,Bladder Cancer,0.5
+NCT05843448,Urothelial Carcinoma,Bladder Cancer,0.5
+NCT05843448,Bladder Cancer,Bladder Cancer,0.5
+NCT05701709,Solid Tumors,Solid Tumors (general),0.45
+NCT05371054,Hematology,Hematology (general),0.7
+NCT05371054,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT05371054,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT05371054,Hematology,Hematology (general),0.7
+NCT05371054,Leukemia,Hematology (general),0.7
+NCT05754801,Cancer,Solid Tumors (general),0.45
+NCT05754801,Palliative Care,Unknown,0.35
+NCT05744921,Paroxysmal Nocturnal Hemoglobinuria,Unknown,0.35
+NCT05661591,Malignant Tumor,Solid Tumors (general),0.45
+NCT05715398,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT05675813,T-Cell Non-Hodgkin Lymphoma,T-Cell Lymphoma,0.5
+NCT05716113,Neoplasms,Solid Tumors (general),0.45
+NCT05716113,Hematology,Hematology (general),0.7
+NCT05716113,Hematology,Hematology (general),0.7
+NCT05716113,Hematology,Hematology (general),0.7
+NCT05784870,Hematology,Hematology (general),0.7
+NCT05784870,Cancer-Related Anemia,Unknown,0.35
+NCT05722795,Breast Cancer,Breast Cancer (general),0.65
+NCT05722795,Triple-Negative Breast Cancer,Triple-Negative Breast Cancer,0.5
+NCT05870995,Leukemia,Hematology (general),0.7
+NCT05679258,Multiple Myeloma,Multiple Myeloma,0.85
+NCT05603559,Castration-Resistant Prostate Carcinoma,Castration-Resistant Prostate Cancer,0.45
+NCT05608785,Gastric Cancer,Gastric Cancer,0.45
+NCT05608785,Gastroesophageal Junction Cancer,Gastric Cancer,0.45
+NCT05668767,Extensive Stage Lung Small Cell Carcinoma,Small Cell Lung Cancer,0.3
+NCT05669807,Second Line Treatment of Gastric Cancer,Gastric Cancer,0.45
+NCT05990998,Tumor Positron-Emission Tomography,Unknown,0.35
+NCT06350838,Muscle Invasive Bladder Cancer,Bladder Cancer,0.5
+NCT05198843,Breast Cancer,Breast Cancer (general),0.65
+NCT05198843,Triple-Negative Breast Cancer,Triple-Negative Breast Cancer,0.5
+NCT05208762,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT05208762,Head and Neck Squamous Cell Carcinoma,Head and Neck Cancer,0.48
+NCT05208762,Esophageal Cancer,Esophageal Cancer,0.42
+NCT05208762,Female Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT05208762,Male Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT05208762,Triple-Negative Breast Cancer,Triple-Negative Breast Cancer,0.5
+NCT05208762,Gastric Cancer,Gastric Cancer,0.45
+NCT05425862,Castration-Resistant Prostate Carcinoma,Castration-Resistant Prostate Cancer,0.45
+NCT04892277,B-Cell Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT04892277,Chronic Lymphocytic Leukemia,Chronic Lymphocytic Leukemia,0.78
+NCT04892277,Small Lymphocytic Lymphoma,Chronic Lymphocytic Leukemia,0.78
+NCT04892277,Chronic Lymphocytic Leukemia,Chronic Lymphocytic Leukemia,0.78
+NCT04892277,B-Cell Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT04892277,Chronic Lymphocytic Leukemia,Chronic Lymphocytic Leukemia,0.78
+NCT04892277,Small Lymphocytic Lymphoma,Chronic Lymphocytic Leukemia,0.78
+NCT04892277,Chronic Lymphocytic Leukemia,Chronic Lymphocytic Leukemia,0.78
+NCT05521412,Prostate Cancer,Prostate Cancer,0.55
+NCT05521412,Castration-Resistant Prostate Carcinoma,Castration-Resistant Prostate Cancer,0.45
+NCT05489731,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT05480449,Acute Lymphoblastic Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT05480449,B-Cell Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT05285358,Extrahepatic Cholangiocarcinoma,Biliary Tract Cancer,0.38
+NCT05285358,Gallbladder Carcinoma,Biliary Tract Cancer,0.38
+NCT05285358,Intrahepatic Cholangiocarcinoma,Biliary Tract Cancer,0.38
+NCT05285358,Peritoneal and Retroperitoneal Neoplasm,Solid Tumors (general),0.45
+NCT05285358,Extrahepatic Bile Duct Carcinoma,Biliary Tract Cancer,0.38
+NCT05285358,Liver Cancer,Hepatocellular Carcinoma,0.45
+NCT05285358,Intrahepatic Cholangiocarcinoma,Biliary Tract Cancer,0.38
+NCT05285358,Gallbladder Carcinoma,Biliary Tract Cancer,0.38
+NCT05322135,Head and Neck Squamous Cell Carcinoma,Head and Neck Cancer,0.48
+NCT05322135,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT05496231,Intraepithelial Neoplasia,Cervical Cancer,0.48
+NCT05779514,Solid Tumors,Solid Tumors (general),0.45
+NCT05111574,Acral Melanoma,Melanoma,0.62
+NCT05111574,Urinary System Neoplasm,Bladder Cancer,0.5
+NCT05111574,Female Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT05111574,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT05111574,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT05111574,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT05111574,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT05111574,Urinary System Neoplasm,Bladder Cancer,0.5
+NCT05111574,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT05111574,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT05111574,Male Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT05111574,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT05111574,Recurrent Mucosal Melanoma,Unknown,0.35
+NCT05111574,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT05111574,Vulvar Carcinoma,Vulvar Cancer,0.4
+NCT05111574,Vulvar Carcinoma,Vulvar Cancer,0.4
+NCT05111574,Vulvar Carcinoma,Vulvar Cancer,0.4
+NCT05111574,Urinary System Neoplasm,Bladder Cancer,0.5
+NCT05111574,Female Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT05111574,Vulvar Melanoma,Melanoma,0.62
+NCT05491512,Female Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT05491512,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT05491512,Oropharyngeal Cancer,Head and Neck Cancer,0.48
+NCT05491512,Oropharyngeal Cancer,Head and Neck Cancer,0.48
+NCT05491512,Human Papilloma Virus,Unknown,0.35
+NCT06469138,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT06469138,Metastatic Melanoma,Melanoma,0.62
+NCT06469138,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT06469138,Myelodysplastic Syndrome,Myelodysplastic Syndrome,0.65
+NCT06469138,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT06469138,Glioblastoma,Glioblastoma,0.15
+NCT06469138,Pleural Malignant Mesothelioma,Mesothelioma,0.28
+NCT06469138,COVID-19,Non-oncology,0.35
+NCT05463601,Brain Metastasis,Brain Metastasis,0.25
+NCT05406466,Male Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT05465343,Furmonertinib,Unknown,0.35
+NCT05465343,Lung Adenocarcinoma,Lung Adenocarcinoma,0.62
+NCT05465343,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT05465343,Brain Metastasis,Brain Metastasis,0.25
+NCT05480865,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT05480865,Solid Tumors,Solid Tumors (general),0.45
+NCT05480865,Metastatic NSCLC,Non-Small Cell Lung Cancer,0.6
+NCT05480865,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT04978727,Medulloblastoma,High-Grade Glioma,0.2
+NCT04978727,Glioblastoma,Glioblastoma,0.15
+NCT04978727,Anaplastic Astrocytoma,High-Grade Glioma,0.2
+NCT04978727,Anaplastic Astrocytoma,High-Grade Glioma,0.2
+NCT04978727,Anaplastic Oligodendroglioma,High-Grade Glioma,0.2
+NCT04978727,WHO Grade 3 Glioma,High-Grade Glioma,0.2
+NCT04978727,Ependymoma,High-Grade Glioma,0.2
+NCT04978727,Diffuse Intrinsic Pontine Glioma,High-Grade Glioma,0.2
+NCT05186545,Breast Cancer,Breast Cancer (general),0.65
+NCT05186545,Breast Cancer,Breast Cancer (general),0.65
+NCT05381038,Solid Tumors,Solid Tumors (general),0.45
+NCT05381038,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT05381038,Breast Cancer,Breast Cancer (general),0.65
+NCT05429398,Solid Tumors,Solid Tumors (general),0.45
+NCT05362409,High-Grade Glioma,High-Grade Glioma,0.2
+NCT04655391,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT05600309,Colorectal Cancer,Colorectal Cancer,0.5
+NCT05085054,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT05389293,Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT05389293,Hematology,Hematology (general),0.7
+NCT05393804,Multiple Myeloma,Multiple Myeloma,0.85
+NCT05479812,Solid Tumors,Solid Tumors (general),0.45
+NCT05479812,Solid Tumors,Solid Tumors (general),0.45
+NCT05055063,Multiple Myeloma,Multiple Myeloma,0.85
+NCT05263999,Graft Versus Host Disease,Graft Versus Host Disease,0.52
+NCT05263999,Graft Versus Host Disease,Graft Versus Host Disease,0.52
+NCT05263999,Acute Graft Versus Host Disease,Graft Versus Host Disease,0.52
+NCT05263999,Acute Graft Versus Host Disease,Graft Versus Host Disease,0.52
+NCT05263999,aGVHD,Graft Versus Host Disease,0.52
+NCT05135715,Skin Melanoma,Melanoma,0.62
+NCT05135715,HER2-Positive Breast Cancer,HER2-Positive Breast Cancer,0.75
+NCT05135715,Skin Melanoma,Melanoma,0.62
+NCT05198934,Colorectal Cancer,Colorectal Cancer,0.5
+NCT05397184,T-cell acute lymphoblastic leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT05327582,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT05327582,Biliary Tract Cancer,Biliary Tract Cancer,0.38
+NCT05317325,Esophageal Cancer,Esophageal Cancer,0.42
+NCT04826016,Breast Cancer,Breast Cancer (general),0.65
+NCT05315700,Solid Tumors,Solid Tumors (general),0.45
+NCT05024305,Solid Tumors,Solid Tumors (general),0.45
+NCT05081193,Prostate Cancer,Prostate Cancer,0.55
+NCT05081193,Castration-Resistant Prostate Carcinoma,Castration-Resistant Prostate Cancer,0.45
+NCT05081193,Castration-Resistant Prostate Carcinoma,Castration-Resistant Prostate Cancer,0.45
+NCT05231850,Colon Carcinoma,Colorectal Cancer,0.5
+NCT05296772,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT05296772,"Neoplasm, Experimental",Unknown,0.35
+NCT05296772,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT05296772,Hematology,Hematology (general),0.7
+NCT05302921,Osteosarcoma,Osteosarcoma,0.3
+NCT05302921,Ewing Sarcoma,Ewing Sarcoma,0.3
+NCT05302921,Rhabdomyosarcoma,Rhabdomyosarcoma,0.3
+NCT05302921,Relapsed Pediatric Solid Tumor,Unknown,0.35
+NCT05302921,Solid Tumors,Solid Tumors (general),0.45
+NCT05302921,Male Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT05302921,Liver Cancer,Hepatocellular Carcinoma,0.45
+NCT05302921,Hepatocellular Carcinoma,Hepatocellular Carcinoma,0.45
+NCT05302921,Kidney Wilms Tumor,Wilms Tumor,0.7
+NCT05302921,Kidney Wilms Tumor,Wilms Tumor,0.7
+NCT05636566,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT05636566,Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT05204628,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT04119830,Colorectal Cancer,Colorectal Cancer,0.5
+NCT04119830,Colon Carcinoma,Colorectal Cancer,0.5
+NCT04119830,Mismatch Repair Proficient,Colorectal Cancer,0.5
+NCT04119830,Colorectal Cancer,Colorectal Cancer,0.5
+NCT04119830,Colorectal Cancer,Colorectal Cancer,0.5
+NCT04119830,Colorectal Cancer,Colorectal Cancer,0.5
+NCT04119830,Colorectal Cancer,Colorectal Cancer,0.5
+NCT04119830,Colorectal Cancer,Colorectal Cancer,0.5
+NCT04119830,Colorectal Cancer,Colorectal Cancer,0.5
+NCT04119830,Colorectal Cancer,Colorectal Cancer,0.5
+NCT04119830,Colorectal Cancer,Colorectal Cancer,0.5
+NCT04119830,Colorectal Cancer,Colorectal Cancer,0.5
+NCT04119830,Colorectal Cancer,Colorectal Cancer,0.5
+NCT04591028,Gastric Cancer,Gastric Cancer,0.45
+NCT05239182,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT04965077,Solid Tumors,Solid Tumors (general),0.45
+NCT05305859,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT05305859,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT05305859,Leukemia,Hematology (general),0.7
+NCT05111366,Hepatocellular Carcinoma,Hepatocellular Carcinoma,0.45
+NCT05111366,Adjuvant Therapy,Unknown,0.35
+NCT04956276,Warm Autoimmune Hemolytic Anemia,Unknown,0.35
+NCT05796089,Extensive Stage Lung Small Cell Carcinoma,Small Cell Lung Cancer,0.3
+NCT05183958,Esophageal Cancer,Esophageal Cancer,0.42
+NCT05067283,Solid Tumors,Solid Tumors (general),0.45
+NCT05078671,Cancer,Solid Tumors (general),0.45
+NCT05170334,Uveal Melanoma,Uveal Melanoma,0.25
+NCT04372927,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT04372927,Thoracic Neoplasm,Thoracic Neoplasm (general),0.5
+NCT04372927,Thoracic Neoplasm,Thoracic Neoplasm (general),0.5
+NCT04372927,Thoracic Neoplasm,Thoracic Neoplasm (general),0.5
+NCT04372927,Thoracic Neoplasm,Thoracic Neoplasm (general),0.5
+NCT05155189,Hepatocellular Carcinoma,Hepatocellular Carcinoma,0.45
+NCT04837196,Solid Tumors,Solid Tumors (general),0.45
+NCT04837196,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT05114720,Breast Cancer,Breast Cancer (general),0.65
+NCT05001347,Ovarian Cancer,Ovarian Cancer,0.5
+NCT05001347,Ovarian Cancer,Ovarian Cancer,0.5
+NCT05001347,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT05001347,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT05001347,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT05001347,Triple-Negative Breast Cancer,Triple-Negative Breast Cancer,0.5
+NCT04999540,Breast Cancer,Breast Cancer (general),0.65
+NCT05627778,Prostate Cancer,Prostate Cancer,0.55
+NCT04337177,Solid Tumors,Solid Tumors (general),0.45
+NCT04337177,Kidney Wilms Tumor,Wilms Tumor,0.7
+NCT04337177,Rhabdomyosarcoma,Rhabdomyosarcoma,0.3
+NCT04337177,Ewing Sarcoma,Ewing Sarcoma,0.3
+NCT04337177,Liver Cancer,Hepatocellular Carcinoma,0.45
+NCT04337177,Medulloblastoma,High-Grade Glioma,0.2
+NCT04891809,Multiple Myeloma,Multiple Myeloma,0.85
+NCT05061537,Renal Cell Carcinoma,Renal Cell Carcinoma,0.55
+NCT05061537,Male Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT05061537,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT05061537,Hepatocellular Carcinoma,Hepatocellular Carcinoma,0.45
+NCT05061537,Bladder Cancer,Bladder Cancer,0.5
+NCT05061537,Sarcoma,Soft Tissue Sarcoma,0.38
+NCT05061537,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT05061537,Colorectal Cancer,Colorectal Cancer,0.5
+NCT05061537,Ovarian Cancer,Ovarian Cancer,0.5
+NCT05061537,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT05083481,Solid Tumors,Solid Tumors (general),0.45
+NCT05008224,Classic Hodgkin Lymphoma,Hodgkin Lymphoma,0.8
+NCT04933903,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT04982900,Multiple Primary Lung Cancers,Non-Small Cell Lung Cancer,0.6
+NCT04278651,Pregnancy Related,Non-oncology,0.35
+NCT04278651,"Anemia, Iron Deficiency",Unknown,0.35
+NCT04278651,Anemia of Pregnancy,Unknown,0.35
+NCT04985851,Extensive Stage Lung Small Cell Carcinoma,Small Cell Lung Cancer,0.3
+NCT04003896,Biliary Tract Cancer,Biliary Tract Cancer,0.38
+NCT05017012,Solid Tumors,Solid Tumors (general),0.45
+NCT05039931,Breast Cancer,Breast Cancer (general),0.65
+NCT05039931,Solid Tumors,Solid Tumors (general),0.45
+NCT05002270,Solid Tumors,Solid Tumors (general),0.45
+NCT05002270,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT05002270,Colorectal Cancer,Colorectal Cancer,0.5
+NCT05103891,Male Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT05103891,BRAF V600 Mutation,Biomarker-Defined Tumor,0.7
+NCT05103891,Uveal Melanoma,Uveal Melanoma,0.25
+NCT05103891,Metastatic Melanoma,Melanoma,0.62
+NCT05078138,Exercise-Induced Anemia,Non-oncology,0.35
+NCT05078138,Physical Performance,Unknown,0.35
+NCT04826107,Gastric Cancer,Gastric Cancer,0.45
+NCT04955886,Nasopharyngeal Cancer,Nasopharyngeal Cancer,0.5
+NCT04807166,Female Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT04807166,Female Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT04807166,Hematology,Hematology (general),0.7
+NCT04807166,Female Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT04807166,Female Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT04807166,Neoplasms by Histologic Type,Hematology (general),0.7
+NCT04807166,Female Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT04807166,Female Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT04807166,Female Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT04807166,Endocrine Neoplasm,Unknown,0.35
+NCT04807166,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT04807166,Anlotinib,Unknown,0.35
+NCT04807166,Angiogenesis,Unknown,0.35
+NCT04807166,Antineoplastic Agents,Unknown,0.35
+NCT04807166,Tyrosine Kinase Inhibitor,Unknown,0.35
+NCT04877613,Thyroid Cancer,Thyroid Cancer,0.55
+NCT05075122,Head and Neck Squamous Cell Carcinoma,Head and Neck Cancer,0.48
+NCT04517227,Hepatocellular Carcinoma,Hepatocellular Carcinoma,0.45
+NCT04924101,Small Cell Lung Cancer,Small Cell Lung Cancer,0.3
+NCT04898634,Male Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT04906395,Breast Cancer,Breast Cancer (general),0.65
+NCT04937972,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT04946890,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT04961788,Intrahepatic Cholangiocarcinoma,Biliary Tract Cancer,0.38
+NCT04846920,Non-Clear Cell Renal Cell Carcinoma,Renal Cell Carcinoma,0.55
+NCT04808570,Hematology,Hematology (general),0.7
+NCT04717531,Breast Cancer,Breast Cancer (general),0.65
+NCT04878692,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT04878692,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT04878692,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT04938297,Central Nervous System Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT04902885,Extensive Stage Lung Small Cell Carcinoma,Small Cell Lung Cancer,0.3
+NCT06669013,Rhabdomyosarcoma,Rhabdomyosarcoma,0.3
+NCT06669013,Bone Sarcoma,Osteosarcoma,0.3
+NCT06669013,Rhabdomyosarcoma,Rhabdomyosarcoma,0.3
+NCT04690595,Acute Lymphoblastic Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT05893654,Uveal Melanoma,Uveal Melanoma,0.25
+NCT04912765,Hepatocellular Carcinoma,Hepatocellular Carcinoma,0.45
+NCT04912765,Hepatocellular Carcinoma,Hepatocellular Carcinoma,0.45
+NCT04912765,Colorectal Cancer,Colorectal Cancer,0.5
+NCT04912765,Colorectal Cancer,Colorectal Cancer,0.5
+NCT04912765,Liver Cancer,Hepatocellular Carcinoma,0.45
+NCT04511078,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT04868747,Gastric Cancer,Gastric Cancer,0.45
+NCT04954001,Neurofibromatosis,Unknown,0.35
+NCT04954001,Neurofibroma,Unknown,0.35
+NCT04954001,Malignant Peripheral Nerve Sheath Tumor,Soft Tissue Sarcoma,0.38
+NCT04649476,Lip and Oral Cavity Cancer,Head and Neck Cancer,0.48
+NCT04965155,Multiple Myeloma,Multiple Myeloma,0.85
+NCT04731467,Solid Tumors,Solid Tumors (general),0.45
+NCT04731467,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT04731467,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT04731467,Ovarian Cancer,Ovarian Cancer,0.5
+NCT04731467,Thyroid Gland Papillary Carcinoma,Thyroid Cancer,0.55
+NCT04731467,Male Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT04731467,Colorectal Cancer,Colorectal Cancer,0.5
+NCT04749394,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT04508309,Cervical Cancer,Cervical Cancer,0.48
+NCT04923529,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT04721015,Solid Tumors,Solid Tumors (general),0.45
+NCT04721015,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT05143112,B-Cell Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT04709731,Chronic Leukemia,Hematology (general),0.7
+NCT04688983,Acute Lymphoblastic Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT04471974,Castration-Resistant Prostate Carcinoma,Castration-Resistant Prostate Cancer,0.45
+NCT04471974,Prostate Cancer,Prostate Cancer,0.55
+NCT04471974,Prostate Neuroendocrine Carcinoma,Castration-Resistant Prostate Cancer,0.45
+NCT04471974,Prostate Cancer,Prostate Cancer,0.55
+NCT04471974,Prostate Cancer,Prostate Cancer,0.55
+NCT04471974,Prostate Cancer,Prostate Cancer,0.55
+NCT04640246,Cancer,Solid Tumors (general),0.45
+NCT04640246,Solid Tumors,Solid Tumors (general),0.45
+NCT04640246,Testicular Germ Cell Cancer,Unknown,0.35
+NCT04942730,Acute Lymphoblastic Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT04942730,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT04942730,Acute Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT04942730,T Lymphoblastic Lymphoma,Acute Lymphoblastic Leukemia,0.72
+NCT04942730,Myelodysplastic Syndrome,Myelodysplastic Syndrome,0.65
+NCT04942730,Myeloproliferative Neoplasm,Myeloproliferative Neoplasm,0.65
+NCT04943757,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT04943757,Chronic Myeloid Leukemia,Chronic Myeloid Leukemia,0.8
+NCT04943757,Myelodysplastic Syndrome,Myelodysplastic Syndrome,0.65
+NCT04943757,Myeloproliferative Neoplasm,Myeloproliferative Neoplasm,0.65
+NCT04890392,Gastric Cancer,Gastric Cancer,0.45
+NCT04890392,Gastroesophageal Junction Cancer,Gastric Cancer,0.45
+NCT05906615,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT05906615,Chronic Pancreatitis,Unknown,0.35
+NCT04634071,Smoking Cessation,Non-oncology,0.35
+NCT04634071,Leukemia,Hematology (general),0.7
+NCT04605185,Hepatocellular Carcinoma,Hepatocellular Carcinoma,0.45
+NCT05549778,Castration-Resistant Prostate Carcinoma,Castration-Resistant Prostate Cancer,0.45
+NCT04622566,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT04622566,Neoadjuvant Treatment,Unknown,0.35
+NCT04686383,Solid Tumors,Solid Tumors (general),0.45
+NCT04493060,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT04493060,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT04683354,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT04650451,HER-2 Gene Amplification,Biomarker-Defined Tumor,0.7
+NCT04650451,HER2-positive Gastric Cancer,Gastric Cancer,0.45
+NCT04650451,HER2-Positive Breast Cancer,HER2-Positive Breast Cancer,0.75
+NCT04650451,HER-2 Protein Overexpression,Biomarker-Defined Tumor,0.7
+NCT04650451,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT05304754,High-risk Leukemias,Acute Lymphoblastic Leukemia,0.72
+NCT04532281,Acute Lymphoblastic Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT04532281,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT04602689,Gastric Cancer,Gastric Cancer,0.45
+NCT04602689,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT04501094,Urothelial Carcinoma,Bladder Cancer,0.5
+NCT04225676,Acute Lymphoblastic Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT04614636,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT04614636,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT04614636,Multiple Myeloma,Multiple Myeloma,0.85
+NCT04614636,Multiple Myeloma,Multiple Myeloma,0.85
+NCT04604132,Gastric Cancer,Gastric Cancer,0.45
+NCT04592653,Solid Tumors,Solid Tumors (general),0.45
+NCT04584008,Biliary Tract Cancer,Biliary Tract Cancer,0.38
+NCT04584008,Gastric Cancer,Gastric Cancer,0.45
+NCT04584008,Esophageal Cancer,Esophageal Cancer,0.42
+NCT04584008,Colorectal Cancer,Colorectal Cancer,0.5
+NCT04584008,Gastrointestinal Stromal Tumor,Gastrointestinal Stromal Tumor,0.6
+NCT04584008,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT04584008,Neuroendocrine Tumors,Neuroendocrine Tumors,0.45
+NCT04584008,Carcinoma of Unknown Primary,Head and Neck Cancer,0.48
+NCT04584008,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT04552769,Thyroid Cancer,Thyroid Cancer,0.55
+NCT04552769,Thyroid Gland Anaplastic Carcinoma,Thyroid Cancer,0.55
+NCT04552769,Thyroid Gland Anaplastic Carcinoma,Thyroid Cancer,0.55
+NCT04566380,Pan-tumor,Solid Tumors (general),0.45
+NCT04459663,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT04512417,Esophageal Cancer,Esophageal Cancer,0.42
+NCT04398108,HER2-Positive Breast Cancer,HER2-Positive Breast Cancer,0.75
+NCT04189107,Analgesia,Unknown,0.35
+NCT04189107,Surgery,Unknown,0.35
+NCT04189107,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT04189107,Oropharyngeal Cancer,Head and Neck Cancer,0.48
+NCT04189107,Carcinoma of Unknown Primary,Head and Neck Cancer,0.48
+NCT04189107,"Pain, Postoperative",Unknown,0.35
+NCT04189107,Postoperative Pain,Unknown,0.35
+NCT04344158,Hepatocellular Carcinoma,Hepatocellular Carcinoma,0.45
+NCT04435197,Esophageal Cancer,Esophageal Cancer,0.42
+NCT05513612,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT05513612,B-Cell Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT05513612,Multiple Myeloma,Multiple Myeloma,0.85
+NCT05513612,Adult T-Cell Leukemia/Lymphoma,T-Cell Lymphoma,0.5
+NCT05513612,Acute Lymphoblastic Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT04493125,Gastric Cancer,Gastric Cancer,0.45
+NCT04379739,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT04469075,Glioblastoma,Glioblastoma,0.15
+NCT04469075,Glioblastoma,Glioblastoma,0.15
+NCT04469075,Skin Toxicity,Unknown,0.35
+NCT04433221,Sarcoma,Soft Tissue Sarcoma,0.38
+NCT04433221,Osteoid Sarcoma,Osteosarcoma,0.3
+NCT04433221,Ewing Sarcoma,Ewing Sarcoma,0.3
+NCT06540937,Neuroendocrine Tumors,Neuroendocrine Tumors,0.45
+NCT04329949,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT04427774,Solid Tumors,Solid Tumors (general),0.45
+NCT04992988,Nasopharyngeal Cancer,Nasopharyngeal Cancer,0.5
+NCT04992988,Toripalimab,Unknown,0.35
+NCT04992988,Nasopharyngeal Cancer,Nasopharyngeal Cancer,0.5
+NCT04314089,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT04400383,Solid Tumors,Solid Tumors (general),0.45
+NCT04400383,Gastric Cancer,Gastric Cancer,0.45
+NCT04400383,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT04429438,B-Cell Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT04383977,Ovarian Cancer,Ovarian Cancer,0.5
+NCT04334174,T-Cell Non-Hodgkin Lymphoma,T-Cell Lymphoma,0.5
+NCT04275713,Cervical Cancer,Cervical Cancer,0.48
+NCT04426669,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT04426669,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT04426669,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT04426669,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT04426669,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT04426669,Colorectal Cancer,Colorectal Cancer,0.5
+NCT04426669,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT04426669,Gallbladder Carcinoma,Biliary Tract Cancer,0.38
+NCT04426669,Colon Carcinoma,Colorectal Cancer,0.5
+NCT04426669,Esophageal Cancer,Esophageal Cancer,0.42
+NCT04426669,Gastric Cancer,Gastric Cancer,0.45
+NCT04272957,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT04186845,Prostate Cancer,Prostate Cancer,0.55
+NCT04353102,Solid Tumors,Solid Tumors (general),0.45
+NCT04279561,Castration-Resistant Prostate Carcinoma,Castration-Resistant Prostate Cancer,0.45
+NCT04279561,Prostate Cancer,Prostate Cancer,0.55
+NCT04279561,Prostate Cancer,Prostate Cancer,0.55
+NCT04279561,Prostate Cancer,Prostate Cancer,0.55
+NCT04279561,Prostate Cancer,Prostate Cancer,0.55
+NCT04134884,Brain Metastasis,Brain Metastasis,0.25
+NCT04134884,Triple-Negative Breast Cancer,Triple-Negative Breast Cancer,0.5
+NCT04134884,Hormone Receptor-Positive Breast Cancer,Hormone Receptor-Positive Breast Cancer,0.7
+NCT04102020,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT03996473,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT04319263,Bladder Cancer,Bladder Cancer,0.5
+NCT05999994,Neoplasms,Solid Tumors (general),0.45
+NCT05999994,Child,Unknown,0.35
+NCT05999994,Rhabdomyosarcoma,Rhabdomyosarcoma,0.3
+NCT04192253,"Locally Advanced, Squamous Cell Carcinoma of the Vulva",Vulvar Cancer,0.4
+NCT04187456,Solid Tumors,Solid Tumors (general),0.45
+NCT04132050,Idiopathic Thrombocytopenic Purpura,Unknown,0.35
+NCT04193904,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT04187352,Esophageal Cancer,Esophageal Cancer,0.42
+NCT04200417,Thoracic Neoplasm,Thoracic Neoplasm (general),0.5
+NCT04200417,Rare Neoplasm,Solid Tumors (general),0.45
+NCT04200417,Thoracic Neoplasm,Thoracic Neoplasm (general),0.5
+NCT04200417,Thoracic Neoplasm,Thoracic Neoplasm (general),0.5
+NCT03935893,Gastric Cancer,Gastric Cancer,0.45
+NCT03935893,Colorectal Cancer,Colorectal Cancer,0.5
+NCT03935893,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT03935893,Sarcoma,Soft Tissue Sarcoma,0.38
+NCT03935893,Mesothelioma,Mesothelioma,0.28
+NCT03935893,Neuroendocrine Tumors,Neuroendocrine Tumors,0.45
+NCT03935893,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT03935893,Merkel Cell Carcinoma,Merkel Cell Carcinoma,0.6
+NCT03935893,Mismatch Repair Deficiency,Biomarker-Defined Tumor,0.7
+NCT03935893,Microsatellite Instability,Biomarker-Defined Tumor,0.7
+NCT04133337,Lung Diseases,Unknown,0.35
+NCT04133337,Neoplasms,Solid Tumors (general),0.45
+NCT04133337,Respiratory Tract Diseases,Unknown,0.35
+NCT04133337,Thoracic Neoplasm,Thoracic Neoplasm (general),0.5
+NCT04133337,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT03984448,Double-Hit Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT03984448,Transformed Indolent B-Cell Non-Hodgkin Lymphoma to Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT03984448,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT03984448,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT03984448,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT03984448,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT03984448,Double-Hit Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT03984448,High Grade B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT04865289,Female Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT04074187,Thrombotic Thrombocytopenic Purpura,Unknown,0.35
+NCT03994796,CDK Gene Mutation,Biomarker-Defined Tumor,0.7
+NCT03994796,Brain Metastasis,Brain Metastasis,0.25
+NCT03994796,Solid Tumors,Solid Tumors (general),0.45
+NCT03994796,Connective and Soft Tissue Neoplasm,Soft Tissue Sarcoma,0.38
+NCT03994796,PI3K Gene Mutation,Biomarker-Defined Tumor,0.7
+NCT03994796,ROS1 Gene Mutation,Biomarker-Defined Tumor,0.7
+NCT03994796,KRAS G12C Mutation,Biomarker-Defined Tumor,0.7
+NCT03857841,Bronchopulmonary Dysplasia,Unknown,0.35
+NCT03792763,Multiple Myeloma,Multiple Myeloma,0.85
+NCT04277221,Glioblastoma,Glioblastoma,0.15
+NCT04050462,Hepatocellular Carcinoma,Hepatocellular Carcinoma,0.45
+NCT04021368,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT04021368,Myelodysplastic Syndrome,Myelodysplastic Syndrome,0.65
+NCT04139772,Castration-Resistant Prostate Carcinoma,Castration-Resistant Prostate Cancer,0.45
+NCT04043494,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT04439890,Lung Non-Squamous Non-Small Cell Carcinoma,Non-Small Cell Lung Cancer,0.6
+NCT05585645,Anemia,Anemia,0.55
+NCT05585645,Chronic Kidney Disease Requiring Chronic Dialysis,Unknown,0.35
+NCT03892018,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT03984097,Multiple Myeloma,Multiple Myeloma,0.85
+NCT03977194,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT03492671,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT03492671,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT04025593,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT03933735,Multiple Myeloma,Multiple Myeloma,0.85
+NCT04121507,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT04121507,High Grade B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT04121507,Intestinal T-Cell Lymphoma,Unknown,0.35
+NCT03983759,Small Cell Lung Cancer,Small Cell Lung Cancer,0.3
+NCT03983759,Extensive Stage Lung Small Cell Carcinoma,Small Cell Lung Cancer,0.3
+NCT03983759,Adoptive Cellular Immunotherapy,Unknown,0.35
+NCT03983759,Leukemia,Hematology (general),0.7
+NCT03983759,Maintenance,Unknown,0.35
+NCT04045847,Glioblastoma,Glioblastoma,0.15
+NCT04045847,CD147 Positive,Unknown,0.35
+NCT03795597,Multiple Myeloma,Multiple Myeloma,0.85
+NCT03930953,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT03910387,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT03910387,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT03910387,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT03910387,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT03910387,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT04356430,Prostate Cancer,Prostate Cancer,0.55
+NCT03924986,Nasopharyngeal Cancer,Nasopharyngeal Cancer,0.5
+NCT03818061,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT03802058,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT03802058,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT03764137,Colon Carcinoma,Colorectal Cancer,0.5
+NCT03825744,Severe Aplastic Anemia,Aplastic Anemia,0.58
+NCT03754933,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT03967938,Advanced Cancers Harbouring Mutations in HRG,Unknown,0.35
+NCT03671811,Intraepithelial Neoplasia,Cervical Cancer,0.48
+NCT03671811,Endometrial Cancer,Endometrial Cancer,0.52
+NCT03486197,Urothelial Carcinoma,Bladder Cancer,0.5
+NCT03724968,Metastatic Melanoma,Melanoma,0.62
+NCT03724968,Skin Melanoma,Melanoma,0.62
+NCT03724968,Acral Lentiginous Melanoma,Melanoma,0.62
+NCT03851237,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT05728632,Breast Cancer,Breast Cancer (general),0.65
+NCT05728632,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT05728632,Cardiotoxicity,Unknown,0.35
+NCT05728632,Left Ventricular Dysfunction,Unknown,0.35
+NCT05728632,Leukemia,Hematology (general),0.7
+NCT03616886,Triple-Negative Breast Cancer,Triple-Negative Breast Cancer,0.5
+NCT03819465,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT03755141,HER2-Positive Breast Cancer,HER2-Positive Breast Cancer,0.75
+NCT03755141,Brain Metastasis,Brain Metastasis,0.25
+NCT03298945,Colorectal Cancer,Colorectal Cancer,0.5
+NCT03596281,Ovarian Cancer,Ovarian Cancer,0.5
+NCT03579446,Hematology,Hematology (general),0.7
+NCT03579446,Solid Tumors,Solid Tumors (general),0.45
+NCT03579446,Solid Tumors,Solid Tumors (general),0.45
+NCT03663166,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT03513484,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT03513484,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT03513484,Fibroblast Growth Factor Basic Form Measurement,Unknown,0.35
+NCT03513484,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT03513484,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT03513484,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT03664687,Breast Cancer,Breast Cancer (general),0.65
+NCT03706547,Multiple Myeloma,Multiple Myeloma,0.85
+NCT03706547,Multiple Myeloma,Multiple Myeloma,0.85
+NCT03426904,Colon Carcinoma,Colorectal Cancer,0.5
+NCT03714490,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT03646461,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT03646461,Head and Neck Squamous Cell Carcinoma,Head and Neck Cancer,0.48
+NCT03708328,Solid Tumors,Solid Tumors (general),0.45
+NCT03708328,Metastatic Melanoma,Melanoma,0.62
+NCT03708328,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT03708328,Small Cell Lung Cancer,Small Cell Lung Cancer,0.3
+NCT03708328,Esophageal Squamous Cell Carcinoma,Esophageal Cancer,0.42
+NCT03689699,Prostate Cancer,Prostate Cancer,0.55
+NCT03689699,Prostate Cancer,Prostate Cancer,0.55
+NCT03715517,Hepatectomy,Unknown,0.35
+NCT03715517,"Pain, Postoperative",Unknown,0.35
+NCT03715517,Liver Cancer,Hepatocellular Carcinoma,0.45
+NCT03011671,High-Grade Glioma,High-Grade Glioma,0.2
+NCT03707093,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT03090880,Venous Thromboembolism,Unknown,0.35
+NCT03090880,Thoracic Neoplasm,Thoracic Neoplasm (general),0.5
+NCT03457142,Multiple Myeloma,Multiple Myeloma,0.85
+NCT03457142,Multiple Myeloma,Multiple Myeloma,0.85
+NCT03587038,Glioblastoma,Glioblastoma,0.15
+NCT03664895,Breast Cancer,Breast Cancer (general),0.65
+NCT03600467,Solid Tumors,Solid Tumors (general),0.45
+NCT03600467,Androgen Receptor Gene Overexpression,Unknown,0.35
+NCT03580928,Chronic Lymphocytic Leukemia,Chronic Lymphocytic Leukemia,0.78
+NCT03617003,Urothelial Carcinoma,Bladder Cancer,0.5
+NCT03265717,Chronic Lymphocytic Leukemia,Chronic Lymphocytic Leukemia,0.78
+NCT03600129,Prostate Cancer,Prostate Cancer,0.55
+NCT03363867,Ovarian Cancer,Ovarian Cancer,0.5
+NCT03363867,Fallopian Tube Cancer,Ovarian Cancer,0.5
+NCT03363867,Primary Peritoneal Cancer,Ovarian Cancer,0.5
+NCT03574402,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT03516591,Myelodysplastic Syndrome,Myelodysplastic Syndrome,0.65
+NCT03535727,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT03535727,Pancreatic Diseases,Unknown,0.35
+NCT03535727,Endocrine Neoplasm,Unknown,0.35
+NCT03535727,Lung Adenocarcinoma,Lung Adenocarcinoma,0.62
+NCT03535727,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT03535727,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT03535727,Neoplasms,Solid Tumors (general),0.45
+NCT03535727,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT03535727,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT03535727,Endocrine Neoplasm,Unknown,0.35
+NCT03483675,Chronic Graft Versus Host Disease,Graft Versus Host Disease,0.52
+NCT03529266,Esophageal Cancer,Esophageal Cancer,0.42
+NCT03529266,Gastroesophageal Junction Cancer,Gastric Cancer,0.45
+NCT03529266,Anastomotic Leak,Unknown,0.35
+NCT03410693,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT03533582,Hepatocellular Carcinoma,Hepatocellular Carcinoma,0.45
+NCT03533582,Liver Cancer,Hepatocellular Carcinoma,0.45
+NCT03533582,Hepatocellular Carcinoma,Hepatocellular Carcinoma,0.45
+NCT03533582,Liver Cancer,Hepatocellular Carcinoma,0.45
+NCT03533582,Liver Cancer,Hepatocellular Carcinoma,0.45
+NCT03473756,Urothelial Carcinoma,Bladder Cancer,0.5
+NCT03544125,Breast Cancer,Breast Cancer (general),0.65
+NCT03544125,Breast Cancer,Breast Cancer (general),0.65
+NCT03544125,HER2-Negative Breast Cancer,Triple-Negative Breast Cancer,0.5
+NCT03544125,Breast Cancer,Breast Cancer (general),0.65
+NCT03544125,Breast Cancer,Breast Cancer (general),0.65
+NCT03544125,Triple-Negative Breast Cancer,Triple-Negative Breast Cancer,0.5
+NCT03245554,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT04263298,Brain Metastasis,Brain Metastasis,0.25
+NCT03341520,Grade 1 Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT03341520,Grade 2 Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT03341520,Grade 1 Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT03341520,Grade 2 Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT03464201,Ovarian Cancer,Ovarian Cancer,0.5
+NCT03239392,T-Cell Large Granular Lymphocyte Leukemia,T-Cell Lymphoma,0.5
+NCT03239392,Primary Cutaneous T-Cell Non-Hodgkin Lymphoma,T-Cell Lymphoma,0.5
+NCT03488225,Acute Lymphoblastic Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT03488225,Acute Lymphoblastic Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT03488225,Philadelphia chromosome-negative acute lymphoblastic leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT03492931,Sickle Cell Disease,Sickle Cell Disease,0.6
+NCT02876640,Breast Cancer,Breast Cancer (general),0.65
+NCT02876640,Breast Cancer,Breast Cancer (general),0.65
+NCT02876640,Breast Cancer,Breast Cancer (general),0.65
+NCT02876640,Breast Cancer,Breast Cancer (general),0.65
+NCT02876640,Breast Cancer,Breast Cancer (general),0.65
+NCT02876640,Breast Cancer,Breast Cancer (general),0.65
+NCT02876640,Breast Ductal Carcinoma In Situ,Breast Cancer (general),0.65
+NCT02876640,Breast Cancer,Breast Cancer (general),0.65
+NCT02876640,Breast Cancer,Breast Cancer (general),0.65
+NCT03418168,Anemia,Anemia,0.55
+NCT03418168,"Renal Insufficiency, Chronic",Unknown,0.35
+NCT03402230,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT03402230,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT03407300,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT03395873,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT03390062,Glioma,High-Grade Glioma,0.2
+NCT03164772,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT03164772,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT03389035,Acute Lymphoblastic Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT03231176,Biliary Tract Cancer,Biliary Tract Cancer,0.38
+NCT03315364,Breast Cancer,Breast Cancer (general),0.65
+NCT03350477,Gastric Cancer,Gastric Cancer,0.45
+NCT03298893,Cervical Cancer,Cervical Cancer,0.48
+NCT03298893,Cervical Cancer,Cervical Cancer,0.48
+NCT03362723,Solid Tumors,Solid Tumors (general),0.45
+NCT03352947,Male Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT03427242,Biliary Tract Cancer,Biliary Tract Cancer,0.38
+NCT02570958,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT02570958,Thoracic Surgery,Unknown,0.35
+NCT03222609,Primary Myelofibrosis,Myeloproliferative Neoplasm,0.65
+NCT03106779,Chronic Myeloid Leukemia,Chronic Myeloid Leukemia,0.8
+NCT02760953,Urinary System Neoplasm,Bladder Cancer,0.5
+NCT03233347,Hodgkin Lymphoma,Hodgkin Lymphoma,0.8
+NCT03233347,Hodgkin Lymphoma,Hodgkin Lymphoma,0.8
+NCT03233347,Hodgkin Lymphoma,Hodgkin Lymphoma,0.8
+NCT03233347,Hodgkin Lymphoma,Hodgkin Lymphoma,0.8
+NCT03233347,Hodgkin Lymphoma,Hodgkin Lymphoma,0.8
+NCT03233347,Hodgkin Lymphoma,Hodgkin Lymphoma,0.8
+NCT03233347,Classic Hodgkin Lymphoma,Hodgkin Lymphoma,0.8
+NCT03168100,Multiple Myeloma,Multiple Myeloma,0.85
+NCT03256071,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT03256071,Allogeneic Hematopoietic Stem Cell Transplantation,Unknown,0.35
+NCT03256071,Conditioning,Unknown,0.35
+NCT03288493,Multiple Myeloma,Multiple Myeloma,0.85
+NCT03045653,Breast Cancer,Breast Cancer (general),0.65
+NCT03280264,Parathyroid Cancer,Unknown,0.35
+NCT03280264,Primary Hyperparathyroidism,Unknown,0.35
+NCT03194932,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT03950141,HER-2 Negatived Gastric Cancer,Gastric Cancer,0.45
+NCT03042416,Congenital Hyperinsulinism,Unknown,0.35
+NCT03042416,Kidney Wilms Tumor,Wilms Tumor,0.7
+NCT03042416,Neuroendocrine Tumors,Neuroendocrine Tumors,0.45
+NCT03042416,Parkinson Disease,Unknown,0.35
+NCT03042416,Central Nervous System Neoplasm,High-Grade Glioma,0.2
+NCT03229200,High Grade B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT03229200,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT03229200,Hematology,Hematology (general),0.7
+NCT03229200,Graft Versus Host Disease,Graft Versus Host Disease,0.52
+NCT03229200,Solid Tumors,Solid Tumors (general),0.45
+NCT03085069,Thoracic Neoplasm,Thoracic Neoplasm (general),0.5
+NCT03085069,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT03085069,Respiratory System Neoplasm,Thoracic Neoplasm (general),0.5
+NCT03085069,Thoracic Neoplasm,Thoracic Neoplasm (general),0.5
+NCT03085069,Respiratory Tract Disease,Unknown,0.35
+NCT03085069,Respiratory System Neoplasm,Thoracic Neoplasm (general),0.5
+NCT03085069,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT02567422,Carcinoma of Unknown Primary,Head and Neck Cancer,0.48
+NCT02567422,Head and Neck Squamous Cell Carcinoma,Head and Neck Cancer,0.48
+NCT02567422,Hypopharyngeal Cancer,Head and Neck Cancer,0.48
+NCT02567422,Laryngeal Cancer,Head and Neck Cancer,0.48
+NCT02567422,Lip and Oral Cavity Cancer,Head and Neck Cancer,0.48
+NCT02567422,Oropharyngeal Cancer,Head and Neck Cancer,0.48
+NCT02567422,Head and Neck Squamous Cell Carcinoma,Head and Neck Cancer,0.48
+NCT02567422,Hypopharyngeal Cancer,Head and Neck Cancer,0.48
+NCT02567422,Laryngeal Cancer,Head and Neck Cancer,0.48
+NCT02567422,Lip and Oral Cavity Cancer,Head and Neck Cancer,0.48
+NCT02567422,Oropharyngeal Cancer,Head and Neck Cancer,0.48
+NCT02567422,Head and Neck Squamous Cell Carcinoma,Head and Neck Cancer,0.48
+NCT03167853,Neuroendocrine Tumors,Neuroendocrine Tumors,0.45
+NCT06390839,Hematology,Hematology (general),0.7
+NCT06390839,Solid Tumors,Solid Tumors (general),0.45
+NCT06390839,Hematology,Hematology (general),0.7
+NCT06390839,Solid Tumors,Solid Tumors (general),0.45
+NCT03020030,Acute Lymphoblastic Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT03052127,Uveal Melanoma,Uveal Melanoma,0.25
+NCT03052127,Eye Neoplasm,Solid Tumors (general),0.45
+NCT03052127,Uveal Melanoma,Uveal Melanoma,0.25
+NCT02216578,Soft Tissue Sarcoma,Soft Tissue Sarcoma,0.38
+NCT02782546,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT02935205,Prostate Cancer,Prostate Cancer,0.55
+NCT02935205,Prostate Cancer,Prostate Cancer,0.55
+NCT02935205,Prostate Cancer,Prostate Cancer,0.55
+NCT03141463,Intraepithelial Neoplasia,Cervical Cancer,0.48
+NCT03141463,Cervical Cancer,Cervical Cancer,0.48
+NCT03096184,Head and Neck Squamous Cell Carcinoma,Head and Neck Cancer,0.48
+NCT02881554,Hepatocellular Carcinoma,Hepatocellular Carcinoma,0.45
+NCT02881554,Liver Cancer,Hepatocellular Carcinoma,0.45
+NCT02881554,Liver Cancer,Hepatocellular Carcinoma,0.45
+NCT02881554,Vascular Thrombosis,Unknown,0.35
+NCT02881554,Intrahepatic Cholangiocarcinoma,Biliary Tract Cancer,0.38
+NCT02881554,Liver Cancer,Hepatocellular Carcinoma,0.45
+NCT02970539,Gastric Cancer,Gastric Cancer,0.45
+NCT02970539,Esophageal Cancer,Esophageal Cancer,0.42
+NCT02970539,Gastro-esophageal Cancer,Gastric Cancer,0.45
+NCT02962063,Esophageal Cancer,Esophageal Cancer,0.42
+NCT02962063,Gastroesophageal Junction Cancer,Gastric Cancer,0.45
+NCT03027739,Acute Lymphoblastic Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT02810990,Chronic Myeloid Leukemia,Chronic Myeloid Leukemia,0.8
+NCT02873598,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT02921919,Cancer,Solid Tumors (general),0.45
+NCT02940886,Iron-Deficiency Anemia,Anemia,0.55
+NCT02940886,Iron-Deficiency Anemia,Anemia,0.55
+NCT02921893,Plasmacytoma,Multiple Myeloma,0.85
+NCT02921893,Plasma Cell Neoplasm,Multiple Myeloma,0.85
+NCT02942173,Graft Versus Host Disease,Graft Versus Host Disease,0.52
+NCT02942173,Leukemia,Hematology (general),0.7
+NCT02942173,Hematology,Hematology (general),0.7
+NCT02942173,Myelodysplastic Syndrome,Myelodysplastic Syndrome,0.65
+NCT02942173,Graft Versus Host Disease,Graft Versus Host Disease,0.52
+NCT02942173,Opportunistic Infections,Unknown,0.35
+NCT02946021,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT02946021,Cardiovascular Neoplasm,Unknown,0.35
+NCT02946021,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT03606863,Colon Carcinoma,Colorectal Cancer,0.5
+NCT03606863,Parenteral Nutrition,Unknown,0.35
+NCT03606863,Fast-track,Unknown,0.35
+NCT02873975,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT02829840,Leukemia,Hematology (general),0.7
+NCT02829840,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT02829840,Myelodysplastic Syndrome,Myelodysplastic Syndrome,0.65
+NCT03070548,Solid Tumors,Solid Tumors (general),0.45
+NCT02903914,Anal Cancer,Anal Cancer,0.45
+NCT02903914,Solid Tumors,Solid Tumors (general),0.45
+NCT02903914,Colorectal Cancer,Colorectal Cancer,0.5
+NCT02903914,Gastric Cancer,Gastric Cancer,0.45
+NCT02903914,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT02903914,Thoracic Neoplasm,Thoracic Neoplasm (general),0.5
+NCT02903914,Renal Cell Carcinoma,Renal Cell Carcinoma,0.55
+NCT02903914,Bladder Cancer,Bladder Cancer,0.5
+NCT02903914,Urothelial Carcinoma,Bladder Cancer,0.5
+NCT02903914,Mesothelioma,Mesothelioma,0.28
+NCT02880371,Solid Tumors,Solid Tumors (general),0.45
+NCT02768792,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT02721550,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT02693067,Neuroendocrine Tumors,Neuroendocrine Tumors,0.45
+NCT02886897,Hepatocellular Carcinoma,Hepatocellular Carcinoma,0.45
+NCT02886897,Renal Cell Carcinoma,Renal Cell Carcinoma,0.55
+NCT02886897,Bladder Cancer,Bladder Cancer,0.5
+NCT02886897,Colorectal Cancer,Colorectal Cancer,0.5
+NCT02886897,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT02886897,Breast Cancer,Breast Cancer (general),0.65
+NCT02924753,T-cell acute lymphoblastic leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT02724878,Clear Cell Renal Cell Carcinoma,Renal Cell Carcinoma,0.55
+NCT02725489,Breast Cancer,Breast Cancer (general),0.65
+NCT02725489,Ovarian Cancer,Ovarian Cancer,0.5
+NCT02725489,Fallopian Tube Cancer,Ovarian Cancer,0.5
+NCT02725489,Primary Peritoneal Cancer,Ovarian Cancer,0.5
+NCT02725489,Uterine Cancer,Endometrial Cancer,0.52
+NCT02725489,Cervical Cancer,Cervical Cancer,0.48
+NCT02725489,Endometrial Cancer,Endometrial Cancer,0.52
+NCT02808442,Acute Lymphoblastic Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT02808442,Acute Lymphoblastic Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT02661685,Neoplasm Metastasis,Unknown,0.35
+NCT02775370,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT02787369,Chronic Lymphocytic Leukemia,Chronic Lymphocytic Leukemia,0.78
+NCT04439123,Hematology,Hematology (general),0.7
+NCT04439123,Solid Tumors,Solid Tumors (general),0.45
+NCT04439123,Hematology,Hematology (general),0.7
+NCT04439123,Hematology,Hematology (general),0.7
+NCT04439123,Solid Tumors,Solid Tumors (general),0.45
+NCT04439123,Multiple Myeloma,Multiple Myeloma,0.85
+NCT01821833,Breast Cancer,Breast Cancer (general),0.65
+NCT01821833,Female Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT01821833,Connective and Soft Tissue Neoplasm,Soft Tissue Sarcoma,0.38
+NCT02780310,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT02692248,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT02697058,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT02688712,Rectal Carcinoma,Colorectal Cancer,0.5
+NCT02712112,Connective and Soft Tissue Neoplasm,Soft Tissue Sarcoma,0.38
+NCT02653105,Ovarian Cancer,Ovarian Cancer,0.5
+NCT02680574,Anemia,Anemia,0.55
+NCT02680574,Non-Dialysis-Dependent Chronic Kidney Disease,Unknown,0.35
+NCT03564704,Leukemia,Hematology (general),0.7
+NCT03564704,Acute Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT03564704,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT03564704,Acute Lymphoblastic Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT03564704,T-cell acute lymphoblastic leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT03564704,Acute Lymphoblastic Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT03564704,T Lymphoblastic Lymphoma,Acute Lymphoblastic Leukemia,0.72
+NCT03564704,Acute Lymphoblastic Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT02460367,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT02460367,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT02460367,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT02621970,Nasopharyngeal Cancer,Nasopharyngeal Cancer,0.5
+NCT02671955,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT02523469,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT02459067,Malignant Melanoma,Melanoma,0.62
+NCT02459067,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT02459067,Renal Cell Carcinoma,Renal Cell Carcinoma,0.55
+NCT02634827,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT02634827,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT02634827,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT02634827,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT02634827,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT02622932,Solid Tumors,Solid Tumors (general),0.45
+NCT02384382,Prostate Cancer,Prostate Cancer,0.55
+NCT02384382,Castration-Resistant Prostate Carcinoma,Castration-Resistant Prostate Cancer,0.45
+NCT02496741,Glioma,High-Grade Glioma,0.2
+NCT02496741,Bile Duct Cancer,Biliary Tract Cancer,0.38
+NCT02496741,Chondrosarcoma,Chondrosarcoma,0.35
+NCT02549352,Actinic Keratosis,Unknown,0.35
+NCT02608216,Breast Neoplasm,Breast Cancer (general),0.65
+NCT02608216,Brain Metastasis,Brain Metastasis,0.25
+NCT02608216,Breast Cancer,Breast Cancer (general),0.65
+NCT02501902,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT02494713,Prostate Cancer,Prostate Cancer,0.55
+NCT02514603,Male Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT02574533,Skin Melanoma,Melanoma,0.62
+NCT02574533,Malignant Melanoma,Melanoma,0.62
+NCT02574533,Male Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT02648711,Solid Tumors,Solid Tumors (general),0.45
+NCT02752204,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT02308072,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT03507088,Brain Metastasis,Brain Metastasis,0.25
+NCT02166658,Breast Cancer,Breast Cancer (general),0.65
+NCT02166658,Thoracic Neoplasm,Thoracic Neoplasm (general),0.5
+NCT02166658,Central Nervous System Neoplasm,High-Grade Glioma,0.2
+NCT02166658,Progressive Brain Metastases,Unknown,0.35
+NCT02514382,Multiple Myeloma,Multiple Myeloma,0.85
+NCT02514382,Multiple Myeloma,Multiple Myeloma,0.85
+NCT02526329,Graft Versus Host Disease,Graft Versus Host Disease,0.52
+NCT02367040,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT02383966,Head and Neck Squamous Cell Carcinoma,Head and Neck Cancer,0.48
+NCT02496208,Urinary Tract Carcinoma,Bladder Cancer,0.5
+NCT02496208,Clear Cell Renal Cell Carcinoma,Renal Cell Carcinoma,0.55
+NCT02496208,Urothelial Carcinoma,Bladder Cancer,0.5
+NCT02496208,Urinary Tract Squamous Cell Carcinoma,Unknown,0.35
+NCT02496208,Urothelial Carcinoma,Bladder Cancer,0.5
+NCT02496208,Urothelial Carcinoma,Bladder Cancer,0.5
+NCT02496208,Urothelial Carcinoma,Bladder Cancer,0.5
+NCT02496208,Kidney Cancer,Renal Cell Carcinoma,0.55
+NCT02496208,Genitourinary System Neoplasm,Unknown,0.35
+NCT02496208,Solid Tumors,Solid Tumors (general),0.45
+NCT02496208,Renal Cell Carcinoma,Renal Cell Carcinoma,0.55
+NCT02496208,Male Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT02496208,Male Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT02496208,Ureter Urothelial Carcinoma,Bladder Cancer,0.5
+NCT02496208,Urethral Cancer,Bladder Cancer,0.5
+NCT02496208,Ureter Urothelial Carcinoma,Bladder Cancer,0.5
+NCT02496208,Ureter Urothelial Carcinoma,Bladder Cancer,0.5
+NCT02496208,Renal Pelvis Carcinoma,Bladder Cancer,0.5
+NCT02496208,Non-Clear Cell Renal Cell Carcinoma,Renal Cell Carcinoma,0.55
+NCT02496208,Bladder Cancer,Bladder Cancer,0.5
+NCT02496208,Male Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT02496208,Renal Cell Carcinoma,Renal Cell Carcinoma,0.55
+NCT02496208,Urothelial Carcinoma,Bladder Cancer,0.5
+NCT02496208,Urothelial Carcinoma,Bladder Cancer,0.5
+NCT02496208,Ureter Urothelial Carcinoma,Bladder Cancer,0.5
+NCT02496208,Urethral Cancer,Bladder Cancer,0.5
+NCT02496208,Bladder Cancer,Bladder Cancer,0.5
+NCT02496208,Male Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT02496208,Renal Cell Carcinoma,Renal Cell Carcinoma,0.55
+NCT02496208,Urothelial Carcinoma,Bladder Cancer,0.5
+NCT02420223,Multiple Myeloma,Multiple Myeloma,0.85
+NCT02436408,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT02497378,Multiple Myeloma,Multiple Myeloma,0.85
+NCT01591356,Solid Tumors,Solid Tumors (general),0.45
+NCT02482311,Ovarian Cancer,Ovarian Cancer,0.5
+NCT02438358,Breast Cancer,Breast Cancer (general),0.65
+NCT02489903,Neuroendocrine Carcinoma,Neuroendocrine Tumors,0.45
+NCT02489903,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT02489903,Neuroendocrine Tumors,Neuroendocrine Tumors,0.45
+NCT02489903,Ovarian Cancer,Ovarian Cancer,0.5
+NCT02207309,Sarcoma,Soft Tissue Sarcoma,0.38
+NCT03757754,Esophageal Cancer,Esophageal Cancer,0.42
+NCT02394795,Colorectal Cancer,Colorectal Cancer,0.5
+NCT02396134,Chronic Myeloid Leukemia,Chronic Myeloid Leukemia,0.8
+NCT02396134,Acute Lymphoblastic Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT02396134,AML with maturation,Acute Myeloid Leukemia,0.75
+NCT02396134,Hodgkin Lymphoma,Hodgkin Lymphoma,0.8
+NCT02396134,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT02396134,Chronic Myeloid Leukemia,Chronic Myeloid Leukemia,0.8
+NCT02396134,Cytomegaloviral Infection,Unknown,0.35
+NCT02396134,Hematology,Hematology (general),0.7
+NCT02396134,HLA-A*0201 Positive Cells Present,Unknown,0.35
+NCT02396134,Myelodysplastic Syndrome,Myelodysplastic Syndrome,0.65
+NCT02396134,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT02396134,Chronic Lymphocytic Leukemia,Chronic Lymphocytic Leukemia,0.78
+NCT02396134,Primary Myelofibrosis,Myeloproliferative Neoplasm,0.65
+NCT02396134,Myeloproliferative Neoplasm,Myeloproliferative Neoplasm,0.65
+NCT04440956,Neuroendocrine Tumors,Neuroendocrine Tumors,0.45
+NCT02292550,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT02314169,Anal Cancer,Anal Cancer,0.45
+NCT02314169,Anal Cancer,Anal Cancer,0.45
+NCT02314169,Anal Cancer,Anal Cancer,0.45
+NCT02291055,Cervical Cancer,Cervical Cancer,0.48
+NCT02291055,Cancer,Solid Tumors (general),0.45
+NCT02291055,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT02353741,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT02530411,Neoplasms,Solid Tumors (general),0.45
+NCT02866370,Ovarian Clear Cell Adenocarcinoma,Ovarian Cancer,0.5
+NCT02866370,Endometrial Clear Cell Adenocarcinoma,Endometrial Cancer,0.52
+NCT02437227,Male Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT02437227,Cancer,Solid Tumors (general),0.45
+NCT02322281,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT02345408,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT02517918,Solid Tumors,Solid Tumors (general),0.45
+NCT02517918,Osteosarcoma,Osteosarcoma,0.3
+NCT02616601,Actinic Keratosis,Unknown,0.35
+NCT03862170,Prostate Cancer,Prostate Cancer,0.55
+NCT02250846,Lung Non-Squamous Non-Small Cell Carcinoma,Non-Small Cell Lung Cancer,0.6
+NCT02276560,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT02314052,Hepatocellular Carcinoma,Hepatocellular Carcinoma,0.45
+NCT02254954,Glioblastoma,Glioblastoma,0.15
+NCT02391038,Advanced Gastrointestinal Carcinoma,Gastric Cancer,0.45
+NCT02391038,Gastroesophageal Junction Cancer,Gastric Cancer,0.45
+NCT02391038,Gastric Cancer,Gastric Cancer,0.45
+NCT02391038,Gastroesophageal Junction Cancer,Gastric Cancer,0.45
+NCT02391038,Gastric Cancer,Gastric Cancer,0.45
+NCT02391038,Gastroesophageal Junction Cancer,Gastric Cancer,0.45
+NCT02391038,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT02298387,Solid Tumors,Solid Tumors (general),0.45
+NCT02306278,Central Nervous System Neoplasm,High-Grade Glioma,0.2
+NCT02285179,Breast Cancer,Breast Cancer (general),0.65
+NCT03012945,Elderly,Unknown,0.35
+NCT03012945,Malignant Tumor,Solid Tumors (general),0.45
+NCT03012945,Surgical Resection,Unknown,0.35
+NCT03012945,Epidural Anesthesia,Unknown,0.35
+NCT03012945,Long-term Outcome,Unknown,0.35
+NCT02212197,Prostate Cancer,Prostate Cancer,0.55
+NCT02274337,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT02217709,Prostate Cancer,Prostate Cancer,0.55
+NCT02217709,Prostate Cancer,Prostate Cancer,0.55
+NCT02217709,Prostate Cancer,Prostate Cancer,0.55
+NCT02217709,Prostate Cancer,Prostate Cancer,0.55
+NCT02217709,Prostate Cancer,Prostate Cancer,0.55
+NCT02217709,Prostate Cancer,Prostate Cancer,0.55
+NCT02231723,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT02361112,Brain Metastasis,Brain Metastasis,0.25
+NCT02029417,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT02029417,Acute Megakaryoblastic Leukemia,Acute Myeloid Leukemia,0.75
+NCT02029417,AML with minimal differentiation,Acute Myeloid Leukemia,0.75
+NCT02029417,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT02029417,Acute Monocytic Leukemia,Acute Myeloid Leukemia,0.75
+NCT02029417,AML with maturation,Acute Myeloid Leukemia,0.75
+NCT02029417,AML without maturation,Acute Myeloid Leukemia,0.75
+NCT02029417,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT02029417,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT02029417,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT02029417,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT02029417,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT02029417,Acute Myelomonocytic Leukemia,Acute Myeloid Leukemia,0.75
+NCT02029417,Acute Erythroid Leukemia,Acute Myeloid Leukemia,0.75
+NCT02029417,Acute Erythroid Leukemia,Acute Myeloid Leukemia,0.75
+NCT02029417,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT02029417,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT02115035,Multiple Myeloma,Multiple Myeloma,0.85
+NCT02128191,Bronchopulmonary Dysplasia (BPD),Unknown,0.35
+NCT02194426,Neoplasms,Solid Tumors (general),0.45
+NCT01880359,Head and Neck Squamous Cell Carcinoma,Head and Neck Cancer,0.48
+NCT02195869,Graft Versus Host Disease,Graft Versus Host Disease,0.52
+NCT02101684,Female Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT02119468,Multiple Myeloma,Multiple Myeloma,0.85
+NCT02119468,Multiple Myeloma,Multiple Myeloma,0.85
+NCT02176746,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT02252146,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT02059239,Hodgkin Lymphoma,Hodgkin Lymphoma,0.8
+NCT02059239,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT01802814,Acute Lymphoblastic Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT01943188,Clear Cell Renal Cell Carcinoma,Renal Cell Carcinoma,0.55
+NCT01943188,Renal Cell Carcinoma,Renal Cell Carcinoma,0.55
+NCT01943188,Renal Cell Carcinoma,Renal Cell Carcinoma,0.55
+NCT02069093,Breast Cancer,Breast Cancer (general),0.65
+NCT02137785,Actinic Keratosis,Unknown,0.35
+NCT02111577,Castration-Resistant Prostate Carcinoma,Castration-Resistant Prostate Cancer,0.45
+NCT02038010,HER2-Positive Breast Cancer,HER2-Positive Breast Cancer,0.75
+NCT02038010,Breast Cancer,Breast Cancer (general),0.65
+NCT02038010,Breast Cancer,Breast Cancer (general),0.65
+NCT02038010,Breast Cancer,Breast Cancer (general),0.65
+NCT02038010,Breast Cancer,Breast Cancer (general),0.65
+NCT02038010,Breast Cancer,Breast Cancer (general),0.65
+NCT02071537,Malignant Neoplasm,Solid Tumors (general),0.45
+NCT02071537,Solid Tumors,Solid Tumors (general),0.45
+NCT02058381,Pre-menopausal Breast Cancer,Breast Cancer (general),0.65
+NCT02058381,PI3K Pathway Inhibition,Unknown,0.35
+NCT05008237,Salivary Gland Cancer,Head and Neck Cancer,0.48
+NCT01991873,Colorectal Cancer,Colorectal Cancer,0.5
+NCT02065869,Acute Lymphoblastic Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT02065869,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT02065869,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT02065869,Myelodysplastic Syndrome,Myelodysplastic Syndrome,0.65
+NCT02065869,Primary Immunodeficiency,Unknown,0.35
+NCT02065869,"Anemia, Aplastic",Unknown,0.35
+NCT02065869,Osteopetrosis,Unknown,0.35
+NCT02065869,Hemoglobinopathies,Unknown,0.35
+NCT02065869,Myeloid Neoplasm,Myelodysplastic Syndrome,0.65
+NCT02065869,Fanconi Anemia,Unknown,0.35
+NCT02065869,Diamond-Blackfan Anemia,Unknown,0.35
+NCT02065869,Thalassemia,Unknown,0.35
+NCT02065869,"Anemia, Sickle Cell",Unknown,0.35
+NCT02146118,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT02117167,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT02697552,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT02159365,Multiple Myeloma,Multiple Myeloma,0.85
+NCT01895842,Leukemia,Hematology (general),0.7
+NCT02041429,Breast Cancer,Breast Cancer (general),0.65
+NCT02041429,Brain Metastasis,Brain Metastasis,0.25
+NCT02076230,Solid Tumors,Solid Tumors (general),0.45
+NCT02089178,Breast Cancer,Breast Cancer (general),0.65
+NCT03977103,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT03977103,Acute Lymphoblastic Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT03977103,Myeloproliferative Neoplasm,Myeloproliferative Neoplasm,0.65
+NCT03977103,Hematology,Hematology (general),0.7
+NCT03977103,Multiple Myeloma,Multiple Myeloma,0.85
+NCT03977103,Other Hematologic Malignant Neoplasms,Unknown,0.35
+NCT02027090,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT02029937,Eye Neoplasm,Solid Tumors (general),0.45
+NCT02029937,Intraepithelial Neoplasia,Cervical Cancer,0.48
+NCT01397799,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT01588951,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT01659502,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT01928030,Lymphedema,Unknown,0.35
+NCT01928030,Malignant Neoplasm,Solid Tumors (general),0.45
+NCT01987102,Osteosarcoma,Osteosarcoma,0.3
+NCT02001272,Ovarian Cancer,Ovarian Cancer,0.5
+NCT01969695,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT01974349,Solid Tumors,Solid Tumors (general),0.45
+NCT01809171,Breast Cancer,Breast Cancer (general),0.65
+NCT01809171,Musculoskeletal Disease,Unknown,0.35
+NCT01866449,Glioblastoma,Glioblastoma,0.15
+NCT01976195,Primary Immune Thrombocytopenia,Unknown,0.35
+NCT01989845,Rivaroxaban,Unknown,0.35
+NCT01989845,Cancer-associated Thrombosis,Unknown,0.35
+NCT01989845,Recurrence,Unknown,0.35
+NCT01989845,Genitourinary System Neoplasm,Unknown,0.35
+NCT01848132,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT01864772,Head and Neck Squamous Cell Carcinoma,Head and Neck Cancer,0.48
+NCT01820325,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT02083692,Head and Neck Squamous Cell Carcinoma,Head and Neck Cancer,0.48
+NCT01816594,HER2-Positive Breast Cancer,HER2-Positive Breast Cancer,0.75
+NCT01932580,Gastric Cancer,Gastric Cancer,0.45
+NCT01932580,Esophageal Cancer,Esophageal Cancer,0.42
+NCT01795430,Adult Supratentorial Primitive Neuroectodermal Tumor (PNET),Unknown,0.35
+NCT01795430,Ewing Sarcoma,Ewing Sarcoma,0.3
+NCT01795430,Soft Tissue Sarcoma,Soft Tissue Sarcoma,0.38
+NCT01795430,Peripheral Primitive Neuroectodermal Tumor,Unknown,0.35
+NCT01795430,Central Nervous System Embryonal Tumor,Unknown,0.35
+NCT01795430,Connective and Soft Tissue Neoplasm,Soft Tissue Sarcoma,0.38
+NCT01795430,Untreated Childhood Supratentorial Primitive Neuroectodermal Tumor,Unknown,0.35
+NCT01849380,Breast Neoplasm,Breast Cancer (general),0.65
+NCT01849380,Gastric Cancer,Gastric Cancer,0.45
+NCT01481233,Prostate Cancer,Prostate Cancer,0.55
+NCT01849250,Breast Neoplasm,Breast Cancer (general),0.65
+NCT01849250,Breast Ductal Carcinoma In Situ,Breast Cancer (general),0.65
+NCT01849250,Breast Cancer,Breast Cancer (general),0.65
+NCT01849250,Breast Cancer,Breast Cancer (general),0.65
+NCT01849250,Breast Paget Disease,Breast Cancer (general),0.65
+NCT01849250,Breast Cancer,Breast Cancer (general),0.65
+NCT01849250,Breast Cancer,Breast Cancer (general),0.65
+NCT01849250,Breast Cancer,Breast Cancer (general),0.65
+NCT01849250,Breast Cancer,Breast Cancer (general),0.65
+NCT01849250,Breast Cancer,Breast Cancer (general),0.65
+NCT01849250,Breast Cancer,Breast Cancer (general),0.65
+NCT01849250,Breast Cancer,Breast Cancer (general),0.65
+NCT01867866,Solid Tumors,Solid Tumors (general),0.45
+NCT01846416,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT04635852,Cancer,Solid Tumors (general),0.45
+NCT04635852,Respiratory System Neoplasm,Thoracic Neoplasm (general),0.5
+NCT01630564,Hematology,Hematology (general),0.7
+NCT01805037,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT01805037,T-Cell Non-Hodgkin Lymphoma,T-Cell Lymphoma,0.5
+NCT01805037,Anaplastic Large Cell Lymphoma,T-Cell Lymphoma,0.5
+NCT01805037,"Follicular Helper T-Cell Lymphoma, Angioimmunoblastic-Type",T-Cell Lymphoma,0.5
+NCT01805037,Burkitt Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT01805037,Contiguous Stage II Adult Diffuse Large Cell Lymphoma,Unknown,0.35
+NCT01805037,Contiguous Stage II Adult Diffuse Mixed Cell Lymphoma,Unknown,0.35
+NCT01805037,Contiguous Stage II Adult Diffuse Small Cleaved Cell Lymphoma,Unknown,0.35
+NCT01805037,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT01805037,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT01805037,Grade 1 Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT01805037,Grade 2 Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT01805037,Grade 3 Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT01805037,Mantle Cell Lymphoma,Mantle Cell Lymphoma,0.65
+NCT01805037,Marginal Zone Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT01805037,Small Lymphocytic Lymphoma,Chronic Lymphocytic Leukemia,0.78
+NCT01805037,Primary Cutaneous B-Cell Non-Hodgkin Lymphoma,Unknown,0.35
+NCT01805037,Epstein-Barr Virus Infection,Unknown,0.35
+NCT01805037,Extranodal Marginal Zone Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT01805037,T-Cell Non-Hodgkin Lymphoma,T-Cell Lymphoma,0.5
+NCT01805037,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT01805037,Nodal Marginal Zone Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT01805037,Burkitt Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT01805037,Noncontiguous Stage II Adult Diffuse Large Cell Lymphoma,Unknown,0.35
+NCT01805037,Noncontiguous Stage II Adult Diffuse Mixed Cell Lymphoma,Unknown,0.35
+NCT01805037,Noncontiguous Stage II Adult Diffuse Small Cleaved Cell Lymphoma,Unknown,0.35
+NCT01805037,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT01805037,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT01805037,Grade 1 Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT01805037,Grade 2 Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT01805037,Grade 3 Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT01805037,Mantle Cell Lymphoma,Mantle Cell Lymphoma,0.65
+NCT01805037,Marginal Zone Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT01805037,Small Lymphocytic Lymphoma,Chronic Lymphocytic Leukemia,0.78
+NCT01805037,Hematology,Hematology (general),0.7
+NCT01805037,T-Cell Non-Hodgkin Lymphoma,T-Cell Lymphoma,0.5
+NCT01805037,Post-Transplant Lymphoproliferative Disorder,Non-Hodgkin Lymphoma,0.7
+NCT01805037,Hairy Cell Leukemia,Non-Hodgkin Lymphoma,0.7
+NCT01805037,Burkitt Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT01805037,Recurrent Adult Diffuse Mixed Cell Lymphoma,Unknown,0.35
+NCT01805037,Recurrent Adult Diffuse Small Cleaved Cell Lymphoma,Unknown,0.35
+NCT01805037,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT01805037,Hodgkin Lymphoma,Hodgkin Lymphoma,0.8
+NCT01805037,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT01805037,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT01805037,Adult T-Cell Leukemia/Lymphoma,T-Cell Lymphoma,0.5
+NCT01805037,Primary Cutaneous T-Cell Non-Hodgkin Lymphoma,T-Cell Lymphoma,0.5
+NCT01805037,Grade 1 Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT01805037,Grade 3 Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT01805037,Mantle Cell Lymphoma,Mantle Cell Lymphoma,0.65
+NCT01805037,Marginal Zone Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT01805037,Mycosis Fungoides and Sezary Syndrome,T-Cell Lymphoma,0.5
+NCT01805037,Small Lymphocytic Lymphoma,Chronic Lymphocytic Leukemia,0.78
+NCT01805037,Hairy Cell Leukemia,Non-Hodgkin Lymphoma,0.7
+NCT01805037,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT01805037,Splenic Marginal Zone Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT01805037,Burkitt Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT01805037,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT01805037,Stage I Adult Diffuse Mixed Cell Lymphoma,Unknown,0.35
+NCT01805037,Stage I Adult Diffuse Small Cleaved Cell Lymphoma,Unknown,0.35
+NCT01805037,Hodgkin Lymphoma,Hodgkin Lymphoma,0.8
+NCT01805037,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT01805037,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT01805037,Adult T-Cell Leukemia/Lymphoma,T-Cell Lymphoma,0.5
+NCT01805037,Primary Cutaneous T-Cell Non-Hodgkin Lymphoma,T-Cell Lymphoma,0.5
+NCT01805037,Grade 1 Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT01805037,Grade 2 Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT01805037,Grade 3 Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT01805037,Mantle Cell Lymphoma,Mantle Cell Lymphoma,0.65
+NCT01805037,Marginal Zone Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT01805037,Small Lymphocytic Lymphoma,Chronic Lymphocytic Leukemia,0.78
+NCT01805037,Mycosis Fungoides and Sezary Syndrome,T-Cell Lymphoma,0.5
+NCT01805037,Mycosis Fungoides and Sezary Syndrome,T-Cell Lymphoma,0.5
+NCT01805037,Hodgkin Lymphoma,Hodgkin Lymphoma,0.8
+NCT01805037,Adult T-Cell Leukemia/Lymphoma,T-Cell Lymphoma,0.5
+NCT01805037,Primary Cutaneous T-Cell Non-Hodgkin Lymphoma,T-Cell Lymphoma,0.5
+NCT01805037,Mycosis Fungoides and Sezary Syndrome,T-Cell Lymphoma,0.5
+NCT01805037,Grade 2 Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT01805037,Mycosis Fungoides and Sezary Syndrome,T-Cell Lymphoma,0.5
+NCT01805037,Burkitt Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT01805037,Stage III Adult Diffuse Large Cell Lymphoma,Unknown,0.35
+NCT01805037,Stage III Adult Diffuse Mixed Cell Lymphoma,Unknown,0.35
+NCT01805037,Stage III Adult Diffuse Small Cleaved Cell Lymphoma,Unknown,0.35
+NCT01805037,Hodgkin Lymphoma,Hodgkin Lymphoma,0.8
+NCT01805037,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT01805037,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT01805037,Adult T-Cell Leukemia/Lymphoma,T-Cell Lymphoma,0.5
+NCT01805037,Primary Cutaneous T-Cell Non-Hodgkin Lymphoma,T-Cell Lymphoma,0.5
+NCT01805037,Grade 1 Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT01805037,Grade 2 Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT01805037,Grade 3 Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT01805037,Mantle Cell Lymphoma,Mantle Cell Lymphoma,0.65
+NCT01805037,Marginal Zone Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT01805037,Small Lymphocytic Lymphoma,Chronic Lymphocytic Leukemia,0.78
+NCT01805037,Mycosis Fungoides and Sezary Syndrome,T-Cell Lymphoma,0.5
+NCT01805037,Mycosis Fungoides and Sezary Syndrome,T-Cell Lymphoma,0.5
+NCT01805037,Burkitt Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT01805037,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT01805037,Stage IV Adult Diffuse Mixed Cell Lymphoma,Unknown,0.35
+NCT01805037,Stage IV Adult Diffuse Small Cleaved Cell Lymphoma,Unknown,0.35
+NCT01805037,Hodgkin Lymphoma,Hodgkin Lymphoma,0.8
+NCT01805037,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT01805037,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT01805037,Adult T-Cell Leukemia/Lymphoma,T-Cell Lymphoma,0.5
+NCT01805037,T-Cell Non-Hodgkin Lymphoma,T-Cell Lymphoma,0.5
+NCT01805037,Grade 1 Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT01805037,Grade 2 Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT01805037,Grade 3 Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT01805037,Mantle Cell Lymphoma,Mantle Cell Lymphoma,0.65
+NCT01805037,Marginal Zone Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT01805037,Small Lymphocytic Lymphoma,Chronic Lymphocytic Leukemia,0.78
+NCT01805037,Mycosis Fungoides and Sezary Syndrome,T-Cell Lymphoma,0.5
+NCT01805037,Mycosis Fungoides and Sezary Syndrome,T-Cell Lymphoma,0.5
+NCT01805037,T-Cell Large Granular Lymphocyte Leukemia,T-Cell Lymphoma,0.5
+NCT01805037,Testicular Cancer,Unknown,0.35
+NCT01805037,Hairy Cell Leukemia,Non-Hodgkin Lymphoma,0.7
+NCT01805037,Waldenstrom Macroglobulinemia,Non-Hodgkin Lymphoma,0.7
+NCT01806675,Nasopharyngeal Cancer,Nasopharyngeal Cancer,0.5
+NCT01806675,Recurrent Lymphoepithelioma of the Oropharynx,Unknown,0.35
+NCT01806675,Carcinoma of Unknown Primary,Head and Neck Cancer,0.48
+NCT01806675,Recurrent Midline Lethal Granuloma of the Paranasal Sinus and Nasal Cavity,Unknown,0.35
+NCT01806675,Lip and Oral Cavity Cancer,Head and Neck Cancer,0.48
+NCT01806675,Nasopharyngeal Cancer,Nasopharyngeal Cancer,0.5
+NCT01806675,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT01806675,Oropharyngeal Cancer,Head and Neck Cancer,0.48
+NCT01806675,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT01806675,Head and Neck Squamous Cell Carcinoma,Head and Neck Cancer,0.48
+NCT01806675,Rectal Carcinoma,Colorectal Cancer,0.5
+NCT01806675,Renal Cell Carcinoma,Renal Cell Carcinoma,0.55
+NCT01806675,Salivary Gland Cancer,Head and Neck Cancer,0.48
+NCT01806675,Breast Cancer,Breast Cancer (general),0.65
+NCT01806675,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT01806675,Breast Cancer,Breast Cancer (general),0.65
+NCT01806675,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT01806675,Breast Cancer,Breast Cancer (general),0.65
+NCT01806675,Breast Cancer,Breast Cancer (general),0.65
+NCT01806675,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT01806675,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT01806675,Renal Cell Carcinoma,Renal Cell Carcinoma,0.55
+NCT01806675,Colon Carcinoma,Colorectal Cancer,0.5
+NCT01806675,Rectal Carcinoma,Colorectal Cancer,0.5
+NCT01806675,Salivary Gland Cancer,Head and Neck Cancer,0.48
+NCT01806675,Colon Carcinoma,Colorectal Cancer,0.5
+NCT01806675,Salivary Gland Cancer,Head and Neck Cancer,0.48
+NCT01806675,Salivary Gland Cancer,Head and Neck Cancer,0.48
+NCT01806675,Lip and Oral Cavity Cancer,Head and Neck Cancer,0.48
+NCT01806675,Solid Tumors,Solid Tumors (general),0.45
+NCT01806675,Glioblastoma,Glioblastoma,0.15
+NCT01806675,Glioblastoma,Glioblastoma,0.15
+NCT01806675,Gliosarcoma,Glioblastoma,0.15
+NCT01806675,Male Breast Cancer,Breast Cancer (general),0.65
+NCT01806675,Head and Neck Squamous Cell Carcinoma,Head and Neck Cancer,0.48
+NCT01806675,Lip and Oral Cavity Cancer,Head and Neck Cancer,0.48
+NCT01806675,Central Nervous System Neoplasm,High-Grade Glioma,0.2
+NCT01806675,Skin Basal Cell Carcinoma,Unknown,0.35
+NCT01806675,Colon Carcinoma,Colorectal Cancer,0.5
+NCT01806675,Recurrent Esthesioneuroblastoma of the Paranasal Sinus and Nasal Cavity,Unknown,0.35
+NCT01806675,Hypopharyngeal Cancer,Head and Neck Cancer,0.48
+NCT01806675,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT01806675,Laryngeal Cancer,Head and Neck Cancer,0.48
+NCT01806675,Lip and Oral Cavity Cancer,Head and Neck Cancer,0.48
+NCT01783522,Chemotherapeutic Agent Toxicity,Unknown,0.35
+NCT01783522,Multiple Myeloma,Multiple Myeloma,0.85
+NCT01783522,Peripheral Neuropathy,Unknown,0.35
+NCT01790737,Multiple Myeloma,Multiple Myeloma,0.85
+NCT01859819,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT01859819,Burkitt Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT01859819,High Grade B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT01738451,Cancer,Solid Tumors (general),0.45
+NCT01740271,Breast Neoplasm,Breast Cancer (general),0.65
+NCT01759810,Glioblastoma,Glioblastoma,0.15
+NCT01729338,Multiple Myeloma,Multiple Myeloma,0.85
+NCT01763606,Cancer Patients First-ever Acute Ischemic Stroke,Unknown,0.35
+NCT01659021,Chronic Lymphocytic Leukemia,Chronic Lymphocytic Leukemia,0.78
+NCT01764880,Multiple Myeloma,Multiple Myeloma,0.85
+NCT02724267,Internal Radiation,Unknown,0.35
+NCT02724267,Hepatocellular Carcinoma,Hepatocellular Carcinoma,0.45
+NCT01680965,Chronic Graft Versus Host Disease,Graft Versus Host Disease,0.52
+NCT01585350,Male Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT01671774,Gastric Cancer,Gastric Cancer,0.45
+NCT01671774,Gastroesophageal Junction Cancer,Gastric Cancer,0.45
+NCT01671774,Esophageal Cancer,Esophageal Cancer,0.42
+NCT01633060,Brain Metastasis,Brain Metastasis,0.25
+NCT01617226,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT01746992,Anaplastic Large Cell Lymphoma,T-Cell Lymphoma,0.5
+NCT01746992,"Peripheral T-Cell Lymphoma, Not Otherwise Specified",T-Cell Lymphoma,0.5
+NCT01746992,"Follicular Helper T-Cell Lymphoma, Angioimmunoblastic-Type",T-Cell Lymphoma,0.5
+NCT01746992,Enteropathy-Associated T-Cell Lymphoma,T-Cell Lymphoma,0.5
+NCT01746992,T-Cell Non-Hodgkin Lymphoma,T-Cell Lymphoma,0.5
+NCT01746992,Primary Cutaneous T-Cell Non-Hodgkin Lymphoma,T-Cell Lymphoma,0.5
+NCT01728623,Thyroid Cancer,Thyroid Cancer,0.55
+NCT01663415,Castration-Resistant Prostate Carcinoma,Castration-Resistant Prostate Cancer,0.45
+NCT01634880,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT01752257,Male Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT01929980,Allogeneic Stem Cell Transplantation,Unknown,0.35
+NCT01929980,Refractory Autoimmune Cytopenia(s),Unknown,0.35
+NCT01611766,Ovarian Cancer,Ovarian Cancer,0.5
+NCT01611766,Fallopian Tube Cancer,Ovarian Cancer,0.5
+NCT01611766,Primary Peritoneal Cancer,Ovarian Cancer,0.5
+NCT01607580,Leukemia,Hematology (general),0.7
+NCT01693445,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT01531387,Sickle Cell Disease,Sickle Cell Disease,0.6
+NCT01583816,Actinic Keratosis,Unknown,0.35
+NCT01596647,Solid Tumors,Solid Tumors (general),0.45
+NCT01570868,Leukemia,Hematology (general),0.7
+NCT01655719,Thyroid Cancers That Contain the PAX8-PPARgamma Fusion Gene,Unknown,0.35
+NCT01572662,Leukemia,Hematology (general),0.7
+NCT01572662,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT01572662,Acute Lymphoblastic Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT01572662,Chronic Myeloid Leukemia,Chronic Myeloid Leukemia,0.8
+NCT01572662,Chronic Lymphocytic Leukemia,Chronic Lymphocytic Leukemia,0.78
+NCT01572662,Myeloproliferative Neoplasm,Myeloproliferative Neoplasm,0.65
+NCT01572662,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT01572662,Hodgkin Lymphoma,Hodgkin Lymphoma,0.8
+NCT01572662,Multiple Myeloma,Multiple Myeloma,0.85
+NCT01572662,Myelodysplastic Syndrome,Myelodysplastic Syndrome,0.65
+NCT01334502,Hematology,Hematology (general),0.7
+NCT01516996,Oropharyngeal Cancer,Head and Neck Cancer,0.48
+NCT01516996,Hypopharyngeal Cancer,Head and Neck Cancer,0.48
+NCT01554254,Cord Blood Transplant,Unknown,0.35
+NCT01554254,Hematology,Hematology (general),0.7
+NCT01554254,Inherited Metabolic Disease,Unknown,0.35
+NCT01886066,Endometrial Cancer,Endometrial Cancer,0.52
+NCT01886066,Sentinel Lymph Node,Unknown,0.35
+NCT01886066,Indocyanine Green,Unknown,0.35
+NCT01876043,Dedifferentiated Liposarcoma,Soft Tissue Sarcoma,0.38
+NCT01527136,Solid Tumors,Solid Tumors (general),0.45
+NCT01542437,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT01542437,Lung Adenocarcinoma,Lung Adenocarcinoma,0.62
+NCT01542437,HER-2,Unknown,0.35
+NCT01620736,Adult T-Cell Leukemia/Lymphoma,T-Cell Lymphoma,0.5
+NCT03364439,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT01428492,Multiple Myeloma,Multiple Myeloma,0.85
+NCT01469572,Neuroendocrine Tumors,Neuroendocrine Tumors,0.45
+NCT01481129,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT01510756,Chronic Lymphocytic Leukemia,Chronic Lymphocytic Leukemia,0.78
+NCT01468389,Gastric Cancer,Gastric Cancer,0.45
+NCT01339442,Hormone Receptor-Positive Breast Cancer,Hormone Receptor-Positive Breast Cancer,0.7
+NCT01339442,Breast Cancer,Breast Cancer (general),0.65
+NCT01339442,Breast Cancer,Breast Cancer (general),0.65
+NCT03117335,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT01460979,Female Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT01460979,Female Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT01460979,Female Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT01460979,Female Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT01431664,Leukemia,Hematology (general),0.7
+NCT01394120,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT01429051,Break Through Pain,Unknown,0.35
+NCT01429051,Cancer,Solid Tumors (general),0.45
+NCT02043756,Neoplasms,Solid Tumors (general),0.45
+NCT00816959,Hodgkin Lymphoma,Hodgkin Lymphoma,0.8
+NCT01232296,Hepatocellular Carcinoma,Hepatocellular Carcinoma,0.45
+NCT01384253,Breast Neoplasm,Breast Cancer (general),0.65
+NCT01384253,Peritoneal and Retroperitoneal Neoplasm,Solid Tumors (general),0.45
+NCT01384253,Female Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT01384253,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT01384253,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT01362374,Neoplasms,Solid Tumors (general),0.45
+NCT01430013,T-Cell Non-Hodgkin Lymphoma,T-Cell Lymphoma,0.5
+NCT01328496,Hematology,Hematology (general),0.7
+NCT01328496,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT01328496,Hematology,Hematology (general),0.7
+NCT01382706,Bladder Cancer,Bladder Cancer,0.5
+NCT01382706,Bladder Cancer,Bladder Cancer,0.5
+NCT01382706,Bladder Cancer,Bladder Cancer,0.5
+NCT01382706,Urothelial Carcinoma,Bladder Cancer,0.5
+NCT01639625,Cervical Cancer,Cervical Cancer,0.48
+NCT01639625,Cervical Cancer,Cervical Cancer,0.48
+NCT01074177,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT01074177,Lung Adenocarcinoma,Lung Adenocarcinoma,0.62
+NCT01191697,Esophageal Cancer,Esophageal Cancer,0.42
+NCT01191697,Gastric Cancer,Gastric Cancer,0.45
+NCT01320020,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT01409499,Hepatectomy,Unknown,0.35
+NCT01409499,Hepatocellular Carcinoma,Hepatocellular Carcinoma,0.45
+NCT01409499,Sorafenib,Unknown,0.35
+NCT01558947,Gastric Cancer,Gastric Cancer,0.45
+NCT01156142,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT01156142,Mucositis,Unknown,0.35
+NCT01156142,Oral Complications of Radiation Therapy,Unknown,0.35
+NCT01156142,Connective and Soft Tissue Neoplasm,Soft Tissue Sarcoma,0.38
+NCT01251172,Multiple Myeloma,Multiple Myeloma,0.85
+NCT01251172,Multiple Myeloma,Multiple Myeloma,0.85
+NCT01251172,Multiple Myeloma,Multiple Myeloma,0.85
+NCT01251172,Multiple Myeloma,Multiple Myeloma,0.85
+NCT01260506,Glioblastoma,Glioblastoma,0.15
+NCT01308645,Hepatocellular Carcinoma,Hepatocellular Carcinoma,0.45
+NCT05167370,Solid Tumors,Solid Tumors (general),0.45
+NCT05167370,Central Nervous System Neoplasm,High-Grade Glioma,0.2
+NCT01238770,Ovarian Cancer,Ovarian Cancer,0.5
+NCT01242449,Breast Cancer,Breast Cancer (general),0.65
+NCT01222754,Diffuse Intrinsic Pontine Glioma,High-Grade Glioma,0.2
+NCT01222754,Anaplastic Astrocytoma,High-Grade Glioma,0.2
+NCT01222754,High-Grade Glioma,High-Grade Glioma,0.2
+NCT01217437,Central Nervous System Neoplasm,High-Grade Glioma,0.2
+NCT01217437,Pineoblastoma,Unknown,0.35
+NCT01217437,Medulloblastoma,High-Grade Glioma,0.2
+NCT01217437,Peripheral Primitive Neuroectodermal Tumor,Unknown,0.35
+NCT01217437,Medulloblastoma,High-Grade Glioma,0.2
+NCT01217437,Peripheral Primitive Neuroectodermal Tumor,Unknown,0.35
+NCT01195376,Solid Tumors,Solid Tumors (general),0.45
+NCT01240577,Neoplasms,Solid Tumors (general),0.45
+NCT01240577,Hematology,Hematology (general),0.7
+NCT01197625,Prostate Cancer,Prostate Cancer,0.55
+NCT01226407,Solid Tumors,Solid Tumors (general),0.45
+NCT01271920,HER2-Positive Breast Cancer,HER2-Positive Breast Cancer,0.75
+NCT01370876,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT01370876,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT02225652,Breast Cancer,Breast Cancer (general),0.65
+NCT02817555,Anemia,Anemia,0.55
+NCT02817555,Chronic Kidney Disease,Unknown,0.35
+NCT01270724,Central Nervous System Neoplasm,High-Grade Glioma,0.2
+NCT01718379,Myelodysplastic Syndrome,Myelodysplastic Syndrome,0.65
+NCT00829413,Liver Cancer,Hepatocellular Carcinoma,0.45
+NCT01091454,Triple-Negative Breast Cancer,Triple-Negative Breast Cancer,0.5
+NCT01138163,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT01146574,Anemia,Anemia,0.55
+NCT01159028,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT01159028,Acute Lymphoblastic Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT01159028,Myelodysplastic Syndrome,Myelodysplastic Syndrome,0.65
+NCT01159028,Myeloid Neoplasm,Myelodysplastic Syndrome,0.65
+NCT01208194,Colorectal Cancer,Colorectal Cancer,0.5
+NCT01323933,Neoplasms,Solid Tumors (general),0.45
+NCT01369121,Brain Edema,Unknown,0.35
+NCT01369121,Central Nervous System Neoplasm,High-Grade Glioma,0.2
+NCT01094860,Leukemia,Hematology (general),0.7
+NCT01209208,Lymphocytic Colitis,Unknown,0.35
+NCT01110785,Colorectal Cancer,Colorectal Cancer,0.5
+NCT01077453,"Healthy, no Evidence of Disease",Unknown,0.35
+NCT01077453,Breast Cancer,Breast Cancer (general),0.65
+NCT01118975,Breast Cancer,Breast Cancer (general),0.65
+NCT01118975,Neoplasm Metastasis,Unknown,0.35
+NCT01042522,Female Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT01042522,Female Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT01042522,Female Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT01042522,Female Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT01042522,Ovarian Sex Cord-Stromal Tumor,Unknown,0.35
+NCT01042522,Female Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT01042522,Female Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT01216436,Metastatic Melanoma,Melanoma,0.62
+NCT01246427,Breast Cancer,Breast Cancer (general),0.65
+NCT01024920,Non-Clear Cell Renal Cell Carcinoma,Renal Cell Carcinoma,0.55
+NCT01059552,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT01183494,Colorectal Cancer,Colorectal Cancer,0.5
+NCT01013740,Cancer,Solid Tumors (general),0.45
+NCT01019382,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT00788697,Liver Cancer,Hepatocellular Carcinoma,0.45
+NCT00982436,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT01160484,Multiple Myeloma,Multiple Myeloma,0.85
+NCT00952289,Myeloproliferative Neoplasm,Myeloproliferative Neoplasm,0.65
+NCT00838513,Atypical Hemolytic Uremic Syndrome,Unknown,0.35
+NCT00927589,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT00933374,Bladder Cancer,Bladder Cancer,0.5
+NCT00961896,Skin Basal Cell Carcinoma,Unknown,0.35
+NCT00962507,Hematology,Hematology (general),0.7
+NCT00962507,Plasma Cell Neoplasm,Multiple Myeloma,0.85
+NCT05278728,Colorectal Cancer,Colorectal Cancer,0.5
+NCT00918723,Small Lymphocytic Lymphoma,Chronic Lymphocytic Leukemia,0.78
+NCT00918723,Chronic Lymphocytic Leukemia,Chronic Lymphocytic Leukemia,0.78
+NCT00918723,Small Lymphocytic Lymphoma,Chronic Lymphocytic Leukemia,0.78
+NCT00918723,Chronic Lymphocytic Leukemia,Chronic Lymphocytic Leukemia,0.78
+NCT00918723,Small Lymphocytic Lymphoma,Chronic Lymphocytic Leukemia,0.78
+NCT00918723,Chronic Lymphocytic Leukemia,Chronic Lymphocytic Leukemia,0.78
+NCT00918723,Small Lymphocytic Lymphoma,Chronic Lymphocytic Leukemia,0.78
+NCT00918723,Chronic Lymphocytic Leukemia,Chronic Lymphocytic Leukemia,0.78
+NCT00918723,Chronic Lymphocytic Leukemia,Chronic Lymphocytic Leukemia,0.78
+NCT00940784,Polycythemia Vera,Myeloproliferative Neoplasm,0.65
+NCT01528501,Gastric Cancer,Gastric Cancer,0.45
+NCT00807170,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT00911326,Head and Neck Squamous Cell Carcinoma,Head and Neck Cancer,0.48
+NCT01449344,Mantle Cell Lymphoma,Mantle Cell Lymphoma,0.65
+NCT00833040,Cancer,Solid Tumors (general),0.45
+NCT00833040,Connective and Soft Tissue Neoplasm,Soft Tissue Sarcoma,0.38
+NCT00868478,Chronic Lymphocytic Leukemia,Chronic Lymphocytic Leukemia,0.78
+NCT01729663,Skin Melanoma,Melanoma,0.62
+NCT00858429,Liver Cancer,Hepatocellular Carcinoma,0.45
+NCT00858429,Anal Cancer,Anal Cancer,0.45
+NCT00723398,Breast Cancer,Breast Cancer (general),0.65
+NCT00866177,Skin Melanoma,Melanoma,0.62
+NCT00866177,Skin Melanoma,Melanoma,0.62
+NCT00866177,Skin Melanoma,Melanoma,0.62
+NCT00867061,Myelodysplastic Syndrome,Myelodysplastic Syndrome,0.65
+NCT00931450,Breast Cancer,Breast Cancer (general),0.65
+NCT01775423,Solid Tumors,Solid Tumors (general),0.45
+NCT00821886,Breast Cancer,Breast Cancer (general),0.65
+NCT00832819,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT00846508,Cervical Cancer,Cervical Cancer,0.48
+NCT01227408,Breast Cancer,Breast Cancer (general),0.65
+NCT00923247,Thyroid Gland Medullary Carcinoma,Thyroid Cancer,0.55
+NCT00841555,Anaplastic Astrocytoma,High-Grade Glioma,0.2
+NCT00850785,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT00807872,Primary Amyloidosis,Multiple Myeloma,0.85
+NCT00828841,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT00832520,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT00906750,Cancer,Solid Tumors (general),0.45
+NCT00729833,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT00729833,Solid Tumors,Solid Tumors (general),0.45
+NCT00860600,Essential Thrombocythemia,Myeloproliferative Neoplasm,0.65
+NCT00882973,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT01198392,Gastric Cancer,Gastric Cancer,0.45
+NCT00750841,Solid Tumors,Solid Tumors (general),0.45
+NCT00733850,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT00764517,B-Cell Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT00764517,Chronic Lymphocytic Leukemia,Chronic Lymphocytic Leukemia,0.78
+NCT00764517,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT00764517,B-Cell Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT00786812,Chronic Myeloid Leukemia,Chronic Myeloid Leukemia,0.8
+NCT00669565,Breast Cancer,Breast Cancer (general),0.65
+NCT00738764,Cancer,Solid Tumors (general),0.45
+NCT00906360,Head and Neck Squamous Cell Carcinoma,Head and Neck Cancer,0.48
+NCT00906360,Carcinoma of Unknown Primary,Head and Neck Cancer,0.48
+NCT00906360,Salivary Gland Cancer,Head and Neck Cancer,0.48
+NCT00906360,Hypopharyngeal Cancer,Head and Neck Cancer,0.48
+NCT00906360,Laryngeal Cancer,Head and Neck Cancer,0.48
+NCT00906360,Lip and Oral Cavity Cancer,Head and Neck Cancer,0.48
+NCT00906360,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT00906360,Oropharyngeal Cancer,Head and Neck Cancer,0.48
+NCT00906360,Head and Neck Squamous Cell Carcinoma,Head and Neck Cancer,0.48
+NCT00906360,Laryngeal Cancer,Head and Neck Cancer,0.48
+NCT00906360,Lip and Oral Cavity Cancer,Head and Neck Cancer,0.48
+NCT00906360,Salivary Gland Cancer,Head and Neck Cancer,0.48
+NCT00906360,Salivary Gland Cancer,Head and Neck Cancer,0.48
+NCT00906360,Hypopharyngeal Cancer,Head and Neck Cancer,0.48
+NCT00906360,Laryngeal Cancer,Head and Neck Cancer,0.48
+NCT00906360,Lip and Oral Cavity Cancer,Head and Neck Cancer,0.48
+NCT00906360,Nasopharyngeal Cancer,Nasopharyngeal Cancer,0.5
+NCT00906360,Oropharyngeal Cancer,Head and Neck Cancer,0.48
+NCT00906360,Head and Neck Squamous Cell Carcinoma,Head and Neck Cancer,0.48
+NCT00906360,Laryngeal Cancer,Head and Neck Cancer,0.48
+NCT00906360,Lip and Oral Cavity Cancer,Head and Neck Cancer,0.48
+NCT00906360,Salivary Gland Cancer,Head and Neck Cancer,0.48
+NCT00906360,Hypopharyngeal Cancer,Head and Neck Cancer,0.48
+NCT00906360,Laryngeal Cancer,Head and Neck Cancer,0.48
+NCT00906360,Lip and Oral Cavity Cancer,Head and Neck Cancer,0.48
+NCT00906360,Head and Neck Squamous Cell Carcinoma,Head and Neck Cancer,0.48
+NCT00906360,Oropharyngeal Cancer,Head and Neck Cancer,0.48
+NCT00906360,Head and Neck Squamous Cell Carcinoma,Head and Neck Cancer,0.48
+NCT00906360,Laryngeal Cancer,Head and Neck Cancer,0.48
+NCT00906360,Lip and Oral Cavity Cancer,Head and Neck Cancer,0.48
+NCT00906360,Lip and Oral Cavity Cancer,Head and Neck Cancer,0.48
+NCT00906360,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT00722293,Breast Neoplasm,Breast Cancer (general),0.65
+NCT00642967,Anemia,Anemia,0.55
+NCT00684996,Renal Cell Carcinoma,Renal Cell Carcinoma,0.55
+NCT00684996,Renal Cell Carcinoma,Renal Cell Carcinoma,0.55
+NCT00684996,Renal Cell Carcinoma,Renal Cell Carcinoma,0.55
+NCT00684996,Renal Cell Carcinoma,Renal Cell Carcinoma,0.55
+NCT00691054,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT00698009,Kidney Wilms Tumor,Wilms Tumor,0.7
+NCT00702494,Solid Tumors,Solid Tumors (general),0.45
+NCT00715793,Malignant Melanoma,Melanoma,0.62
+NCT01922492,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT00666081,Cancer,Solid Tumors (general),0.45
+NCT00677144,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT00629057,Androgen-insensitive Prostate Cancer,Castration-Resistant Prostate Cancer,0.45
+NCT00634894,Ovarian Cancer,Ovarian Cancer,0.5
+NCT00634894,Fallopian Tube Cancer,Ovarian Cancer,0.5
+NCT00634894,Peritoneal and Retroperitoneal Neoplasm,Solid Tumors (general),0.45
+NCT01442909,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT00615589,Multiple Myeloma,Multiple Myeloma,0.85
+NCT00615589,Plasma Cell Leukemia,Multiple Myeloma,0.85
+NCT00624182,Bile Duct Cancer,Biliary Tract Cancer,0.38
+NCT00602030,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT00602030,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT00761085,Sickle Cell Disease,Sickle Cell Disease,0.6
+NCT00357760,Renal Cell Carcinoma,Renal Cell Carcinoma,0.55
+NCT00573755,Breast Cancer,Breast Cancer (general),0.65
+NCT00585845,Malignant Epithelial Mesothelioma,Unknown,0.35
+NCT00585845,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT00585845,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT00585845,Adenocarcinoma of the Ovaries,Unknown,0.35
+NCT00613743,Cancer,Solid Tumors (general),0.45
+NCT00613743,Mucositis,Unknown,0.35
+NCT00467051,Ovarian Germ Cell Tumor,Ovarian Cancer,0.5
+NCT00467051,Testicular Germ Cell Cancer,Unknown,0.35
+NCT00467051,Ovarian Cancer,Ovarian Cancer,0.5
+NCT00467051,Ovarian Germ Cell Tumor,Ovarian Cancer,0.5
+NCT00467051,Ovarian Germ Cell Tumor,Ovarian Cancer,0.5
+NCT00467051,Germ Cell Tumor,Unknown,0.35
+NCT00467051,Testicular Germ Cell Cancer,Unknown,0.35
+NCT00467051,Ovarian Germ Cell Tumor,Ovarian Cancer,0.5
+NCT00467051,Testicular Non-Seminomatous Germ Cell Tumor,Unknown,0.35
+NCT00467051,Testicular Non-Seminomatous Germ Cell Tumor,Unknown,0.35
+NCT00467051,Testicular Germ Cell Cancer,Unknown,0.35
+NCT00467051,Testicular Germ Cell Cancer,Unknown,0.35
+NCT00467051,Testicular Non-Seminomatous Germ Cell Tumor,Unknown,0.35
+NCT00467051,Testicular Non-Seminomatous Germ Cell Tumor,Unknown,0.35
+NCT00467051,Germ Cell Tumor,Unknown,0.35
+NCT00467051,Germ Cell Tumor,Unknown,0.35
+NCT00431704,Brain Metastasis,Brain Metastasis,0.25
+NCT00471445,Neurotoxicity,Unknown,0.35
+NCT00471445,Connective and Soft Tissue Neoplasm,Soft Tissue Sarcoma,0.38
+NCT00471445,Peripheral Neuropathy,Unknown,0.35
+NCT00471445,Solid Tumors,Solid Tumors (general),0.45
+NCT00502307,Non-Clear Cell Renal Cell Carcinoma,Renal Cell Carcinoma,0.55
+NCT00557609,Renal Cell Carcinoma,Renal Cell Carcinoma,0.55
+NCT00557609,Alveolar Soft Part Sarcoma,Soft Tissue Sarcoma,0.38
+NCT00557609,Clear Cell Sarcoma,Soft Tissue Sarcoma,0.38
+NCT00526799,Ovarian Cancer,Ovarian Cancer,0.5
+NCT00527930,Breast Neoplasm,Breast Cancer (general),0.65
+NCT00531401,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT00954135,Breast Cancer,Breast Cancer (general),0.65
+NCT00446069,Connective and Soft Tissue Neoplasm,Soft Tissue Sarcoma,0.38
+NCT00446069,Cancer,Solid Tumors (general),0.45
+NCT00471276,Breast Neoplasm,Breast Cancer (general),0.65
+NCT00849186,Kidney Cancer,Renal Cell Carcinoma,0.55
+NCT01268163,Cancer,Solid Tumors (general),0.45
+NCT01706627,Advanced Stage Cancer,Unknown,0.35
+NCT00565656,Myelodysplastic Syndrome,Myelodysplastic Syndrome,0.65
+NCT00372905,Hematology,Hematology (general),0.7
+NCT00429182,Breast Cancer,Breast Cancer (general),0.65
+NCT00429182,Breast Cancer,Breast Cancer (general),0.65
+NCT00429182,Breast Cancer,Breast Cancer (general),0.65
+NCT00469859,Leukemia,Hematology (general),0.7
+NCT00474669,Ovarian Cancer,Ovarian Cancer,0.5
+NCT00925314,Uveal Melanoma,Uveal Melanoma,0.25
+NCT00925314,Uveal Melanoma,Uveal Melanoma,0.25
+NCT00498407,Colorectal Cancer,Colorectal Cancer,0.5
+NCT00498407,Colorectal Cancer,Colorectal Cancer,0.5
+NCT00653848,Prostate Cancer,Prostate Cancer,0.55
+NCT00466843,Myelodysplastic Syndrome,Myelodysplastic Syndrome,0.65
+NCT00568815,Hematology,Hematology (general),0.7
+NCT00598091,Solid Tumors,Solid Tumors (general),0.45
+NCT00598091,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT00620295,Breast Cancer,Breast Cancer (general),0.65
+NCT00620295,Colorectal Cancer,Colorectal Cancer,0.5
+NCT00620295,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT00620295,Kidney Cancer,Renal Cell Carcinoma,0.55
+NCT00620295,Thoracic Neoplasm,Thoracic Neoplasm (general),0.5
+NCT00620295,Ovarian Cancer,Ovarian Cancer,0.5
+NCT00620295,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT00620295,Prostate Cancer,Prostate Cancer,0.55
+NCT00620295,Sarcoma,Soft Tissue Sarcoma,0.38
+NCT00723216,Abdominal Neoplasms,Unknown,0.35
+NCT00432562,Breast Cancer,Breast Cancer (general),0.65
+NCT00432562,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT00432562,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT00444535,Breast Neoplasm,Breast Cancer (general),0.65
+NCT00085098,Central Nervous System Neoplasm,High-Grade Glioma,0.2
+NCT00085098,Central Nervous System Neoplasm,High-Grade Glioma,0.2
+NCT00406302,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT00434330,Anemia,Anemia,0.55
+NCT00434330,Chronic Kidney Disease,Unknown,0.35
+NCT00434330,Chronic Renal Failure,Unknown,0.35
+NCT00434473,Sickle Cell Disease,Sickle Cell Disease,0.6
+NCT00434473,Vaso-occlusive Crisis,Unknown,0.35
+NCT00434473,Acute Chest Syndrome,Unknown,0.35
+NCT00733889,Esophageal Cancer,Esophageal Cancer,0.42
+NCT00382733,Tumors,Solid Tumors (general),0.45
+NCT00398281,Prostate Cancer,Prostate Cancer,0.55
+NCT00551512,Cancer,Solid Tumors (general),0.45
+NCT00551512,Solid Tumors,Solid Tumors (general),0.45
+NCT00625937,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT00411138,Endometrial Cancer,Endometrial Cancer,0.52
+NCT00373373,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT00418093,Ovarian Cancer,Ovarian Cancer,0.5
+NCT00418093,Fallopian Tube Cancer,Ovarian Cancer,0.5
+NCT00418093,Primary Peritoneal Cancer,Ovarian Cancer,0.5
+NCT00368121,Multiple Myeloma,Multiple Myeloma,0.85
+NCT00463073,High-Grade Glioma,High-Grade Glioma,0.2
+NCT00743067,Solid Tumors,Solid Tumors (general),0.45
+NCT00345163,Glioblastoma,Glioblastoma,0.15
+NCT00381875,Nonneoplastic Condition,Unknown,0.35
+NCT00330915,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT00336856,Colon Carcinoma,Colorectal Cancer,0.5
+NCT00336856,Rectal Carcinoma,Colorectal Cancer,0.5
+NCT00339131,Adrenal Gland Pheochromocytoma,Unknown,0.35
+NCT00339131,Paraganglioma,Unknown,0.35
+NCT00339131,Neuroendocrine Tumors,Neuroendocrine Tumors,0.45
+NCT00387205,Non-Clear Cell Renal Cell Carcinoma,Renal Cell Carcinoma,0.55
+NCT00307723,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT00307723,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT00316875,Breast Cancer,Breast Cancer (general),0.65
+NCT00352755,Peritoneal and Retroperitoneal Neoplasm,Solid Tumors (general),0.45
+NCT00319748,Breast Cancer,Breast Cancer (general),0.65
+NCT00319748,Ovarian Cancer,Ovarian Cancer,0.5
+NCT00319748,Endometrial Cancer,Endometrial Cancer,0.52
+NCT00319748,Cervical Cancer,Cervical Cancer,0.48
+NCT00454324,Small Cell Lung Cancer,Small Cell Lung Cancer,0.3
+NCT00508807,Leukemia,Hematology (general),0.7
+NCT00508807,Solid Tumors,Solid Tumors (general),0.45
+NCT01087424,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT00321100,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT00319839,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT00420485,Solid Tumors,Solid Tumors (general),0.45
+NCT00446290,Gastric Cancer,Gastric Cancer,0.45
+NCT00458796,Breast Cancer,Breast Cancer (general),0.65
+NCT00458796,Hypercalcemia of Malignancy,Unknown,0.35
+NCT00458796,Anal Cancer,Anal Cancer,0.45
+NCT00458796,Musculoskeletal Complications,Unknown,0.35
+NCT00458796,Connective and Soft Tissue Neoplasm,Soft Tissue Sarcoma,0.38
+NCT00406978,Multiple Myeloma,Multiple Myeloma,0.85
+NCT00303082,Bacterial Vaginosis,Non-oncology,0.35
+NCT00303082,Premature Birth,Unknown,0.35
+NCT00303082,Sepsis,Unknown,0.35
+NCT00303082,Periventricular Leukomalacia,Unknown,0.35
+NCT00303082,Bronchopulmonary Dysplasia,Unknown,0.35
+NCT00303953,Burkitt Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT00303953,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT00389922,Solid Tumors,Solid Tumors (general),0.45
+NCT00543231,Tumors,Solid Tumors (general),0.45
+NCT00861419,Solid Tumors,Solid Tumors (general),0.45
+NCT00174369,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT00237575,Bladder Cancer,Bladder Cancer,0.5
+NCT01058538,Solid Tumors,Solid Tumors (general),0.45
+NCT03362684,Colorectal Cancer,Colorectal Cancer,0.5
+NCT00240682,Skin Neoplasm,Unknown,0.35
+NCT00240682,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT00310050,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT02013817,Chronic Lymphocytic Leukemia,Chronic Lymphocytic Leukemia,0.78
+NCT00121225,Uveal Melanoma,Uveal Melanoma,0.25
+NCT00121225,Eye Neoplasm,Solid Tumors (general),0.45
+NCT00121225,Uveal Melanoma,Uveal Melanoma,0.25
+NCT00121225,Uveal Melanoma,Uveal Melanoma,0.25
+NCT00121225,Eye Neoplasm,Solid Tumors (general),0.45
+NCT00121225,Skin Melanoma,Melanoma,0.62
+NCT00121225,Skin Melanoma,Melanoma,0.62
+NCT00247507,Anemia,Anemia,0.55
+NCT00247507,Atherosclerosis,Unknown,0.35
+NCT00247507,End-Stage Renal Disease,Unknown,0.35
+NCT00247507,Oxidative Stress,Unknown,0.35
+NCT00247507,Pro-Inflammation,Unknown,0.35
+NCT00248404,Tumors,Solid Tumors (general),0.45
+NCT00250419,Cancers Expressing HER-2 and/or CEA,Unknown,0.35
+NCT00288925,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT00376740,Breast Cancer,Breast Cancer (general),0.65
+NCT00532285,Breast Cancer,Breast Cancer (general),0.65
+NCT00129571,Cancer,Solid Tumors (general),0.45
+NCT00207077,Neoplasms,Solid Tumors (general),0.45
+NCT00361088,Multiple Myeloma,Multiple Myeloma,0.85
+NCT02182050,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT00100945,Esophageal Cancer,Esophageal Cancer,0.42
+NCT00125749,Male Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT00125749,Neoplasm Metastasis,Unknown,0.35
+NCT00138177,Solid Tumors,Solid Tumors (general),0.45
+NCT00138177,Colon Carcinoma,Colorectal Cancer,0.5
+NCT00138177,Rectal Carcinoma,Colorectal Cancer,0.5
+NCT00138177,Colon Carcinoma,Colorectal Cancer,0.5
+NCT00138177,Rectal Carcinoma,Colorectal Cancer,0.5
+NCT00138177,Colon Carcinoma,Colorectal Cancer,0.5
+NCT00138177,Rectal Carcinoma,Colorectal Cancer,0.5
+NCT00176748,Thyroid Cancer,Thyroid Cancer,0.55
+NCT00196820,Breast Cancer,Breast Cancer (general),0.65
+NCT00271804,Myelodysplastic Syndrome,Myelodysplastic Syndrome,0.65
+NCT00398554,Hematology,Hematology (general),0.7
+NCT00544986,Breast Cancer,Breast Cancer (general),0.65
+NCT00217711,Colorectal Cancer,Colorectal Cancer,0.5
+NCT00295971,Congenital Amegakaryocytic Thrombocytopenia,Unknown,0.35
+NCT00295971,Leukemia,Hematology (general),0.7
+NCT00295971,Myelodysplastic Syndrome,Myelodysplastic Syndrome,0.65
+NCT00295971,Severe Congenital Neutropenia,Unknown,0.35
+NCT00083083,Thoracic Neoplasm,Thoracic Neoplasm (general),0.5
+NCT00101270,Burkitt Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT00101270,Germ Cell Tumor,Unknown,0.35
+NCT00101270,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT00101270,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT00101270,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT00101270,Glioma,High-Grade Glioma,0.2
+NCT00101270,Glioma,High-Grade Glioma,0.2
+NCT00101270,Glioma,High-Grade Glioma,0.2
+NCT00101270,Ependymoma,High-Grade Glioma,0.2
+NCT00101270,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT00101270,Recurrent Childhood Large Cell Lymphoma,Unknown,0.35
+NCT00101270,Liver Cancer,Hepatocellular Carcinoma,0.45
+NCT00101270,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT00101270,Germ Cell Tumor,Unknown,0.35
+NCT00101270,Medulloblastoma,High-Grade Glioma,0.2
+NCT00101270,Rhabdomyosarcoma,Rhabdomyosarcoma,0.3
+NCT00101270,B-Cell Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT00101270,Soft Tissue Sarcoma,Soft Tissue Sarcoma,0.38
+NCT00101270,Central Nervous System Embryonal Tumor,Unknown,0.35
+NCT00101270,Glioma,High-Grade Glioma,0.2
+NCT00101270,Colon Carcinoma,Colorectal Cancer,0.5
+NCT00101270,Connective and Soft Tissue Neoplasm,Soft Tissue Sarcoma,0.38
+NCT00101270,Skin Melanoma,Melanoma,0.62
+NCT00101270,Nasopharyngeal Cancer,Nasopharyngeal Cancer,0.5
+NCT00101270,Recurrent Neuroblastoma,Unknown,0.35
+NCT00101270,Osteosarcoma,Osteosarcoma,0.3
+NCT00101270,Kidney Wilms Tumor,Wilms Tumor,0.7
+NCT00101270,Hodgkin Lymphoma,Hodgkin Lymphoma,0.8
+NCT00101270,Solid Tumors,Solid Tumors (general),0.45
+NCT00106262,Cervical Cancer,Cervical Cancer,0.48
+NCT00121602,Anemia,Anemia,0.55
+NCT00121602,Kidney Disease,Unknown,0.35
+NCT00191854,Breast Cancer,Breast Cancer (general),0.65
+NCT00102791,Sickle Cell Disease,Sickle Cell Disease,0.6
+NCT00142415,Renal Cell Carcinoma,Renal Cell Carcinoma,0.55
+NCT00806923,Lung Non-Squamous Non-Small Cell Carcinoma,Non-Small Cell Lung Cancer,0.6
+NCT00147901,Chronic Lymphocytic Leukemia,Chronic Lymphocytic Leukemia,0.78
+NCT00457743,Gastrointestinal Stromal Tumor,Gastrointestinal Stromal Tumor,0.6
+NCT00874978,Myelodysplastic Syndrome,Myelodysplastic Syndrome,0.65
+NCT00216437,Liver Cancer,Hepatocellular Carcinoma,0.45
+NCT00041262,Esophageal Cancer,Esophageal Cancer,0.42
+NCT00096135,Leukemia,Hematology (general),0.7
+NCT00155259,Breast Cancer,Breast Cancer (general),0.65
+NCT00088556,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT00093730,Solid Tumors,Solid Tumors (general),0.45
+NCT00176501,Kidney Cancer,Renal Cell Carcinoma,0.55
+NCT00076102,Neurofibromatosis,Unknown,0.35
+NCT00076102,Neurofibroma,Unknown,0.35
+NCT00227682,Plasma Cell Neoplasm,Multiple Myeloma,0.85
+NCT00085462,Skin Melanoma,Melanoma,0.62
+NCT00245089,Sarcoma,Soft Tissue Sarcoma,0.38
+NCT02461121,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT00159445,Colorectal Cancer,Colorectal Cancer,0.5
+NCT00159445,Colon Carcinoma,Colorectal Cancer,0.5
+NCT00080990,Solid Tumors,Solid Tumors (general),0.45
+NCT00072670,Prostate Cancer,Prostate Cancer,0.55
+NCT00077025,Breast Cancer,Breast Cancer (general),0.65
+NCT00077493,Leukemia,Hematology (general),0.7
+NCT00077493,Hematology,Hematology (general),0.7
+NCT00191477,Urinary System Neoplasm,Bladder Cancer,0.5
+NCT00426101,Hemophagocytic Lymphohistiocytosis,Unknown,0.35
+NCT02494596,Solid Tumors,Solid Tumors (general),0.45
+NCT00226798,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT01270906,Neoplasms,Solid Tumors (general),0.45
+NCT01270906,Cancer,Solid Tumors (general),0.45
+NCT01270906,Tumors,Solid Tumors (general),0.45
+NCT00154349,Philadelphia Chromosome Positive Acute Lymphocytic Leukemia,Acute Lymphoblastic Leukemia,0.72
+NCT00617968,Breast Neoplasm,Breast Cancer (general),0.65
+NCT00069160,Thoracic Neoplasm,Thoracic Neoplasm (general),0.5
+NCT00069160,Female Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT00069160,Female Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT00069160,Urinary System Neoplasm,Bladder Cancer,0.5
+NCT00086931,Colorectal Cancer,Colorectal Cancer,0.5
+NCT00504660,WHO Grade 3 Glioma,High-Grade Glioma,0.2
+NCT00504660,Glioblastoma,Glioblastoma,0.15
+NCT00504660,Central Nervous System Neoplasm,High-Grade Glioma,0.2
+NCT00489983,Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,0.6
+NCT00061958,Esophageal Cancer,Esophageal Cancer,0.42
+NCT00061958,Esophageal Cancer,Esophageal Cancer,0.42
+NCT00061958,Esophageal Cancer,Esophageal Cancer,0.42
+NCT00064311,Breast Cancer,Breast Cancer (general),0.65
+NCT00064311,Myeloproliferative Neoplasm,Myeloproliferative Neoplasm,0.65
+NCT00064311,Gestational Trophoblastic Neoplasia,Unknown,0.35
+NCT00064311,Infectious Disorder,Unknown,0.35
+NCT00064311,Leukemia,Hematology (general),0.7
+NCT00064311,Hematology,Hematology (general),0.7
+NCT00064311,Plasma Cell Neoplasm,Multiple Myeloma,0.85
+NCT00064311,Myelodysplastic Syndrome,Myelodysplastic Syndrome,0.65
+NCT00064311,Myeloid Neoplasm,Myelodysplastic Syndrome,0.65
+NCT00064311,Kidney Wilms Tumor,Wilms Tumor,0.7
+NCT00064311,Ovarian Cancer,Ovarian Cancer,0.5
+NCT00064311,Male Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT00319618,Brain Metastasis,Brain Metastasis,0.25
+NCT00168727,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT00168727,"Lymphoma, Low-Grade",Non-Hodgkin Lymphoma,0.7
+NCT00060645,Tumors,Solid Tumors (general),0.45
+NCT00060645,Hematology,Hematology (general),0.7
+NCT00060645,Multiple Myeloma,Multiple Myeloma,0.85
+NCT00126269,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT00488709,Acute Myeloid Leukemia,Acute Myeloid Leukemia,0.75
+NCT01085058,Hodgkin Lymphoma,Hodgkin Lymphoma,0.8
+NCT01085058,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT01085058,Multiple Myeloma,Multiple Myeloma,0.85
+NCT00193479,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT00431561,Glioblastoma,Glioblastoma,0.15
+NCT00431561,Anaplastic Astrocytoma,High-Grade Glioma,0.2
+NCT00060567,Cancer,Solid Tumors (general),0.45
+NCT00071955,Hematology,Hematology (general),0.7
+NCT00060242,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT00122499,Prostate Cancer,Prostate Cancer,0.55
+NCT00122499,Erectile Dysfunction,Unknown,0.35
+NCT00060710,Malignant Melanoma,Melanoma,0.62
+NCT00334295,Endometrial Cancer,Endometrial Cancer,0.52
+NCT00058006,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT00058006,Thoracic Neoplasm,Thoracic Neoplasm (general),0.5
+NCT00047242,Solid Tumors,Solid Tumors (general),0.45
+NCT00149019,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT00448643,Endometrial Cancer,Endometrial Cancer,0.52
+NCT00044525,Breast Neoplasm,Breast Cancer (general),0.65
+NCT00044525,Breast Cancer,Breast Cancer (general),0.65
+NCT00256230,Skin Melanoma,Melanoma,0.62
+NCT00023933,Colon Carcinoma,Colorectal Cancer,0.5
+NCT00023933,Rectal Carcinoma,Colorectal Cancer,0.5
+NCT00023933,Colon Carcinoma,Colorectal Cancer,0.5
+NCT00023933,Rectal Carcinoma,Colorectal Cancer,0.5
+NCT00023933,Colon Carcinoma,Colorectal Cancer,0.5
+NCT00023933,Rectal Carcinoma,Colorectal Cancer,0.5
+NCT00328549,Hepatitis C,Unknown,0.35
+NCT00328549,Anemia,Anemia,0.55
+NCT00024310,Solid Tumors,Solid Tumors (general),0.45
+NCT00024310,Drug/Agent Toxicity by Tissue/Organ,Unknown,0.35
+NCT00030069,Myelodysplastic Syndrome,Myelodysplastic Syndrome,0.65
+NCT00050843,Myelodysplastic Syndrome,Myelodysplastic Syndrome,0.65
+NCT00041808,"Metastases, Neoplasm",Unknown,0.35
+NCT00041808,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT00041808,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT00041808,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT00041808,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT00041808,Breast Neoplasm,Breast Cancer (general),0.65
+NCT00041808,Male Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT00041808,Sarcoma,Soft Tissue Sarcoma,0.38
+NCT00041808,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT00041808,Thoracic Neoplasm,Thoracic Neoplasm (general),0.5
+NCT00041808,Liver Cancer,Hepatocellular Carcinoma,0.45
+NCT00041808,Bile Duct Cancer,Biliary Tract Cancer,0.38
+NCT00403624,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT00586898,Male Reproductive System Neoplasm,Solid Tumors (general),0.45
+NCT00586898,Cancer,Solid Tumors (general),0.45
+NCT00586898,Hormonal Cycling,Unknown,0.35
+NCT00038649,Chronic Leukemia,Hematology (general),0.7
+NCT00014118,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT00027742,Uveal Melanoma,Uveal Melanoma,0.25
+NCT00027742,Skin Melanoma,Melanoma,0.62
+NCT00211198,Adult T-Cell Leukemia/Lymphoma,T-Cell Lymphoma,0.5
+NCT00014690,Fallopian Tube Cancer,Ovarian Cancer,0.5
+NCT00014690,Ovarian Cancer,Ovarian Cancer,0.5
+NCT00014690,Primary Peritoneal Cancer,Ovarian Cancer,0.5
+NCT00022334,Liver Cancer,Hepatocellular Carcinoma,0.45
+NCT00550784,Fallopian Tube Cancer,Ovarian Cancer,0.5
+NCT00550784,Ovarian Cancer,Ovarian Cancer,0.5
+NCT00550784,Peritoneal and Retroperitoneal Neoplasm,Solid Tumors (general),0.45
+NCT00006257,Solid Tumors,Solid Tumors (general),0.45
+NCT00006484,Thoracic Neoplasm,Thoracic Neoplasm (general),0.5
+NCT00004208,Myelodysplastic Syndrome,Myelodysplastic Syndrome,0.65
+NCT00008294,Colorectal Cancer,Colorectal Cancer,0.5
+NCT00008294,Anal Cancer,Anal Cancer,0.45
+NCT00006107,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT00005841,Uveal Melanoma,Uveal Melanoma,0.25
+NCT00005841,Skin Melanoma,Melanoma,0.62
+NCT00006122,Leukemia,Hematology (general),0.7
+NCT00006120,Breast Cancer,Breast Cancer (general),0.65
+NCT00015821,Primary Myelofibrosis,Myeloproliferative Neoplasm,0.65
+NCT00005858,Bladder Cancer,Bladder Cancer,0.5
+NCT00005858,Breast Cancer,Breast Cancer (general),0.65
+NCT00005858,Colorectal Cancer,Colorectal Cancer,0.5
+NCT00005858,Thoracic Neoplasm,Thoracic Neoplasm (general),0.5
+NCT00005858,Ovarian Cancer,Ovarian Cancer,0.5
+NCT00005858,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT01122121,Prostate Cancer,Prostate Cancer,0.55
+NCT01663714,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT00022932,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT01225874,Leukemia,Hematology (general),0.7
+NCT00004172,Breast Cancer,Breast Cancer (general),0.65
+NCT00004173,Solid Tumors,Solid Tumors (general),0.45
+NCT00003810,Pancreatic Cancer,Pancreatic Cancer,0.2
+NCT00563862,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT00563862,Epithelial Neoplasm,Solid Tumors (general),0.45
+NCT00004158,Plasma Cell Neoplasm,Multiple Myeloma,0.85
+NCT00003645,Prostate Cancer,Prostate Cancer,0.55
+NCT00003779,Bladder Cancer,Bladder Cancer,0.5
+NCT00003664,Kidney Cancer,Renal Cell Carcinoma,0.55
+NCT00003682,Prostate Cancer,Prostate Cancer,0.55
+NCT00004202,Thoracic Neoplasm,Thoracic Neoplasm (general),0.5
+NCT00003447,Thoracic Neoplasm,Thoracic Neoplasm (general),0.5
+NCT00003463,Central Nervous System Embryonal Tumor,Unknown,0.35
+NCT00003687,Myeloproliferative Neoplasm,Myeloproliferative Neoplasm,0.65
+NCT00003687,Leukemia,Hematology (general),0.7
+NCT00003687,Hematology,Hematology (general),0.7
+NCT00003687,Plasma Cell Neoplasm,Multiple Myeloma,0.85
+NCT00003687,Myelodysplastic Syndrome,Myelodysplastic Syndrome,0.65
+NCT00003687,Connective and Soft Tissue Neoplasm,Soft Tissue Sarcoma,0.38
+NCT00003687,Intraepithelial Neoplasia,Cervical Cancer,0.48
+NCT00003687,Small Intestinal Cancer,Small Intestinal Cancer,0.4
+NCT00003687,Solid Tumors,Solid Tumors (general),0.45
+NCT00003239,Leukemia,Hematology (general),0.7
+NCT00003210,Extranodal Marginal Zone Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT00003210,Nodal Marginal Zone Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT00003210,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT00003210,Recurrent Adult Diffuse Mixed Cell Lymphoma,Unknown,0.35
+NCT00003210,Recurrent Adult Diffuse Small Cleaved Cell Lymphoma,Unknown,0.35
+NCT00003210,Hodgkin Lymphoma,Hodgkin Lymphoma,0.8
+NCT00003210,Diffuse Large B-Cell Lymphoma,Diffuse Large B-Cell Lymphoma,0.7
+NCT00003210,Primary Cutaneous T-Cell Non-Hodgkin Lymphoma,T-Cell Lymphoma,0.5
+NCT00003210,Grade 1 Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT00003210,Grade 2 Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT00003210,Grade 3 Follicular Lymphoma,Follicular Lymphoma,0.72
+NCT00003210,Mantle Cell Lymphoma,Mantle Cell Lymphoma,0.65
+NCT00003210,Marginal Zone Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT00003210,Mycosis Fungoides and Sezary Syndrome,T-Cell Lymphoma,0.5
+NCT00003210,Small Lymphocytic Lymphoma,Chronic Lymphocytic Leukemia,0.78
+NCT00003210,Splenic Marginal Zone Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT00003210,Waldenstrom Macroglobulinemia,Non-Hodgkin Lymphoma,0.7
+NCT00003193,Head and Neck Neoplasm,Head and Neck Cancer,0.48
+NCT00003193,Oral Complications,Unknown,0.35
+NCT00003357,Breast Cancer,Breast Cancer (general),0.65
+NCT00003128,Sarcoma,Soft Tissue Sarcoma,0.38
+NCT00004162,Hematology,Hematology (general),0.7
+NCT00001626,Severe Aplastic Anemia (SAA),Unknown,0.35
+NCT00003261,Hematology,Hematology (general),0.7
+NCT00019214,Skin Melanoma,Melanoma,0.62
+NCT00154726,Gastric Cancer,Gastric Cancer,0.45
+NCT00002990,Bladder Cancer,Bladder Cancer,0.5
+NCT00003495,Thoracic Neoplasm,Thoracic Neoplasm (general),0.5
+NCT00001449,Neoplasms,Solid Tumors (general),0.45
+NCT00002865,Leukemia,Hematology (general),0.7
+NCT00869284,Hematology,Hematology (general),0.7
+NCT00002551,Colorectal Cancer,Colorectal Cancer,0.5
+NCT00001398,Aplastic Anemia,Aplastic Anemia,0.58
+NCT00001398,Hairy Cell Leukemia,Non-Hodgkin Lymphoma,0.7
+NCT00003364,Thoracic Neoplasm,Thoracic Neoplasm (general),0.5
+NCT00002844,Leukemia,Hematology (general),0.7
+NCT00002456,Graft Versus Host Disease,Graft Versus Host Disease,0.52
+NCT00002456,Leukemia,Hematology (general),0.7
+NCT00002456,Hematology,Hematology (general),0.7
+NCT00000660,Kaposi sarcoma,Unknown,0.35
+NCT00000660,HIV Infection,Unknown,0.35
+NCT00002003,Non-Hodgkin Lymphoma,Non-Hodgkin Lymphoma,0.7
+NCT00002003,HIV Infection,Unknown,0.35
+NCT00041691,Digestive System Neoplasm,Solid Tumors (general),0.45
+NCT00365755,Kidney Wilms Tumor,Wilms Tumor,0.7
+NCT01410708,Breast Cancer,Breast Cancer (general),0.65
